@@ -1703,10 +1703,16 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   border-radius: 14px;
   font-size: 15px;
   text-transform: none;
   box-shadow: 0 6px 18px rgba(0, 0, 0, .25)
+}
+
+.hero-actions .btn i {
+  margin-left: 0 !important;
+  margin-right: 0 !important
 }
 
 .hero-actions .btn:hover {
@@ -1724,6 +1730,65 @@ button {
   background: var(--white-color);
   color: var(--primary-color);
   border-color: var(--white-color)
+}
+
+/* مۆبایل — دوگمەکانی سەرەوەی بانەر (داگرتن + تایبەتمەندییەکان) هەمیشە
+   لە تەنیشت یەکدا و بە قەبارەی گونجاو بۆ کوردی و ئینگلیزی */
+@media (max-width: 576px) {
+  .hero-row-top {
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 100%
+  }
+
+  .hero-row-top .download-float,
+  .hero-row-top .btn-outline-hero {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 13px;
+    white-space: nowrap
+  }
+
+  .hero-row-top .download-float {
+    gap: 8px
+  }
+
+  .hero-row-top .download-float .dl-text {
+    font-size: 13px
+  }
+
+  .hero-row-top .download-float .dl-badge {
+    left: 10px
+  }
+}
+
+@media (max-width: 359px) {
+  .hero-row-top {
+    gap: 8px
+  }
+
+  .hero-row-top .download-float,
+  .hero-row-top .btn-outline-hero {
+    padding-left: 8px;
+    padding-right: 8px;
+    font-size: 12px
+  }
+
+  .hero-row-top .download-float {
+    gap: 6px
+  }
+
+  .hero-row-top .download-float .dl-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 18px
+  }
+
+  .hero-row-top .download-float .dl-text {
+    font-size: 12px
+  }
 }
 
 /* کارتەکان خەتێکی خوارەوەی نەرم و خێراتر */
@@ -2307,6 +2372,64 @@ iframe {
   margin: 0 auto;
 }
 
+.pro-modal-actions {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pro-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: all 0.25s ease;
+}
+
+.pro-whatsapp-btn:hover,
+.pro-whatsapp-btn:focus {
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.pro-messenger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #2563eb !important;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  transition: all 0.25s ease;
+}
+
+.pro-messenger-btn:hover,
+.pro-messenger-btn:focus {
+  color: #ffffff !important;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+[data-theme="dark"] .pro-messenger-btn {
+  color: #93c5fd !important;
+  background: rgba(96, 165, 250, 0.12);
+  border-color: rgba(96, 165, 250, 0.28);
+}
+
+[data-theme="dark"] .pro-messenger-btn:hover,
+[data-theme="dark"] .pro-messenger-btn:focus {
+  color: #ffffff !important;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
 /* ===================================
    دوگمەی گۆڵدنی کریستاڵی شوشەیی (کڕینی وەشانی پێشکەوتوو)
    =================================== */
@@ -2729,6 +2852,23 @@ html[dir="rtl"] .faq-header-card .section-title,
   border-color: rgba(255, 255, 255, 0.25);
   color: #fff;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* دەقی تایپ‌کراوی ئاگاداری: توخمی ghost قەبارەی تەواو دەپارێزێت */
+.pricing-notice-glass .notice-text {
+  position: relative;
+  display: inline-block;
+}
+
+.pricing-notice-glass .notice-ghost {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.pricing-notice-glass .notice-typed {
+  position: absolute;
+  inset: 0;
+  text-align: center;
 }
 
 /* ===================================

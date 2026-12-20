@@ -354,29 +354,46 @@
   var kuText = 'بەشداری کردن لە هەر پلانێکدا سەرجەم تایبەتمەندییە پێشکەوتوەکان لەخۆ دەگرێت بۆ ئەو ماوەیەیی تێیدا بەشداریت';
   var enText = 'Subscribing to any plan includes all advanced features for the duration of your subscription';
 
-  noticeCards.forEach(function (card) {
-    var kuSpan = card.querySelector('.lang-ku');
-    var enSpan = card.querySelector('.lang-en');
+  // دەقی تەواو وەک توخمێکی نەبینراو (ghost) دەمێنێتەوە تا قەبارەی کارتەکان
+  // لە کاتی تایپکردندا نەگۆڕێت و دوگمەکان نەقرتێن و نەشارێنەوە.
+  function prepareSpan(span, fullText) {
+    if (!span) return null;
+    span.textContent = '';
+    span.classList.add('notice-text');
 
-    if (kuSpan) kuSpan.textContent = '';
-    if (enSpan) enSpan.textContent = '';
+    var ghost = document.createElement('span');
+    ghost.className = 'notice-ghost';
+    ghost.setAttribute('aria-hidden', 'true');
+    ghost.textContent = fullText;
+
+    var typed = document.createElement('span');
+    typed.className = 'notice-typed';
+
+    span.appendChild(ghost);
+    span.appendChild(typed);
+    return typed;
+  }
+
+  noticeCards.forEach(function (card) {
+    var kuTyped = prepareSpan(card.querySelector('.lang-ku'), kuText);
+    var enTyped = prepareSpan(card.querySelector('.lang-en'), enText);
 
     var kuI = 0;
     var enI = 0;
 
     function typeKu() {
-      if (!kuSpan) return;
+      if (!kuTyped) return;
       if (kuI <= kuText.length) {
-        kuSpan.textContent = kuText.slice(0, kuI);
+        kuTyped.textContent = kuText.slice(0, kuI);
         kuI++;
         setTimeout(typeKu, 140);
       }
     }
 
     function typeEn() {
-      if (!enSpan) return;
+      if (!enTyped) return;
       if (enI <= enText.length) {
-        enSpan.textContent = enText.slice(0, enI);
+        enTyped.textContent = enText.slice(0, enI);
         enI++;
         setTimeout(typeEn, 100);
       }

@@ -239,7 +239,7 @@
 							</a>
 						</div>
 						<div class="hero-row-bottom">
-							<a href="https://wa.me/GoRaN9O" target="_blank" rel="noopener" class="btn btn-gold-hero">
+							<a href="#proModal" data-toggle="modal" data-target="#proModal" role="button" aria-haspopup="dialog" class="btn btn-gold-hero">
 								<i class="fas fa-crown ml-2"></i>
 								<span class="lang-ku">کڕینی وەشانی پێشکەوتوو..</span>
 								<span class="lang-en">Get PRO Version..</span>
@@ -357,7 +357,7 @@
 						</div>
 						<div class="pricing-notice-glass">
 							<i class="fas fa-info-circle ml-1"></i>
-							<span class="lang-ku">بەشداری کردن لە هەر پلانێکدا سەرجەم تایبەتمەندییە پێشکەوتوەکان لەخۆ دەگرێت بۆ ئەو ماوەیەیی تێیدا بەشداریت</span>
+							<span class="lang-ku">بەشداری کردن لە هەر پلانێکدا سەرجەم تایبەتمەندییە پێشکەوتوەکان لەخۆ دەگرێت بۆ ئەو ماوەیەیی تێیدا بەشدارەبیت</span>
 							<span class="lang-en">Subscribing to any plan includes all advanced features for the duration of your subscription</span>
 						</div>
 						<div class="price-box mb-4">
@@ -372,7 +372,7 @@
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">نوێکاری و باشترکردنی بەردەوام</span><span class="lang-en">Continuous updates and improvements</span></li>
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">پشتیوانی تەکنیکی و خێرا</span><span class="lang-en">Fast technical support</span></li>
 						</ul>
-						<a href="https://wa.me/GoRaN9O" target="_blank" rel="noopener" class="btn pricing-btn btn-block">
+						<a href="#proModal" data-toggle="modal" data-target="#proModal" role="button" aria-haspopup="dialog" class="btn pricing-btn btn-block">
 							<span class="lang-ku">بەشداریکردن</span>
 							<span class="lang-en">Get Started</span>
 						</a>
@@ -408,7 +408,7 @@
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">نوێکاری و باشترکردنی بەردەوام</span><span class="lang-en">Continuous updates and improvements</span></li>
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">پشتیوانی تەکنیکی و خێرا</span><span class="lang-en">Fast technical support</span></li>
 						</ul>
-						<a href="https://wa.me/GoRaN9O" target="_blank" rel="noopener" class="btn btn-gold-hero btn-block text-white">
+						<a href="#proModal" data-toggle="modal" data-target="#proModal" role="button" aria-haspopup="dialog" class="btn btn-gold-hero btn-block text-white">
 							<span class="lang-ku">بەشداریکردن</span>
 							<span class="lang-en">Get Started</span>
 						</a>
@@ -442,7 +442,7 @@
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">نوێکاری و باشترکردنی بەردەوام</span><span class="lang-en">Continuous updates and improvements</span></li>
 							<li><i class="fas fa-check text-success ml-2"></i> <span class="lang-ku">پشتیوانی تەکنیکی و خێرا</span><span class="lang-en">Fast technical support</span></li>
 						</ul>
-						<a href="https://wa.me/GoRaN9O" target="_blank" rel="noopener" class="btn pricing-btn btn-block">
+						<a href="#proModal" data-toggle="modal" data-target="#proModal" role="button" aria-haspopup="dialog" class="btn pricing-btn btn-block">
 							<span class="lang-ku">بەشداریکردن</span>
 							<span class="lang-en">Get Started</span>
 						</a>
@@ -573,8 +573,13 @@
 						<span class="lang-en">You can subscribe directly in the app with one click on Google Play to activate PRO, or purchase via FastPay and FiB for an activation code.</span>
 					</div>
 				</div>
-				<div class="modal-footer border-0 pt-0 pb-4 justify-content-center">
-					<a href="https://m.me/KurdiApp" target="_blank" rel="noopener" class="btn btn-primary px-4 py-2 rounded-pill">
+				<div class="modal-footer border-0 pt-0 pb-4 justify-content-center pro-modal-actions">
+					<a href="https://wa.me/GoRaN9O" target="_blank" rel="noopener" class="btn pro-whatsapp-btn px-4 py-2 rounded-pill">
+						<i class="fab fa-whatsapp ml-2"></i>
+						<span class="lang-ku">کڕینی PRO لە ڕێگەی واتسئاپ</span>
+						<span class="lang-en">Buy PRO via WhatsApp</span>
+					</a>
+					<a href="https://m.me/KurdiApp" target="_blank" rel="noopener" class="btn pro-messenger-btn px-4 py-2 rounded-pill">
 						<i class="fab fa-facebook ml-2"></i>
 						<span class="lang-ku">زانیاری زیاتر..</span>
 						<span class="lang-en">Learn More..</span>
@@ -605,6 +610,14 @@
 
 				root.lang = isKurdish ? 'ku' : 'en';
 				root.dir = isKurdish ? 'rtl' : 'ltr';
+
+				// دووبارە ڕێکخستنی بەرزی کارتەکان بۆ زمانی نوێ
+				if (window.jQuery && jQuery.fn.matchHeight && typeof jQuery.fn.matchHeight._update === 'function') {
+					jQuery.fn.matchHeight._update();
+					window.requestAnimationFrame(function () {
+						jQuery.fn.matchHeight._update();
+					});
+				}
 
 				if (kuButton) {
 					kuButton.classList.toggle('active', isKurdish);

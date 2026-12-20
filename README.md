@@ -6,7 +6,7 @@
 ### پەنجە بنێ بە وێنەکەدا
 👇
 
-[<img src="wena/app/google-play.png"
+[<img src="images/google-play.png"
 alt='Get it on Google Play'
 height="70" width="220">](https://play.google.com/store/apps/details?id=com.goran.kurdikeyboard)
 </div>
