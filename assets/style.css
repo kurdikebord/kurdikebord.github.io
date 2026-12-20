@@ -1,0 +1,2783 @@
+@font-face {
+  font-family: 'KurdishFont';
+  src: url('fonts/kurdi-font.woff2') format('woff2'),
+       url('fonts/kurdi-font.woff') format('woff'),
+       url('fonts/kurdi-font.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --primary-color: #02007e;
+  --primary-hover: #14119e;
+  --body-color: #f9f9f9;
+  --text-color: #636363;
+  --text-color-dark: #242738;
+  --white-color: #ffffff;
+  --light-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --border-color: #e8e8e8;
+  --shadow-color: rgba(0, 0, 0, .07);
+  --font-family: KurdishFont, Zain, sans-serif;
+}
+
+/* ===================================
+   دۆخی تاریک (Dark Mode)
+   =================================== */
+[data-theme="dark"] {
+  --primary-color: #02007e;
+  --primary-hover: #14119e;
+  --body-color: #0b0d10;
+  --text-color: #c3c9d4;
+  --text-color-dark: #f4f6fa;
+  --light-color: #1b1f26;
+  --surface-color: #14171c;
+  --border-color: #2a2f38;
+  --shadow-color: rgba(0, 0, 0, .5);
+}
+
+/* بانەرەکە لە هەردوو دۆخدا کریستاڵی تاریکە (سەرەوە جێبەجێکراوە) */
+
+html[dir="rtl"] {
+  direction: rtl;
+}
+
+html[dir="ltr"] {
+  direction: ltr;
+}
+
+body {
+  line-height: 1.5;
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+  color: var(--text-color);
+  background-color: var(--body-color);
+  transition: background-color .3s ease, color .3s ease
+}
+
+p {
+  color: var(--text-color);
+  font-size: 15px
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-color-dark);
+  font-family: var(--font-family);
+  font-weight: 700;
+  line-height: 1.2
+}
+
+h1,
+.h1 {
+  font-size: 45px
+}
+
+h2,
+.h2 {
+  font-size: 32px
+}
+
+h3,
+.h3 {
+  font-size: 26px
+}
+
+h4,
+.h4 {
+  font-size: 20px
+}
+
+h5,
+.h5 {
+  font-size: 18px
+}
+
+h6,
+.h6 {
+  font-size: 14px
+}
+
+.btn {
+  font-size: 14px;
+  font-family: var(--font-family);
+  text-transform: uppercase;
+  padding: 16px 44px;
+  border-radius: 0;
+  font-weight: 600;
+  border: 0;
+  position: relative;
+  z-index: 1;
+  transition: .2s ease
+}
+
+.btn:focus {
+  outline: 0;
+  box-shadow: none !important
+}
+
+.btn:active {
+  box-shadow: none
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: var(--white-color)
+}
+
+.btn-primary:active {
+  background: var(--primary-color)
+}
+
+.btn-primary:hover {
+  background: var(--primary-color)
+}
+
+.btn-primary:not(:disabled):not(.disabled).active,
+.btn-primary:not(:disabled):not(.disabled):active,
+.show>.btn-primary.dropdown-toggle {
+  color: var(--white-color);
+  background-color: var(--primary-color);
+  border-color: var(--primary-color)
+}
+
+.inline-button {
+  line-height: .8rem !important;
+  padding: 5px 8px !important;
+  pointer-events: none;
+  margin-top: -5px
+}
+
+.overflow-hidden {
+  overflow: hidden !important
+}
+
+::-moz-selection {
+  background: var(--primary-color);
+  color: var(--white-color)
+}
+
+::selection {
+  background: var(--primary-color);
+  color: var(--white-color)
+}
+
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--white-color);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding-left: 0;
+  font-size: 15px
+}
+
+ol {
+  padding-left: 20px;
+  font-size: 15px
+}
+
+img {
+  vertical-align: middle;
+  border: 0
+}
+
+a,
+a:hover,
+a:focus {
+  text-decoration: none;
+  color: var(--primary-color)
+}
+
+a:hover,
+a:focus {
+  color: var(--primary-color)
+}
+
+a,
+button,
+select {
+  cursor: pointer;
+  transition: .2s ease
+}
+
+a:focus,
+button:focus,
+select:focus {
+  outline: 0
+}
+
+.slick-slide {
+  outline: 0
+}
+
+.section {
+  padding-top: 80px;
+  padding-bottom: 80px
+}
+
+@media(max-width:768px) {
+  .section {
+    padding-top: 60px
+  }
+}
+
+.section-sm {
+  padding-top: 60px;
+  padding-bottom: 60px
+}
+
+@media(max-width:768px) {
+  .section-sm {
+    padding-top: 40px
+  }
+}
+
+.section-title {
+  margin-bottom: 40px
+}
+
+.bg-cover {
+  background-size: cover;
+  background-position: 50%;
+  background-repeat: no-repeat
+}
+
+.border-primary {
+  border-color: #f2f2f2 !important
+}
+
+pre {
+  padding: 20px
+}
+
+.overlay {
+  position: relative
+}
+
+.overlay::before {
+  position: absolute;
+  content: '';
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  /* ڕەنگە ڕەسەنەکەی سەرەتا — شینە تۆخە جوانەکە */
+  background: var(--primary-color);
+  opacity: .8
+}
+
+[data-theme="dark"] .overlay::before {
+  background: linear-gradient(160deg, #000 0%, #101223 100%);
+  opacity: .78
+}
+
+.outline-0 {
+  outline: 0 !important
+}
+
+.d-unset {
+  display: unset !important
+}
+
+.bg-primary {
+  background: var(--primary-color) !important
+}
+
+.bg-white {
+  background-color: var(--surface-color) !important
+}
+
+.bg-light {
+  background-color: var(--light-color) !important
+}
+
+.text-primary {
+  color: var(--primary-color) !important
+}
+
+.text-color {
+  color: var(--text-color) !important
+}
+
+.text-dark {
+  color: var(--text-color-dark) !important
+}
+
+.text-white {
+  color: var(--white-color) !important
+}
+
+.top-50 {
+  top: 50px
+}
+
+.navbar {
+  padding: 0
+}
+
+@media(max-width:768px) {
+  .navbar {
+    padding: 10px 0
+  }
+}
+
+.navbar-brand img {
+  max-width: 100px;
+  margin-bottom: 0
+}
+
+/* ناوی سایتەکە — گەورەتر و بۆڵدتر */
+.navbar-brand {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: .3px
+}
+
+.navbar .nav-item .nav-link {
+  text-transform: uppercase;
+  padding: 10px 15px !important;
+  /* گەورەتر و کاڵتر بۆ خوێندنەوەی ئاسان */
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-color-dark) !important;
+  transition: color 0.25s ease;
+}
+
+.navbar .nav-item .nav-link:hover,
+.navbar .nav-item .nav-link:focus {
+  color: var(--primary-color) !important;
+}
+
+.navbar .nav-item .nav-link.active {
+  color: #02007e !important;
+  background: rgba(2, 0, 126, 0.08);
+  border-radius: 10px;
+}
+
+[data-theme="dark"] .navbar .nav-item .nav-link.active {
+  color: #60a5fa !important;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .navbar .nav-item .nav-link {
+  color: var(--text-color-dark) !important;
+}
+
+[data-theme="dark"] .navbar .nav-item .nav-link:hover,
+[data-theme="dark"] .navbar .nav-item .nav-link:focus {
+  color: #60a5fa !important;
+}
+
+.navbar-brand {
+  color: var(--text-color-dark) !important;
+  font-weight: 800;
+}
+
+[data-theme="dark"] .navbar-brand {
+  color: var(--text-color-dark) !important;
+}
+
+@media (max-width: 767px) {
+  .navbar-brand {
+    font-size: 23px;
+    font-weight: 800
+  }
+}
+
+/* ===================================
+   مینۆی درۆپ داون (Dropdown) مۆدێرن — شوشەیی کریستاڵی
+   خۆگونجێنەر لەگەڵ دۆخی ڕووناک و تاریک
+   =================================== */
+.navbar .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: auto;
+  min-width: 190px;
+  padding: 10px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 16px 40px rgba(23, 43, 99, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  display: block;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1050;
+}
+
+[data-theme="dark"] .navbar .dropdown-menu {
+  background: rgba(15, 23, 42, 0.88);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.navbar .dropdown-menu.show {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.navbar .dropdown-toggle::after {
+  display: none !important;
+}
+
+.navbar .dropdown-toggle .dropdown-icon {
+  display: inline-block;
+  transition: transform 0.3s ease;
+  font-size: 0.8em;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .navbar .dropdown-toggle .dropdown-icon {
+  color: #ffffff !important;
+}
+
+.navbar .dropdown.show .dropdown-toggle .dropdown-icon,
+.navbar .dropdown-toggle[aria-expanded="true"] .dropdown-icon {
+  transform: rotate(180deg);
+}
+
+.navbar .dropdown-item {
+  position: relative;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: var(--text-color-dark, #0f172a);
+  font-weight: 600;
+  font-size: 15px;
+  text-align: right;
+  transition: all 0.2s ease;
+  font-family: var(--font-family), sans-serif;
+  background: transparent;
+}
+
+[data-theme="dark"] .navbar .dropdown-item {
+  color: #f8fafc;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  color: #02007e !important;
+  background: rgba(2, 0, 126, 0.08) !important;
+}
+
+[data-theme="dark"] .navbar .dropdown-item:hover,
+[data-theme="dark"] .navbar .dropdown-item:focus {
+  color: #60a5fa !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ژێر مێنیوی سیاسەتی تایبەتمەندی (هەردوو سیاسەت لە یەک دوگمەدا) */
+.navbar .dropdown-submenu {
+  position: relative;
+}
+.navbar .dropdown-submenu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+.navbar .dropdown-submenu-toggle .submenu-caret {
+  font-size: .72em;
+  opacity: .75;
+  transition: transform .25s ease;
+}
+.navbar .dropdown-submenu.open > .dropdown-submenu-toggle .submenu-caret {
+  transform: rotate(180deg);
+}
+.navbar .dropdown-submenu-toggle.active,
+.navbar .dropdown-submenu.open > .dropdown-submenu-toggle {
+  color: #02007e;
+  background: rgba(2, 0, 126, 0.08);
+}
+[data-theme="dark"] .navbar .dropdown-submenu-toggle.active,
+[data-theme="dark"] .navbar .dropdown-submenu.open > .dropdown-submenu-toggle {
+  color: #60a5fa;
+  background: rgba(255, 255, 255, 0.08);
+}
+.navbar .dropdown-submenu-menu {
+  display: none;
+  margin-block: 4px;
+  margin-inline-start: 12px;
+  padding-inline-start: 8px;
+  border-inline-start: 2px solid var(--border-color);
+}
+.navbar .dropdown-submenu.open > .dropdown-submenu-menu {
+  display: block;
+}
+.navbar .dropdown-submenu-menu .dropdown-item {
+  padding: 8px 14px;
+  font-size: 14px;
+  white-space: normal;
+}
+.navbar .dropdown-submenu-menu .dropdown-item.active {
+  color: #02007e;
+  background: rgba(2, 0, 126, 0.08);
+  font-weight: 700;
+}
+[data-theme="dark"] .navbar .dropdown-submenu-menu .dropdown-item.active {
+  color: #60a5fa;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 768px) {
+  .navbar .dropdown-menu {
+    position: relative;
+    float: none;
+    width: 100%;
+    max-width: 260px;
+    margin: 8px auto 0 auto;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    padding: 8px;
+    text-align: center;
+    border-radius: 14px;
+  }
+  [data-theme="dark"] .navbar .dropdown-menu {
+    background: rgba(15, 23, 42, 0.92);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+  .navbar .dropdown-menu.show {
+    display: block;
+  }
+  .navbar .dropdown-item {
+    text-align: center;
+    color: var(--text-color-dark, #0f172a);
+    padding: 10px;
+    border-radius: 8px;
+  }
+  [data-theme="dark"] .navbar .dropdown-item {
+    color: #f8fafc;
+  }
+}
+
+.lang-list {
+  background: var(--primary-color);
+  color: var(--white-color)
+}
+
+.lang-list.dark {
+  color: var(--text-color-dark);
+  background: var(--white-color)
+}
+
+.banner {
+  overflow: hidden
+}
+
+.banner p {
+  font-size: 20px;
+  opacity: .8
+}
+
+.banner .nav-link.text-dark {
+  color: var(--white-color) !important
+}
+
+.banner .nav-link.text-dark:hover {
+  color: var(--white-color) !important
+}
+
+.banner .navbar-brand {
+  color: var(--white-color) !important
+}
+
+#project-icon {
+  float: left;
+  height: 32px;
+  width: 32px
+}
+
+#project-description {
+  margin: 0;
+  padding: 0
+}
+
+.ui-helper-hidden-accessible {
+  display: none
+}
+
+.ui-menu {
+  background: var(--white-color);
+  padding: 5px 20px 20px;
+  right: 0 !important;
+  max-height: 200px;
+  overflow: hidden;
+  border-radius: 0 0 25px 25px;
+  z-index: 9999;
+  box-shadow: 0 13px 20px 0 rgba(0, 0, 0, .07)
+}
+
+@media(max-width:575px) {
+  .ui-menu {
+    width: calc(100% - 30px) !important
+  }
+}
+
+@media(min-width:576px) {
+  .ui-menu {
+    max-width: 510px !important
+  }
+}
+
+@media(min-width:768px) {
+  .ui-menu {
+    max-width: 690px !important
+  }
+}
+
+@media(min-width:992px) {
+  .ui-menu {
+    max-width: 610px !important
+  }
+}
+
+@media(min-width:1200px) {
+  .ui-menu {
+    max-width: 730px !important
+  }
+}
+
+.ui-menu-item a {
+  color: var(--text-color);
+  padding: 8px 0;
+  font-size: 15px
+}
+
+.ui-menu-item a:hover {
+  color: var(--primary-color)
+}
+
+.ui-menu-item:not(:last-child) {
+  border-bottom: 1px solid #e8e8e8
+}
+
+.ui-menu-item * {
+  display: none
+}
+
+.ui-menu-item .ui-corner-all {
+  display: block
+}
+
+.form-control {
+  height: 50px;
+  border-radius: 25px;
+  border: 0;
+  padding: 0 20px
+}
+
+.form-control:focus {
+  border: 0;
+  box-shadow: none !important
+}
+
+textarea.form-control {
+  height: 150px;
+  padding: 20px
+}
+
+.icon {
+  font-size: 40px
+}
+
+.shadow {
+  box-shadow: 0 5px 15px var(--shadow-color) !important;
+  transition: .3s ease
+}
+
+.shadow-bottom {
+  box-shadow: 0 1px 0 var(--shadow-color), 0 1px 6px var(--shadow-color)
+}
+
+.shadow:hover,
+.shadow:focus {
+  box-shadow: 0 14px 25px var(--shadow-color) !important
+}
+
+.content * {
+  margin-bottom: 20px
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 15px;
+  display: block;
+  text-align: center
+}
+
+.content ul {
+  padding-left: 0;
+  margin-bottom: 20px
+}
+
+.content ul li {
+  padding-inline-start: 20px;
+  position: relative
+}
+
+.content ul li::before {
+  position: absolute;
+  content: '';
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  opacity: .3;
+  inset-inline-start: 0;
+  top: 8px
+}
+
+.list-styled li {
+  padding-inline-start: 20px;
+  position: relative
+}
+
+.list-styled li::before {
+  position: absolute;
+  content: '';
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  opacity: .3;
+  inset-inline-start: 0;
+  top: 17px
+}
+
+.post-meta {
+  color: var(--text-color);
+  font-style: italic;
+  font-size: 14px
+}
+
+blockquote {
+  font-size: 20px !important;
+  color: var(--text-color-dark);
+  padding: 20px 40px;
+  border-left: 2px solid var(--primary-color);
+  margin: 40px 0;
+  font-weight: 700;
+  background: var(--light-color)
+}
+
+blockquote p {
+  margin-bottom: 0 !important
+}
+
+.pagination {
+  justify-content: space-between
+}
+
+.pagination a {
+  color: var(--primary-color)
+}
+
+.pagination i {
+  font-size: 15px;
+  line-height: 1.8
+}
+
+#accordion i {
+  font-size: 14px;
+  line-height: 2
+}
+
+table {
+  text-align: left;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  border: 1px solid #dee2e6
+}
+
+table td,
+table th {
+  padding: .75rem;
+  vertical-align: top;
+  border: 1px solid #dee2e6;
+  margin-bottom: 0
+}
+
+thead {
+  background: #ececec;
+  margin-bottom: 0
+}
+
+tbody {
+  background: #f8f8f8;
+  margin-bottom: 0
+}
+
+.notices {
+  margin: 2rem 0;
+  position: relative
+}
+
+.notices p {
+  padding: 10px
+}
+
+.notices p::before {
+  position: absolute;
+  top: 2px;
+  color: #fff;
+  font-family: themify;
+  font-weight: 900;
+  content: "\e717";
+  left: 10px
+}
+
+.notices.note p {
+  border-top: 30px solid #6ab0de;
+  background: #e7f2fa
+}
+
+.notices.note p::after {
+  content: 'Note';
+  position: absolute;
+  top: 2px;
+  color: #fff;
+  left: 2rem
+}
+
+.notices.tip p {
+  border-top: 30px solid #78c578;
+  background: #e6f9e6
+}
+
+.notices.tip p::after {
+  content: 'Tip';
+  position: absolute;
+  top: 2px;
+  color: #fff;
+  left: 2rem
+}
+
+.notices.info p {
+  border-top: 30px solid #f0b37e;
+  background: #fff2db
+}
+
+.notices.info p::after {
+  content: 'Info';
+  position: absolute;
+  top: 2px;
+  color: #fff;
+  left: 2rem
+}
+
+.notices.warning p {
+  border-top: 30px solid #e06f6c;
+  background: #fae2e2
+}
+
+.notices.warning p::after {
+  content: 'Warning';
+  position: absolute;
+  top: 2px;
+  color: #fff;
+  left: 2rem
+}
+
+.sidebar {
+  background-color: var(--white-color);
+  position: sticky;
+  top: 50px;
+  margin-bottom: 30px;
+  padding: 40px 10px 20px
+}
+
+.sidelist {
+  display: block
+}
+
+li.sidelist>a {
+  margin-left: 20px;
+  margin-bottom: 10px;
+  display: block;
+  font-size: 20px
+}
+
+li.sidelist li a {
+  margin: 0
+}
+
+.sidelist li.sidelist {
+  display: block
+}
+
+.sidelist li.sidelist.active a {
+  color: var(--primary-color)
+}
+
+.sidelist li.sidelist.active::before {
+  opacity: 1
+}
+
+.page-list li a {
+  display: none
+}
+
+.page-list li ul a {
+  display: block
+}
+
+.sidelist li a {
+  color: var(--text-color-dark);
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 0;
+  line-height: 1.4
+}
+
+p:empty,
+p a:empty {
+  display: none !important
+}
+
+pre {
+  display: block;
+  padding: 9.5px;
+  margin: 10px 0
+}
+
+code {
+  margin-bottom: 0 !important;
+  font-size: 100%
+}
+
+.back-btn {
+  position: relative
+}
+
+.back-btn::before {
+  position: absolute;
+  font-family: themify;
+  content: "\e6bc";
+  font-size: 25px;
+  height: 30px;
+  width: 40px;
+  background-color: var(--white-color);
+  color: inherit;
+  text-align: right;
+  z-index: 1;
+  left: -5px;
+  top: -5px
+}
+
+.ui-autocomplete-input {
+  border-bottom: 1px solid #d4d4d4 !important
+}
+
+.ui-autocomplete-input.active {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+  font-size: 14px
+}
+
+i {
+  transition: .2s ease
+}
+
+a:hover i {
+  color: var(--primary-color)
+}
+
+/* ئایکۆنەکانی ناو کارت و سۆشیاڵ — ڕەنگی خۆیان لە کاتی هۆڤەردا بمێننەوە */
+.feature-card:hover .feature-icon i,
+.social-links a:hover i {
+  color: inherit
+}
+
+pre code::-webkit-scrollbar {
+  height: 5px
+}
+
+pre code::-webkit-scrollbar-track {
+  background: #000
+}
+
+pre code::-webkit-scrollbar-thumb {
+  background: #888
+}
+
+.code-tabs {
+  border: 1px solid #dee2e6;
+  overflow: hidden;
+  margin: 20px 0
+}
+
+.code-tabs .tab-content {
+  padding: 20px 15px;
+  margin-bottom: 0
+}
+
+.code-tabs .tab-content .tab-pane {
+  margin-bottom: 0
+}
+
+.code-tabs .nav-tabs {
+  margin-bottom: 0
+}
+
+.code-tabs .nav-tabs .nav-item {
+  padding-left: 0;
+  border-right: 1px solid #dee2e6
+}
+
+.code-tabs .nav-tabs .nav-item .nav-link {
+  text-decoration: none;
+  font-weight: 500;
+  border: 0;
+  margin-bottom: 0
+}
+
+.code-tabs .nav-tabs .nav-item::before {
+  display: none
+}
+
+.code-tabs .nav-tabs .nav-item.active {
+  background: var(--primary-color)
+}
+
+.code-tabs .nav-tabs .nav-item.active .nav-link {
+  color: var(--white-color)
+}
+
+/* ===================================
+   دۆخی تاریک — ڕێکخستنی بەشەکانی تر
+   =================================== */
+[data-theme="dark"] thead {
+  background: #1e2230;
+  color: var(--text-color-dark)
+}
+
+[data-theme="dark"] tbody {
+  background: #171a25;
+  color: var(--text-color)
+}
+
+[data-theme="dark"] table td,
+[data-theme="dark"] table th {
+  border-color: var(--border-color)
+}
+
+[data-theme="dark"] .ui-menu {
+  background: var(--surface-color);
+  box-shadow: 0 13px 20px 0 var(--shadow-color)
+}
+
+[data-theme="dark"] .ui-menu-item:not(:last-child) {
+  border-bottom: 1px solid var(--border-color)
+}
+
+[data-theme="dark"] .form-control {
+  background-color: var(--surface-color);
+  color: var(--text-color-dark)
+}
+
+[data-theme="dark"] .back-btn::before {
+  background-color: var(--surface-color)
+}
+
+[data-theme="dark"] .card {
+  background-color: var(--surface-color);
+  border-color: var(--border-color)
+}
+
+[data-theme="dark"] img {
+  filter: brightness(.9)
+}
+
+[data-theme="dark"] .btn-primary {
+  color: var(--white-color)
+}
+
+/* بۆ خوێندنەوەی ئاسان لە دۆخی تاریک — لینک و دەقی شین کاڵتر دەکرێت */
+[data-theme="dark"] .text-primary {
+  color: #60a5fa !important
+}
+
+[data-theme="dark"] a:not(.btn) {
+  color: #60a5fa
+}
+
+[data-theme="dark"] a:not(.btn):hover,
+[data-theme="dark"] a:not(.btn):focus {
+  color: #93c5fd
+}
+
+/* ===================================
+   دوگمەی گۆڕینی دۆخ (Dark / Light)
+   سویچی نیومۆرفیک — خۆر و مانگ + بازنەی جوڵاو
+   =================================== */
+.theme-toggle {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 1040;
+  width: 48px;
+  height: 48px;
+  /* چوارگۆشەیی بە سووچی چەماوە — هاوشێوەی هەمبەرگەرەکە */
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  /* شوشەیی کانزایی — هاوشێوەی هەمبەرگەرەکە */
+  border: 1px solid rgba(255, 255, 255, .7);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  font-size: 19px;
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease
+}
+
+[data-theme="dark"] .theme-toggle {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
+}
+
+/* تەنها یەک ئایکۆن پیشان دەدرێت بەپێی دۆخەکە */
+.theme-toggle i {
+  position: relative;
+  z-index: 2;
+  transition: .25s ease
+}
+
+.theme-toggle .icon-sun {
+  color: #f59e0b;
+  display: none
+}
+
+.theme-toggle .icon-moon {
+  color: #3b5bdb;
+  display: inline-block
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  color: #f59e0b;
+  display: inline-block
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+  color: #6b7280;
+  display: none
+}
+
+.theme-toggle:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
+  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75)
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2)
+}
+
+/* ===================================
+   دوگمەی داگرتن — کریستاڵی شوشەیی سەوزی تۆخ (جێگیر)
+   =================================== */
+.download-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 1040;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 12px 28px;
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, rgba(6, 95, 70, 0.95) 0%, rgba(4, 120, 87, 0.92) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 24px rgba(4, 120, 87, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+[data-theme="dark"] .download-float {
+  color: #fff;
+  background: linear-gradient(135deg, rgba(5, 150, 105, 0.9) 0%, rgba(4, 120, 87, 0.9) 100%);
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.download-float .dl-icon {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  background: transparent;
+  color: #fff;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: none;
+}
+
+[data-theme="dark"] .download-float .dl-icon {
+  background: transparent;
+  color: #fff;
+  box-shadow: none;
+}
+
+.download-float .dl-text {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.45;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.download-float .dl-badge {
+  position: absolute;
+  top: -11px;
+  left: 16px;
+  background: linear-gradient(135deg, #ff5f6d, #e11d48);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(225, 29, 72, .45)
+}
+
+.download-float:hover,
+[data-theme="dark"] .download-float:hover {
+  filter: none;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 168, 89, 0.3);
+  color: #fff;
+}
+
+.download-float:hover .dl-icon,
+.download-float:hover i,
+[data-theme="dark"] .download-float:hover .dl-icon,
+[data-theme="dark"] .download-float:hover i {
+  color: #fff !important;
+  background: transparent !important;
+  transform: none !important;
+}
+
+/* جوڵەی نەرمی سەرەوە و خوارەوە */
+@keyframes float-y {
+
+  0%,
+  100% {
+    transform: translateY(0)
+  }
+
+  50% {
+    transform: translateY(-7px)
+  }
+}
+
+@media (max-width: 576px) {
+  .download-float {
+    bottom: 16px;
+    right: 16px;
+    padding: 9px 20px;
+    gap: 10px
+  }
+
+  .download-float .dl-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 16px
+  }
+
+  .download-float .dl-text {
+    font-size: 13px
+  }
+
+  .download-float .dl-badge {
+    top: -10px;
+    left: 12px;
+    font-size: 11px;
+    padding: 2px 12px
+  }
+}
+
+/* هەردوو ئایکۆنی خۆر و مانگ هەمیشە دیارن — بازنەکە (knob)
+   خۆی ئاماژە بە دۆخی چالاک دەکات */
+
+/* ===================================
+   دوگمەی هەمبەرگەری مۆدێرن
+   شینی کاڵ + گۆڕین بۆ ✕ لە کاتی کردنەوەدا
+   =================================== */
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, .7);
+  /* هەمان قەبارەی دوگمەی گۆڕینی دۆخ */
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  /* مەودا لە تەنیشتی شاشەکەوە */
+  margin-inline-end: 14px;
+  /* شوشەیی کانزایی — درەوشانەوەی کانزا */
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  outline: 0;
+  transition: .25s ease
+}
+
+[data-theme="dark"] .navbar-toggler {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
+}
+
+/* لە دۆخی تاریکدا ئایکۆنی هەمبەرگر کاڵ بێت — نەک شینی تۆخ */
+[data-theme="dark"] .toggler-icon span {
+  background: #dfe5f5
+}
+
+.navbar-toggler:focus {
+  outline: 0;
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), 0 0 0 3px rgba(110, 168, 255, .3)
+}
+
+.navbar-toggler:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
+  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75)
+}
+
+[data-theme="dark"] .navbar-toggler:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2)
+}
+
+.toggler-icon {
+  display: block;
+  width: 26px;
+  height: 20px;
+  position: relative;
+  transition: transform .25s ease
+}
+
+.toggler-icon span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--primary-color);
+  transition: .3s ease
+}
+
+.toggler-icon span:nth-child(1) {
+  top: 0
+}
+
+.toggler-icon span:nth-child(2) {
+  top: 50%;
+  transform: translateY(-50%)
+}
+
+.toggler-icon span:nth-child(3) {
+  bottom: 0
+}
+
+/* کاتێ مینۆوەکە دەکرێتەوە — ئایکۆنەکە دەبێتە زەربێک (✕) */
+.navbar-toggler[aria-expanded="true"] .toggler-icon span:nth-child(1) {
+  top: 8.5px;
+  transform: rotate(45deg)
+}
+
+.navbar-toggler[aria-expanded="true"] .toggler-icon span:nth-child(2) {
+  opacity: 0;
+  transform: translateX(-8px)
+}
+
+.navbar-toggler[aria-expanded="true"] .toggler-icon span:nth-child(3) {
+  bottom: auto;
+  top: 8.5px;
+  transform: rotate(-45deg)
+}
+
+/* مینۆوەکە لە دۆخی جێگیردا — تەنها لە مۆبایل باکگراوندی هەبێت
+   (لە شاشە گەورەکاندا شەفافە بۆ ئەوەی چوارگۆشەی ناشرین نەبێت) */
+@media (max-width: 991px) {
+  .navbar-fixed .navbar-collapse {
+    background: rgba(2, 0, 126, .95);
+    padding: 10px 0;
+    border-radius: 0 0 14px 14px
+  }
+
+  [data-theme="dark"] .navbar-fixed .navbar-collapse {
+    background: rgba(8, 9, 13, .95)
+  }
+}
+
+/* ===================================
+   ئایکۆنی سۆشیاڵ میدیای نوێ (FA6)
+   هەریەکەو بە ڕەنگی براندی خۆی — لە ناوەڕاست
+   =================================== */
+.social-links {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px
+}
+
+.social-links .list-inline-item {
+  margin: 0 !important
+}
+
+.social-links .list-inline-item a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  font-size: 18px;
+  border: 1px solid rgba(255, 255, 255, .7);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .08), inset 0 1px 0 rgba(255, 255, 255, .65);
+  transition: all 0.25s ease;
+}
+
+[data-theme="dark"] .social-links .list-inline-item a {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+}
+
+/* ڕەنگی براند بۆ هەر ئایکۆنێک */
+.social-links a.brand-facebook {
+  color: #1877f2
+}
+
+.social-links a.brand-instagram {
+  color: #e4405f
+}
+
+.social-links a.brand-telegram {
+  color: #229ed9
+}
+
+.social-links a.brand-whatsapp {
+  color: #25d366
+}
+
+.social-links a.brand-x {
+  color: #14171c
+}
+
+[data-theme="dark"] .social-links a.brand-x {
+  color: #f4f6fa
+}
+
+.social-links a.brand-youtube {
+  color: #ff0000
+}
+
+/* لە کاتی هۆڤەردا — پڕبوون بە ڕەنگی براندەکە */
+.social-links .list-inline-item a:hover {
+  transform: translateY(-4px) scale(1.08);
+  border-color: transparent
+}
+
+.social-links a.brand-facebook:hover {
+  background: #1877f2;
+  color: #fff
+}
+
+.social-links a.brand-instagram:hover {
+  background: #e4405f;
+  color: #fff
+}
+
+.social-links a.brand-telegram:hover {
+  background: #229ed9;
+  color: #fff
+}
+
+.social-links a.brand-whatsapp:hover {
+  background: #25d366;
+  color: #fff
+}
+
+.social-links a.brand-x:hover {
+  background: #000;
+  color: #fff
+}
+
+[data-theme="dark"] .social-links a.brand-x:hover {
+  background: #fff;
+  color: #000
+}
+
+.social-links a.brand-youtube:hover {
+  background: #ff0000;
+  color: #fff
+}
+
+/* ===================================
+   چاکسازی مۆدێرن و ڕیسپۆنسیڤ
+   =================================== */
+
+/* سکرولی نەرم بۆ لینکی ناوەوە */
+html {
+  scroll-behavior: smooth
+}
+
+/* فۆنتی ناوخۆیی بۆ هەموو توخمەکانی فۆرم و دوگمەکان */
+input,
+textarea,
+select,
+button {
+  font-family: var(--font-family)
+}
+
+/* ناوباری جێگیر لە کاتی سکرۆڵکردندا (لاپەڕەی سەرەتا) */
+/* هاوشێوەی بانەرەکە — شینە تۆخەکە بە شێوازی شوشەیی */
+.navbar-fixed {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background: rgba(2, 0, 126, .9) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 14px rgba(2, 0, 126, .3);
+  padding: 10px 0 !important;
+  animation: navbar-slide-down .28s ease
+}
+
+[data-theme="dark"] .navbar-fixed {
+  background: rgba(8, 9, 13, .88) !important;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, .5)
+}
+
+@keyframes navbar-slide-down {
+  from {
+    transform: translateY(-100%)
+  }
+
+  to {
+    transform: translateY(0)
+  }
+}
+
+/* دوگمەکانی بانەرەکە (لە جیاتی خانەی گەڕان) */
+/* ستوونی: پیلەکە لە سەرەوە، دوو دوگمەکە لە خوارەوە */
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+.hero-row-top {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.hero-row-bottom {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.hero-row-bottom .btn {
+  width: 100%;
+  max-width: 380px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* پیلەکە کاتێ لەناو بانەرەکەدایە — جێگیر نەبێت لە خوارەوەی شاشە */
+.banner .download-float {
+  position: static;
+  margin-top: 0;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* دەقی تایپکراو — وەسفی تایبەتمەندییەکان */
+.header-typing {
+  font-size: 20px;
+  font-weight: 700;
+  min-height: 30px;
+  margin-bottom: 24px
+}
+
+.typing-text {
+  /* زێڕین — دژە-ڕەنگی شینە تۆخەکە، لە هەردوو دۆخدا جوان دیارە */
+  color: #ffd166
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1.1em;
+  margin-inline-start: 4px;
+  border-radius: 2px;
+  background: #ffd166;
+  vertical-align: middle;
+  animation: typing-blink 1s steps(2, start) infinite
+}
+
+@keyframes typing-blink {
+  to {
+    visibility: hidden
+  }
+}
+
+@media (max-width: 768px) {
+  .header-typing {
+    font-size: 16px
+  }
+}
+
+.hero-actions .btn {
+  height: 50px;
+  padding: 0 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 15px;
+  text-transform: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .25)
+}
+
+.hero-actions .btn:hover {
+  transform: translateY(-2px)
+}
+
+/* دوگمەی دووەمی بانەر (تایبەتمەندییەکان) */
+.btn-outline-hero {
+  background: rgba(255, 255, 255, .08);
+  color: var(--white-color);
+  border: 1.5px solid rgba(255, 255, 255, .55)
+}
+
+.btn-outline-hero:hover {
+  background: var(--white-color);
+  color: var(--primary-color);
+  border-color: var(--white-color)
+}
+
+/* کارتەکان خەتێکی خوارەوەی نەرم و خێراتر */
+a.px-4.py-5.bg-white.shadow {
+  border-radius: 14px;
+  transition: transform .25s ease, box-shadow .3s ease
+}
+
+a.px-4.py-5.bg-white.shadow:hover {
+  transform: translateY(-6px)
+}
+
+/* ===================================
+   بەشی تایبەتمەندییەکان — مۆدێرن و شیک
+   =================================== */
+.section-badge {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary-color);
+  background: rgba(2, 0, 126, .07);
+  border: 1px solid rgba(2, 0, 126, .18);
+  padding: 6px 22px;
+  border-radius: 50px;
+  margin-bottom: 18px
+}
+
+[data-theme="dark"] .section-badge {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, .1);
+  border-color: rgba(96, 165, 250, .28)
+}
+
+.section-subtitle {
+  max-width: 560px;
+  margin: -20px auto 0;
+  font-size: 16px;
+  line-height: 1.8
+}
+
+.feature-card {
+  display: block;
+  text-align: center;
+  padding: 44px 28px;
+  border-radius: 20px;
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 5px 15px var(--shadow-color);
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease
+}
+
+.feature-card::before {
+  /* هێڵێکی گڕادیێنتی لە سەرەوە — لە کاتی هۆڤەردا دەردەکەوێت */
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3b5bdb, #60a5fa, #3b5bdb);
+  opacity: 0;
+  transition: opacity .3s ease
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(59, 91, 219, .5);
+  box-shadow: 0 18px 34px var(--shadow-color)
+}
+
+.feature-card:hover::before {
+  opacity: 1
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  font-size: 30px;
+  margin-bottom: 24px;
+  transition: transform .3s ease
+}
+
+.feature-card:hover .feature-icon {
+  transform: scale(1.12) rotate(-8deg)
+}
+
+.icon-blue {
+  background: rgba(59, 91, 219, .12);
+  color: #3b5bdb
+}
+
+.icon-purple {
+  background: rgba(138, 93, 255, .12);
+  color: #8a5dff
+}
+
+.icon-green {
+  background: rgba(37, 211, 102, .14);
+  color: #1fae55
+}
+
+.icon-orange {
+  background: rgba(245, 158, 11, .12);
+  color: #f59e0b
+}
+
+.icon-pink {
+  background: rgba(236, 72, 153, .12);
+  color: #ec4899
+}
+
+.icon-teal {
+  background: rgba(20, 184, 166, .12);
+  color: #14b8a6
+}
+
+.feature-card h3 {
+  color: var(--text-color-dark);
+  font-size: 22px
+}
+
+.feature-card p {
+  font-size: 15px;
+  line-height: 1.8
+}
+
+/* کارتی CTA — بانگهێشتی پەیوەندی */
+.cta-card {
+  border-radius: 20px;
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 5px 15px var(--shadow-color)
+}
+
+.cta-card .btn {
+  border-radius: 10px
+}
+
+/* فۆرمی پەیوەندی */
+.form-control {
+  background-color: var(--surface-color);
+  color: var(--text-color-dark);
+  transition: background-color .3s ease, box-shadow .2s ease
+}
+
+.form-control::placeholder {
+  color: var(--text-color);
+  opacity: .7
+}
+
+/* وێنەکان هەرگیز لە شاشەی بچووک دەرنەچێن */
+img {
+  max-width: 100%
+}
+
+iframe {
+  max-width: 100%
+}
+
+/* بۆشایی باشتر لە مۆبایل */
+@media (max-width: 768px) {
+  h1,
+  .h1 {
+    font-size: 32px
+  }
+
+  h2,
+  .h2 {
+    font-size: 26px
+  }
+
+  .btn {
+    padding: 14px 30px
+  }
+}
+
+/* دۆخی کەمکردنەوەی جوڵە بۆ بەکارهێنەران */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important
+  }
+}
+
+/* ===================================
+   دۆخی تاریک — ڕەنگی گونجاو بۆ هۆڤەر
+   و وردەکارییەکان (لە جیاتی شینە تۆخەکە)
+   =================================== */
+[data-theme="dark"] a:hover i {
+  color: #60a5fa
+}
+
+[data-theme="dark"] .feature-card:hover {
+  border-color: rgba(96, 165, 250, .55)
+}
+
+[data-theme="dark"] .feature-card::before {
+  background: linear-gradient(90deg, #60a5fa, #93c5fd, #60a5fa)
+}
+
+/* ئایکۆنەکانی کارتەکان — کاڵتر بۆ دیاربوون لە تاریکدا */
+[data-theme="dark"] .icon-blue {
+  background: rgba(96, 165, 250, .14);
+  color: #60a5fa
+}
+
+[data-theme="dark"] .icon-purple {
+  background: rgba(179, 154, 255, .14);
+  color: #b39aff
+}
+
+[data-theme="dark"] .icon-green {
+  background: rgba(74, 222, 128, .14);
+  color: #4ade80
+}
+
+[data-theme="dark"] .icon-orange {
+  background: rgba(251, 191, 36, .14);
+  color: #fbbf24
+}
+
+[data-theme="dark"] .icon-pink {
+  background: rgba(244, 114, 182, .14);
+  color: #f472b6
+}
+
+[data-theme="dark"] .icon-teal {
+  background: rgba(45, 212, 191, .14);
+  color: #2dd4bf
+}
+
+[data-theme="dark"] .pagination a {
+  color: #60a5fa
+}
+
+[data-theme="dark"] .list-styled li::before,
+[data-theme="dark"] .content ul li::before {
+  background: #60a5fa
+}
+
+[data-theme="dark"] blockquote {
+  border-color: #60a5fa
+}
+
+/* ===================================
+   دوگمەکان — Liquid Glass کانزایی
+   درەوشانەوەی شلەمەنی + بلوڕکردنی شوشە
+   =================================== */
+.btn {
+  border-radius: 12px;
+  overflow: hidden
+}
+
+/* پڕشنگەکەی سەرەوە — درەوشانەوەی شلە لەسەر هەموو دوگمەکان */
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 55%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .32), rgba(255, 255, 255, .02));
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity .25s ease
+}
+
+/* دوگمە نیلییەکان (پەیوەندی/ناردن) — نیلی پڕشنگی شل */
+.btn-primary {
+  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
+  border: 1px solid rgba(255, 255, 255, .32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38), inset 0 -2px 6px rgba(0, 0, 0, .28), 0 10px 24px rgba(2, 0, 126, .35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px)
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, #1611c4 0%, #0604a0 55%, #02006e 100%);
+  border-color: rgba(255, 255, 255, .45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 -2px 6px rgba(0, 0, 0, .28), 0 14px 30px rgba(2, 0, 126, .45);
+  transform: translateY(-2px)
+}
+
+/* دوگمەکانی بانەر — هاوشێوەی هەمبەرگر: شوشەیی کانزایی */
+.hero-actions .btn-primary,
+.btn-outline-hero {
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  color: var(--primary-color);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px)
+}
+
+.hero-actions .btn-primary:hover,
+.hero-actions .btn-primary:focus,
+.btn-outline-hero:hover,
+.btn-outline-hero:focus {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
+  border-color: rgba(255, 255, 255, .85);
+  color: var(--primary-color);
+  transform: translateY(-2px)
+}
+
+[data-theme="dark"] .hero-actions .btn-primary,
+[data-theme="dark"] .btn-outline-hero {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  color: #dfe5f5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
+}
+
+[data-theme="dark"] .hero-actions .btn-primary:hover,
+[data-theme="dark"] .btn-outline-hero:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
+  border-color: rgba(255, 255, 255, .3);
+  color: #fff
+}
+
+/* پڕشنگەکە لابەرە — وەک هەمبەرگر، تەنها لێواری ڕووناکی سەرەوە */
+.hero-actions .btn::before {
+  display: none
+}
+
+[data-theme="dark"] .btn-primary {
+  border-color: rgba(255, 255, 255, .28)
+}
+
+/* ===================================
+   دوگمەی داگرتن — شوشەیی کانزایی (هاوشێوەی دوگمەی تایبەتمەندییەکان)
+   =================================== */
+.hero-actions .btn-play {
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  color: var(--primary-color);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hero-actions .btn-play:hover,
+.hero-actions .btn-play:focus {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
+  border-color: rgba(255, 255, 255, .85);
+  color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .hero-actions .btn-play {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  color: #dfe5f5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+}
+
+[data-theme="dark"] .hero-actions .btn-play:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
+  border-color: rgba(255, 255, 255, .3);
+  color: #fff;
+}
+
+/* ===================================
+   لاپەڕەی سەرەتا — کارتی شوشەیی گەورە
+   باکگراوندی جێگیر + ناوەڕۆک لەناو کریستاڵ
+   =================================== */
+.home-page {
+  /* هەمان گڕادیێنتی بانەرەکە — لە کاتی سکرۆڵکردندا جێگیر دەمێنێتەوە */
+  background: linear-gradient(180deg, #02007e 0%, #05044f 55%, #090847 100%);
+  background-attachment: fixed
+}
+
+[data-theme="dark"] .home-page {
+  background: linear-gradient(180deg, #0b0d10 0%, #10131a 60%, #0c0e13 100%);
+  background-attachment: fixed
+}
+
+.main-glass {
+  max-width: 1240px;
+  margin: 60px auto 0;
+  padding: 0 15px 50px;
+  background: rgba(255, 255, 255, .82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 26px;
+  overflow: hidden
+}
+
+[data-theme="dark"] .main-glass {
+  background: rgba(255, 255, 255, .06);
+  border-color: rgba(255, 255, 255, .12)
+}
+
+/* کارتەکانی ناو کریستاڵەکە — کاڵتر بۆ جوانی زیاتر */
+.home-page .feature-card,
+.home-page .cta-card {
+  background: rgba(255, 255, 255, .6)
+}
+
+[data-theme="dark"] .home-page .feature-card,
+[data-theme="dark"] .home-page .cta-card {
+  background: rgba(255, 255, 255, .04)
+}
+
+/* فوتەرەکە — لەسەر باکگراوندی شین هەمان دۆخی بانەرەکە */
+.home-page footer.section p {
+  color: rgba(255, 255, 255, .85)
+}
+
+.home-page footer.section a:not(.social-links a) {
+  color: #cdd7ff
+}
+
+@media (max-width: 991px) {
+  .main-glass {
+    margin: 24px 10px 0
+  }
+}
+
+/* ===================================
+   مۆبایل — ناوەکە دەچێتە ناوەڕاست
+   و دوگمەی گۆڕینی دۆخ دەچێتە پێش ناوەکە
+   =================================== */
+.theme-toggle-nav {
+  /* لە ڕیزەکەی ناوبار دەمێنێتەوە — نەک هەڵواسراو */
+  position: static;
+  bottom: auto;
+  left: auto;
+  z-index: auto;
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  margin: 0;
+  flex: 0 0 auto
+}
+
+@media (max-width: 767px) {
+  /* سویچە هەڵواسراوەکە لە مۆبایل بشارەوە — ئەرکەکەی بۆ ناوبارەکەیە */
+  .theme-toggle:not(.theme-toggle-nav) {
+    display: none
+  }
+
+  .theme-toggle-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    /* ئاڵوگۆڕ: سویچەکە دەچێتە لای چەپ — مەوداکەش بۆ لای چەپ */
+    order: 3;
+    margin-inline-start: 0;
+    margin-inline-end: 14px
+  }
+
+  /* ئاڵوگۆڕ: هەمبەرگەرەکە دەچێتە لای ڕاست */
+  .navbar-toggler {
+    order: 0;
+    margin-inline-start: 14px;
+    margin-inline-end: 0
+  }
+
+  /* مینۆوەکە هەمیشە دواین بێت — بۆ ئەوەی سویچەکە لە ڕیزی سەرەوە جێگیر بێت */
+  .navbar-collapse {
+    order: 4
+  }
+
+  /* ناوەکە بە تەواوی لە ناوەڕاستی ڕیزی سەرەوەی ناوبارەکە
+     (23px = ناوەڕاستی ڕیزە 46px ـەکەی دوگمەکان) */
+  .navbar > .container {
+    position: relative
+  }
+
+  .navbar-brand {
+    position: absolute;
+    left: 50%;
+    top: 23px;
+    transform: translate(-50%, -50%);
+    margin: 0
+  }
+}
+
+/* ===================================
+   دوگمەی گەڕانەوە بۆ سەرەوە (Back to Top)
+   لە خوارەوە لای ڕاست (سەروی دوگمەی داگرتن)
+   =================================== */
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 88px;
+  left: auto;
+  z-index: 1039;
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .7);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  color: #0f172a;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] .back-to-top {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+  color: #ffffff;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
+  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75);
+}
+
+[data-theme="dark"] .back-to-top:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2);
+}
+
+/* ===================================
+   مۆدالی کڕینی وەشانی پێشکەوتوو (PRO Modal) — کریستاڵی شوشەیی
+   =================================== */
+.pro-modal-content {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  color: #0f172a;
+}
+
+[data-theme="dark"] .pro-modal-content {
+  background: rgba(15, 23, 42, 0.95);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  color: #f8fafc;
+}
+
+.pro-modal-content .modal-header .close {
+  color: inherit;
+  opacity: 0.8;
+}
+
+.pro-modal-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(245, 158, 11, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* ===================================
+   دوگمەی گۆڵدنی کریستاڵی شوشەیی (کڕینی وەشانی پێشکەوتوو)
+   =================================== */
+.btn-gold-hero {
+  height: 50px;
+  padding: 0 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.95) 0%, rgba(245, 158, 11, 0.9) 50%, rgba(217, 119, 6, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: all 0.25s ease;
+}
+
+.btn-gold-hero:hover,
+.btn-gold-hero:focus {
+  color: #ffffff;
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(245, 158, 11, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="dark"] .btn-gold-hero {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.88) 0%, rgba(217, 119, 6, 0.82) 50%, rgba(180, 83, 9, 0.88) 100%);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .btn-gold-hero:hover {
+  filter: brightness(1.12);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* ===================================
+   کارتی پلانی بەشداریکردن — کریستاڵی شوشەیی مۆدێرن
+   =================================== */
+.pricing-crystal-card {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 15px 35px rgba(23, 43, 99, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+}
+
+[data-theme="dark"] .pricing-crystal-card {
+  background: rgba(30, 41, 59, 0.65);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.pricing-crystal-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 22px 50px rgba(23, 43, 99, 0.16), inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+[data-theme="dark"] .pricing-crystal-card:hover {
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.pricing-card-popular {
+  border: 2px solid #fbbf24 !important;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.1) 0%, rgba(255, 255, 255, 0.85) 60%);
+}
+
+[data-theme="dark"] .pricing-card-popular {
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.14) 0%, rgba(30, 41, 59, 0.8) 60%);
+  border-color: #fbbf24 !important;
+}
+
+.popular-badge {
+  position: absolute;
+  top: 20px;
+  left: -35px;
+  background: linear-gradient(135deg, #fbbf24, #d97706);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 40px;
+  transform: rotate(-45deg);
+  box-shadow: 0 6px 15px rgba(245, 158, 11, 0.4);
+  letter-spacing: 0.5px;
+}
+
+.pricing-icon-wrap {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: inset 0 0 0 1px rgba(37, 99, 235, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.pricing-crystal-card:hover .pricing-icon-wrap {
+  transform: scale(1.1) rotate(6deg);
+}
+
+.pricing-icon-wrap-gold {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+  box-shadow: inset 0 0 0 1px rgba(245, 158, 11, 0.25);
+}
+
+.pricing-icon-wrap-teal {
+  background: rgba(20, 184, 166, 0.15);
+  color: #14b8a6;
+  box-shadow: inset 0 0 0 1px rgba(20, 184, 166, 0.25);
+}
+
+[data-theme="dark"] .pricing-icon-wrap {
+  background: rgba(255, 255, 255, 0.12);
+  color: #60a5fa;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+/* ===================================
+   دوگمەی دەستپێبکە بۆ کارتەکانی نرخ (Pricing Buttons)
+   =================================== */
+.pricing-btn {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #02007e 0%, #0b07a8 50%, #01005c 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 20px rgba(2, 0, 126, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: all 0.25s ease;
+}
+
+.pricing-btn:hover,
+.pricing-btn:focus {
+  color: #ffffff !important;
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(2, 0, 126, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+[data-theme="dark"] .pricing-btn {
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 50%, #1d4ed8 100%);
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+[data-theme="dark"] .pricing-btn:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+[data-theme="dark"] .pricing-icon-wrap-gold {
+  background: rgba(251, 191, 36, 0.18);
+  color: #fbbf24;
+}
+
+[data-theme="dark"] .pricing-icon-wrap-teal {
+  background: rgba(45, 212, 191, 0.18);
+  color: #2dd4bf;
+}
+
+.pricing-crystal-card h3 {
+  color: var(--text-color-dark);
+}
+
+.pricing-desc {
+  color: var(--text-color);
+  font-size: 14px;
+}
+
+.price-box {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+}
+
+.price-box .amount {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--text-color-dark);
+  letter-spacing: -1px;
+}
+
+.price-box .currency {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .price-box .currency {
+  color: #60a5fa;
+}
+
+.price-box .period {
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.pricing-features {
+  display: inline-block;
+  text-align: right;
+}
+
+.pricing-features li {
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: var(--text-color-dark);
+  display: flex;
+  align-items: center;
+}
+
+/* ===================================
+   تەواوکاری ناوەڕاستچن (Center) بۆ ناونیشانەکان و دەقەکان
+   =================================== */
+html[dir="rtl"] .section-title,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6,
+html[dir="rtl"] p {
+  text-align: center !important;
+}
+
+html[dir="rtl"] .pricing-features {
+  display: inline-block;
+  text-align: center !important;
+}
+
+html[dir="rtl"] #accordion .card,
+html[dir="rtl"] #accordion .card-header,
+html[dir="rtl"] #accordion .card-body {
+  text-align: center !important;
+  direction: rtl !important;
+}
+
+html[dir="rtl"] #accordion .card-link {
+  text-align: center !important;
+  direction: rtl !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 15px !important;
+}
+
+.faq-header-card {
+  background: var(--surface-color);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center !important;
+  margin-bottom: 35px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+html[dir="rtl"] .faq-header-card h2,
+html[dir="rtl"] .faq-header-card .section-title,
+.faq-header-card h2,
+.faq-header-card .section-title {
+  margin-bottom: 0 !important;
+  text-align: center !important;
+}
+
+@media (max-width: 576px) {
+  .back-to-top {
+    bottom: 78px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}
+
+/* ===================================
+   دوگمەکانی سۆشیاڵ میدیا لە کۆتایی لاپەڕە (Liquid Glass)
+   =================================== */
+.social-cta-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.social-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, .7);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  color: #1e293b;
+  text-decoration: none !important;
+}
+
+[data-theme="dark"] .social-cta-btn {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+  border-color: rgba(255, 255, 255, .22);
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+}
+
+.social-cta-btn span {
+  color: inherit !important;
+}
+
+[data-theme="dark"] .social-cta-btn span {
+  color: #fff !important;
+}
+
+.social-cta-btn i {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.social-cta-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  color: #fff !important;
+  border-color: transparent;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.social-cta-btn:hover span {
+  color: #fff !important;
+}
+
+.social-cta-btn.btn-facebook:hover {
+  background: #1877f2;
+  box-shadow: 0 8px 24px rgba(24, 119, 242, 0.4);
+}
+
+.social-cta-btn.btn-email:hover {
+  background: #ea4335;
+  box-shadow: 0 8px 24px rgba(234, 67, 53, 0.4);
+}
+
+.social-cta-btn.btn-telegram:hover {
+  background: #229ed9;
+  box-shadow: 0 8px 24px rgba(34, 158, 217, 0.4);
+}
+
+.social-cta-btn.btn-youtube:hover {
+  background: #ff0000;
+  box-shadow: 0 8px 24px rgba(255, 0, 0, 0.4);
+}
+
+.social-cta-btn.btn-facebook i { color: #1877f2; }
+.social-cta-btn.btn-email i { color: #ea4335; }
+.social-cta-btn.btn-telegram i { color: #229ed9; }
+.social-cta-btn.btn-youtube i { color: #ff0000; }
+
+.social-cta-btn:hover i {
+  color: #fff !important;
+  transform: scale(1.15);
+}
+
+/* ===================================
+   کارتی ئاگاداری لکوید گڵاسی (جێگیر و بێ جووڵە)
+   =================================== */
+.pricing-notice-glass {
+  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(2, 0, 126, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+[data-theme="light"] .pricing-notice-glass {
+  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(2, 0, 126, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+[data-theme="dark"] .pricing-notice-glass {
+  background: linear-gradient(135deg, #1611c4 0%, #0604a0 55%, #02006e 100%);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* ===================================
+   ستایلی ناوی GoRaN لە کۆپی ڕایت (سووری تۆخ و گەورە)
+   =================================== */
+.copyright-name {
+  color: #b91c1c !important;
+  font-weight: 800 !important;
+  font-size: 1.2rem !important;
+  text-decoration: none !important;
+  display: inline-block;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+[data-theme="dark"] .copyright-name {
+  color: #f87171 !important;
+}
+
+.copyright-name:hover {
+  color: #ef4444 !important;
+  transform: scale(1.05);
+}
+
+/* ===================================
+   جێگیرکردنی ئاراستەی فووتەر (بێ گۆڕان لە کاتی گۆڕینی زمان)
+   =================================== */
+footer.section,
+footer.section .container,
+footer.section .row,
+footer.section .col-12 {
+  direction: ltr !important;
+  text-align: center !important;
+}
+
+footer.section .social-links {
+  direction: ltr !important;
+  justify-content: center !important;
+}
+
+footer.section p {
+  direction: ltr !important;
+  text-align: center !important;
+}
+
+
+
+
+
+
+
+
+

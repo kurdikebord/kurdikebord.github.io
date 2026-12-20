@@ -1,292 +1,682 @@
 <!DOCTYPE html>
 <html lang="ckb" dir="rtl">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        
-        <!-- SEO Meta Tags -->
-        <meta name="description" content="دەربارەی پرۆژەی KurdiKebord - تەختەکلیلی کوردی">
-        <meta name="author" content="GoRaN">
 
-        <!-- OG Meta Tags -->
-        <meta property="og:site_name" content="KurdiKebord" />
-        <meta property="og:site" content="https://kurdikebord.github.io/" />
-        <meta property="og:title" content="دەربارەی پرۆژەکە - KurdiKebord"/>
-        <meta property="og:description" content="ئامانج لە دروستکردنی ئەم پرۆژەیە بەرەوپێشبردنی ئاستی زمانی کوردی و خزمەتکردنی تاکی کوردە" />
-        <meta property="og:image" content="wena/header-illustration.svg" />
-        <meta property="og:url" content="https://kurdikebord.github.io/" />
-        <meta name="twitter:card" content="summary_large_image">
+<head>
+  <meta charset="utf-8">
+  <title>KurdiKebord | دەربارە - About Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="دەربارەی تەختەکلیلی کوردی — KurdiKebord">
 
-        <!-- Webpage Title -->
-        <title>دەربارەی پرۆژەکە - KurdiKebord</title>
-        
-        <!-- Styles -->
-        <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-        <link href="assets/css/fontawesome-all.min.css" rel="stylesheet">
-        <link href="assets/css/swiper.css" rel="stylesheet">
-        <link href="assets/css/styles.css" rel="stylesheet">
-        
-        <!-- Favicon  -->
-        <link rel="icon" href="wena/favicon.png">
-    </head>
-    <body>
-        
-        <!-- Navigation -->
-        <nav id="navbarExample" class="navbar navbar-expand-lg fixed-top navbar-light" aria-label="Main navigation">
-            <div class="container">
+  <!-- گۆڕینی دۆخ پێش بارکردنی CSS -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) { }
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 
-                <!-- Image Logo -->
-                <!-- <a class="navbar-brand logo-image" href="index.html"><img src="wena/logo.svg" alt="alternative"></a>  -->
+  <!-- ** CSS Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!--Favicon-->
+  <link rel="icon" href="images/favicon.png" type="image/x-icon">
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Zain:300,400,700&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link href="assets/style.css" rel="stylesheet" media="screen" />
 
-                <!-- Text Logo - Modern design -->
-                <a class="navbar-brand logo-text" href="index.html">KurdiKebord</a>
+  <style>
+    html[dir="rtl"] body,
+    html[dir="rtl"] .privacy-block,
+    html[dir="rtl"] .privacy-notice {
+      direction: rtl;
+      text-align: right;
+    }
+    html[dir="ltr"] body,
+    html[dir="ltr"] .privacy-block,
+    html[dir="ltr"] .privacy-notice {
+      direction: ltr;
+      text-align: left;
+    }
 
-                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle color theme">
-                    <span class="theme-toggle__sun" aria-hidden="true"><i class="fas fa-sun"></i></span>
-                    <span class="theme-toggle__thumb" aria-hidden="true"></span>
-                    <span class="theme-toggle__moon" aria-hidden="true"><i class="fas fa-moon"></i></span>
-                </button>
+    html[dir="rtl"] .lang-en,
+    html[lang="ckb"] .lang-en,
+    html[lang="ku"] .lang-en {
+      display: none !important;
+    }
+    html[dir="ltr"] .lang-ku,
+    html[lang="en"] .lang-ku {
+      display: none !important;
+    }
 
-                <button class="navbar-toggler" type="button" id="navbarSideCollapse" aria-label="Toggle navigation">
-                    <span class="hamburger-line line-top"></span>
-                    <span class="hamburger-line line-middle"></span>
-                    <span class="hamburger-line line-bottom"></span>
-                </button>
+    .privacy-page {
+      padding: 60px 0 80px;
+      min-height: 100vh;
+    }
+    .privacy-header-card {
+      background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
+      padding: 50px 30px;
+      border-radius: 20px;
+      text-align: center !important;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 12px 32px rgba(2, 0, 126, 0.25);
+      color: #ffffff;
+    }
+    .privacy-header-card .text-muted {
+      color: rgba(255, 255, 255, 0.88) !important;
+    }
+    .privacy-block {
+      margin-bottom: 25px;
+      padding: 35px;
+      background: var(--surface-color);
+      border-radius: 16px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+      transition: all 0.3s ease;
+    }
+    .privacy-block h3 {
+      font-weight: 800;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--primary-color);
+    }
+    [data-theme="dark"] .privacy-block h3 {
+      color: #60a5fa;
+    }
+    .privacy-block p {
+      line-height: 1.85;
+      font-size: 1.05rem;
+      margin-bottom: 16px;
+    }
 
-                <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
-                    <ul class="navbar-nav ms-auto navbar-nav-scroll">
-                        <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="index.html">سەرەتا</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#features">تایبەتمەندییەکان</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#details">زانیاری</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#pricing">نرخ</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link active dropdown-toggle" href="#" id="dropdown01" data-bs-toggle="dropdown" aria-expanded="false">زیاتر</a>
-                            <ul class="dropdown-menu" aria-labelledby="dropdown01">
-                                <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+    /* ===== About page: header, stats, timeline, values, CTA ===== */
+    .about-title {
+      color: #fff;
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.7;
+      margin: 0;
+    }
+    @media (max-width: 575px) {
+      .about-title { font-size: 1.35rem; }
+    }
+    .about-mission { text-align: center; }
+    .about-mission p {
+      font-size: 1.12rem;
+      line-height: 2;
+      margin-bottom: 0;
+      color: var(--text-color-dark);
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      margin-bottom: 25px;
+    }
+    .about-stat {
+      background: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px 14px;
+      text-align: center;
+      transition: transform .3s ease, border-color .3s ease;
+    }
+    .about-stat:hover {
+      transform: translateY(-4px);
+      border-color: rgba(59, 91, 219, .45);
+    }
+    .about-stat-num {
+      font-size: 2.3rem;
+      font-weight: 900;
+      line-height: 1.1;
+      color: #2563eb;
+      margin-bottom: 6px;
+      direction: ltr;
+    }
+    [data-theme="dark"] .about-stat-num { color: #60a5fa; }
+    .about-stat-label {
+      margin: 0;
+      font-size: .95rem;
+      font-weight: 600;
+    }
+    .about-section-title {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+    .about-section-title h2 { color: var(--text-color-dark); }
+    .about-timeline {
+      position: relative;
+      padding-inline-start: 28px;
+    }
+    .about-timeline::before {
+      content: '';
+      position: absolute;
+      inset-inline-start: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: var(--border-color);
+    }
+    .about-timeline-item {
+      position: relative;
+      padding-bottom: 18px;
+    }
+    .about-timeline-item:last-child { padding-bottom: 0; }
+    .about-timeline-dot {
+      position: absolute;
+      inset-inline-start: -28px;
+      top: 24px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 3px solid var(--surface-color);
+      box-shadow: 0 0 0 1px var(--border-color);
+      z-index: 1;
+    }
+    .about-dot-blue { background: #2563eb; }
+    .about-dot-teal { background: #14b8a6; }
+    .about-dot-amber { background: #f59e0b; }
+    .about-timeline-card {
+      background: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .about-timeline-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .about-timeline-head h4 {
+      margin: 0;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .about-year {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+    .about-blue { color: #2563eb; }
+    .about-teal { color: #0d9488; }
+    .about-amber { color: #d97706; }
+    [data-theme="dark"] .about-blue { color: #60a5fa; }
+    [data-theme="dark"] .about-teal { color: #2dd4bf; }
+    [data-theme="dark"] .about-amber { color: #fbbf24; }
+    .about-year.about-blue { background: rgba(37, 99, 235, .1); }
+    .about-year.about-teal { background: rgba(20, 184, 166, .12); }
+    .about-year.about-amber { background: rgba(245, 158, 11, .14); }
+    .about-timeline-card p { margin: 0; }
+    .about-values {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 25px;
+    }
+    .about-value-card {
+      background: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 30px 22px;
+      text-align: center;
+      height: 100%;
+      transition: transform .3s ease, border-color .3s ease;
+    }
+    .about-value-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(59, 91, 219, .45);
+    }
+    .about-value-card .feature-icon {
+      width: 64px;
+      height: 64px;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+    .about-value-card h4 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .about-value-card p {
+      margin: 0;
+      font-size: .97rem;
+      line-height: 1.8;
+    }
+    .about-cta {
+      text-align: center;
+      padding: 44px 26px;
+    }
+    .about-cta h3 {
+      justify-content: center;
+      border-bottom: 0;
+      padding-bottom: 0;
+      margin-bottom: 10px;
+    }
+    .about-cta p { margin-bottom: 22px; }
+    .about-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .about-cta-actions .btn {
+      border-radius: 14px;
+      padding: 14px 26px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-transform: none;
+      font-size: 15px;
+    }
+    .about-btn-features {
+      background: var(--surface-color);
+      color: var(--text-color-dark) !important;
+      border: 1px solid var(--border-color);
+    }
+    .about-btn-features:hover {
+      color: var(--primary-color) !important;
+      border-color: var(--primary-color);
+    }
+    [data-theme="dark"] .about-btn-features:hover {
+      color: #60a5fa !important;
+      border-color: #60a5fa;
+    }
+    .about-btn-download {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #fff !important;
+    }
+    .about-btn-download:hover { filter: brightness(1.08); }
+    @media (max-width: 767px) {
+      .about-values { grid-template-columns: 1fr; }
+    }
+    .privacy-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 22px;
+      background: rgba(37, 99, 235, 0.08);
+      border-radius: 14px;
+      border: 1px solid rgba(37, 99, 235, 0.3);
+      border-left-width: 5px;
+      margin-bottom: 25px;
+    }
+    .privacy-notice i {
+      font-size: 2rem;
+      color: var(--primary-color);
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .privacy-language-switcher {
+      position: fixed;
+      left: 82px;
+      bottom: 24px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      height: 48px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .7);
+      background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+    [data-theme="dark"] .privacy-language-switcher {
+      background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+      border-color: rgba(255, 255, 255, .22);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+    }
+    .privacy-language-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--text-color-dark);
+      padding: 5px 14px;
+      height: 38px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+    }
+    .privacy-language-switcher button.active {
+      background: var(--primary-color);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    }
+    [data-theme="dark"] .privacy-language-switcher button.active {
+      background: #2563eb;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
+    }
+    .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    [data-theme="dark"] .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 767px) {
+      .privacy-language-switcher {
+        left: 20px;
+        bottom: 20px;
+      }
+    }
+  </style>
+</head>
 
-        <!-- Header Banner -->
-        <header class="ex-header">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xl-10 offset-xl-1 text-center">
-                        <span class="section-badge section-badge--blue">دەربارەی پرۆژەکە</span>
-                        <h1 class="mt-3 fs-3"><span class="fw-900 logo-text-about">تەختەکلیلی کوردی</span> — تەنها بەرنامەیەک نیە،
-بەڵکو هاوڕێیەکی زیکرەکی ڕۆژانەیە</h1>
-                    </div>
-                </div>
-            </div>
-        </header>
+<body>
+  <div class="privacy-language-switcher" aria-label="Language selector">
+    <button type="button" id="privacyLangKu" class="active" aria-label="Switch to Kurdish">کوردی</button>
+    <button type="button" id="privacyLangEn" aria-label="Switch to English">English</button>
+  </div>
 
-        <!-- Mission Section -->
-        <div class="py-5">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10 text-center">
-                        <p class="fs-5 mb-4 text-body-secondary">ئەم بەرنامەیە بۆ زیاتر بەرەوپێشبردنی ئاستی زمانی کوردی و خزمەتکردنی تاکی کورد دروستکراوە، تا بە تەختەکلیلێکی پێشکەوتووی ستانداردی کوردی بنوسن و بەدووربن لە بەکارهێنانی دەستەواژەی بێگانەو چیتر کیبۆردەکانی (فارسی، عەرەبی، لاتینی) نەبنە جێگرەوەی زمانی ڕەسەنی خۆمان، ئێمەش وەک هەموو گەلانی جیهان خاوەن تەختەکلیل و ڕێنووسی تایبەت بە خۆمان بین.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Stats Section -->
-        <div class="py-5 mb-4">
-            <div class="container">
-                <div class="row text-center g-4">
-                    <div class="col-6">
-                        <div class="glass-stat p-4">
-                            <div class="display-4 fw-900 text-primary mb-2">85k+</div>
-                            <p class="text-muted mb-0">بەکارهێنەری چالاک</p>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="glass-stat p-4">
-                            <div class="display-4 fw-900 text-primary mb-2">98%</div>
-                            <p class="text-muted mb-0">بەدڵبوونی بەکارهێنەران</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="row text-center mt-4">
-                    <div class="col-lg-8 mx-auto">
-                        <div class="glass-stat p-4">
-                            <div class="display-4 fw-900 text-primary mb-2">1M+</div>
-                            <p class="text-muted mb-0">کۆی گشتی داگرتنەکان</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="row text-center g-4 mt-4">
-                    <div class="col-6">
-                        <div class="glass-stat p-4">
-                            <div class="display-4 fw-900 text-primary mb-2">10+</div>
-                            <p class="text-muted mb-0">ساڵ پەرەپێدان</p>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="glass-stat p-4">
-                            <div class="display-4 fw-900 text-primary mb-2">4.8</div>
-                            <p class="text-muted mb-0">هەڵسەنگاندنی بەکارهێنەران</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Story Timeline -->
-        <div class="py-5">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h2 class="text-center mb-5"><span class="section-badge section-badge--teal">زانیاری پڕۆژەکە</span></h2>
-
-                        <div class="timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-marker bg-primary"></div>
-                                <div class="timeline-content glass-card p-4 mb-4">
-                                    <h3 class="h5 text-primary fw-700 mb-1">بیرۆکە</h3>
-                                    <span class="badge bg-primary bg-opacity-10 text-primary mb-3">٢٠١١</span>
-                                    <p class="mb-0">بیرۆکەی دروستکردنی ئەم بەرنامەیە دەگەڕێتەوە بۆ ساڵی ٢٠١١ کاتێک دەستمکرد بە کاری وەرگێڕان لە بەرنامەکانی کۆمپیوتەر و مۆبایلدا.</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-marker bg-teal"></div>
-                                <div class="timeline-content glass-card p-4 mb-4">
-                                    <h3 class="h5 text-teal fw-700 mb-1">پەرەپێدان</h3>
-                                    <span class="badge bg-teal bg-opacity-10 text-teal mb-3">٢٠١٥</span>
-                                    <p class="mb-0">دەستمکرد بە دروستکردنی ئەم تەختەکلیلە و چەندین شێواز و تایبەتمەندی نوێم بۆ دانا لە ساڵی ٢٠١٥ سەرجەم کارەکانی تەواو بوو.</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-marker bg-amber"></div>
-                                <div class="timeline-content glass-card p-4 mb-4">
-                                    <h3 class="h5 text-amber fw-700 mb-1">بڵاوکردنەوە</h3>
-                                    <span class="badge bg-amber bg-opacity-10 text-amber mb-3">٢٠١٥</span>
-                                    <p class="mb-0">هەستاین بە دانانی پەڕەیەکی تایبەت لە تۆڕی کۆمەڵایەتی فەیسبووک هەتا بەرنامەکانمان بە کوردی بڵاوی بکەینەوە.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Values Section -->
-        <div class="py-5">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10 text-center">
-                        <h2 class="mb-5">بۆچی KurdiKebord؟</h2>
-                    </div>
-                </div>
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="glass-card p-4 text-center h-100">
-                            <div class="display-6 mb-3"><i class="fas fa-shield-alt text-primary"></i></div>
-                            <h4 class="h5 fw-700 mb-2">تەواو پارێزراو</h4>
-                            <p class="text-muted mb-0 small">هیچ جۆرە ڕێگەپێدانێکی سیستەم پێویست نیە بۆ کارکردنی بەرنامەکە بەدڵنیایەوە تەواو پارێزراوە</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="glass-card p-4 text-center h-100">
-                            <div class="display-6 mb-3"><i class="fas fa-sync-alt text-teal"></i></div>
-                            <h4 class="h5 fw-700 mb-2">پەرەپێدانی بەردەوام</h4>
-                            <p class="text-muted mb-0 small">باشترین و نوێترین تایبەتمەندییەکان لەگەڵ هەر نوێکردنەوەیەک بەردەست دەبێت بۆ بەکارهێنەران</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="glass-card p-4 text-center h-100">
-                            <div class="display-6 mb-3"><i class="fas fa-hand-pointer text-amber"></i></div>
-                            <h4 class="h5 fw-700 mb-2">بەکارهێنانی ئاسان</h4>
-                            <p class="text-muted mb-0 small">بەسادەیی کۆدەکانی دارێژراوە کە زۆرترین ئاسانکاری تێدا فەراهەم کراوە بۆ بەکارهێنەران</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- CTA Section -->
-        <div class="py-5 mb-5">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 text-center">
-                        <h2 class="mb-3">ئامادەی ئەزمونکردنی باشترین تەختەکلیلی کوردیت؟</h2>
-                        <p class="text-muted mb-4">هەر ئێستا دایبگرە و شێوازی نووسینی خۆت بگۆڕە</p>
-                        <div class="d-flex gap-3 justify-content-center">
-                            <a class="btn btn-appvendor btn-free align-items-center d-flex gap-2" href="index.html#features">
-                                <span class="app-icon"><i class="fas fa-list"></i></span>
-                                <span class="d-flex flex-column">
-                                    <span class="app-name">تایبەتمەندییەکان</span>
-                                </span>
-                            </a>
-                            <a class="btn btn-appvendor btn-pro align-items-center d-flex gap-2" href="https://play.google.com/store/apps/details?id=com.goran.kurdikeyboard" target="_blank">
-                                <span class="d-flex flex-column">
-                                    <span class="app-name">داگرتنی بەرنامەکە</span>
-                                </span>
-                                <span class="app-icon"><i class="fas fa-download"></i></span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Footer -->
-        <div class="footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-12 text-center">
-                        <div class="footer-col">
-                            <h3 class="footer-brand">تەختەکلیلی کوردی</h3>
-                            <div class="social-glass">
-                                <a href="https://www.facebook.com/KurdiApp" target="_blank" class="social-glass-item" data-brand="facebook" aria-label="Facebook">
-                                    <i class="fab fa-facebook-f"></i>
-                                </a>
-                                <a href="https://www.youtube.com/@kurdiapp" target="_blank" class="social-glass-item" data-brand="youtube" aria-label="YouTube">
-                                    <i class="fab fa-youtube"></i>
-                                </a>
-                                <a href="https://www.tiktok.com/@kurdiapps" target="_blank" class="social-glass-item" data-brand="tiktok" aria-label="TikTok">
-                                    <i class="fab fa-tiktok"></i>
-                                </a>
-                            </div>
-                            <p class="copyright-text">Designed By: <a href="https://facebook.com/Goran9O" class="footer-author">GoRaN</a></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Floating Download Button -->
-        <a href="https://play.google.com/store/apps/details?id=com.goran.kurdikeyboard" target="_blank" id="downloadBtn" class="download-btn" aria-label="Download app">
-            <span class="offer-badge-float">خۆڕایی</span>
-            <span class="play-icon"><i class="fas fa-download"></i></span>
-            <span class="btn-text">
-                <span class="btn-sub">داگرتنی بەرنامەکە</span>
-                <span class="btn-main">لە گۆگڵ پلەی</span>
-            </span>
-        </a>
-
-        <!-- Back To Top Button -->
-        <button onclick="topFunction()" id="myBtn">
-        <i class="fas fa-chevron-up"></i>
+  <!-- header -->
+  <header class="shadow-bottom sticky-top bg-white">
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container">
+        <!-- دوگمەی گۆڕینی دۆخ لەناو ناوبار — تەنها مۆبایل -->
+        <button class="theme-toggle theme-toggle-nav" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+          <i class="fas fa-sun icon-sun"></i>
+          <i class="fas fa-moon icon-moon"></i>
         </button>
-            
-        <!-- Scripts -->
-        <script src="assets/js/bootstrap.min.js"></script>
-        <script src="assets/js/swiper.min.js"></script>
-        <script src="assets/js/purecounter.min.js"></script>
-        <script src="assets/js/replaceme.min.js"></script>
-        <script src="assets/js/scripts.js"></script>
-    </body>
+        <a class="navbar-brand px-2" href="index.html">
+          <span class="lang-ku">تەختەکلیلی کوردی</span>
+          <span class="lang-en">Kurdish Keyboard</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><span></span><span></span><span></span></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-center" id="navigation">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html">
+                <span class="lang-ku">سەرەتا</span>
+                <span class="lang-en">Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="faq.html">
+                <span class="lang-ku">فێرکاری</span>
+                <span class="lang-en">Tutorial</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html#features">
+                <span class="lang-ku">تایبەتمەندییەکان</span>
+                <span class="lang-en">Features</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark active" href="about.html" aria-current="page">
+                <span class="lang-ku">دەربارە</span>
+                <span class="lang-en">About</span>
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link text-dark dropdown-toggle" href="#" id="moreDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span class="lang-ku">زیاتر..</span>
+                <span class="lang-en">More..</span>
+                <i class="fas fa-chevron-down mr-1 ml-1 dropdown-icon"></i>
+              </a>
+              <div class="dropdown-menu" aria-labelledby="moreDropdown">
+                <a class="dropdown-item" href="account-delete.html">
+                  <span class="lang-ku">سڕینەوەی هەژمار</span>
+                  <span class="lang-en">Delete Account</span>
+                </a>
+                <a class="dropdown-item" href="terms.html">
+                  <span class="lang-ku">مەرجەکانی بەکارهێنان</span>
+                  <span class="lang-en">Terms of Service</span>
+                </a>
+                <div class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-submenu-toggle" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                    <span class="lang-ku">سیاسەتی تایبەتمەندی</span>
+                    <span class="lang-en">Privacy Policy</span>
+                    <i class="fas fa-chevron-down submenu-caret"></i>
+                  </a>
+                  <div class="dropdown-submenu-menu">
+                    <a class="dropdown-item" href="privacy-policy.html">
+                      <span class="lang-ku">تەختەکلیلی کوردی</span>
+                      <span class="lang-en">KurdiKebord</span>
+                    </a>
+                    <a class="dropdown-item" href="katibang-quran-karim-privacy-policy.html">
+                      <span class="lang-ku">کاتی بانگ | قورئانی پیرۆز</span>
+                      <span class="lang-en">Katibang Quran Al Karim</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- /header -->
+
+  <!-- about content -->
+  <section class="privacy-page">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto col-12">
+
+          <div class="privacy-header-card">
+            <p class="about-title lang-ku">تەختەکلیلی کوردی — تەنها بەرنامەیەک نیە،<br>بەڵکو هاوڕێیەکی زیرەکی ڕۆژانەیە</p>
+            <p class="about-title lang-en">Kurdish Keyboard — It is not just an app,<br>but a smart daily companion</p>
+          </div>
+
+          <div class="privacy-block about-mission">
+            <p class="lang-ku">ئەم بەرنامەیە بۆ زیاتر بەرەوپێشبردنی ئاستی زمانی کوردی و خزمەتکردنی تاکی کورد دروستکراوە، تا بە تەختەکلیلێکی پێشکەوتووی ستانداردی کوردی بنوسن و بەدووربن لە بەکارهێنانی دەستەواژەی بێگانەو چیتر کیبۆردەکانی (فارسی، عەرەبی، لاتینی) نەبنە جێگرەوەی زمانی ڕەسەنی خۆمان، ئێمەش وەک هەموو گەلانی جیهان خاوەن تەختەکلیل و ڕێنووسی تایبەت بە خۆمان بین.</p>
+            <p class="lang-en">This app was created to advance the Kurdish language and serve Kurdish individuals, so they can type with an advanced standard Kurdish keyboard and avoid foreign terms — and so that Persian, Arabic, and Latin keyboards are no longer replacements for our native language. Like all nations of the world, we too should have our own keyboard and script.</p>
+          </div>
+
+          <div class="about-stats">
+            <div class="about-stat">
+              <div class="about-stat-num">85k+</div>
+              <p class="about-stat-label lang-ku">بەکارهێنەری چالاک</p>
+              <p class="about-stat-label lang-en">Active Users</p>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num">1M+</div>
+              <p class="about-stat-label lang-ku">کۆی گشتی داگرتنەکان</p>
+              <p class="about-stat-label lang-en">Total Downloads</p>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num">10+</div>
+              <p class="about-stat-label lang-ku">ساڵ پەرەپێدان</p>
+              <p class="about-stat-label lang-en">Years of Development</p>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num">4.8</div>
+              <p class="about-stat-label lang-ku">هەڵسەنگاندنی بەکارهێنەران</p>
+              <p class="about-stat-label lang-en">User Rating</p>
+            </div>
+          </div>
+
+          <div class="privacy-block">
+            <h3><i class="fas fa-history"></i> <span class="lang-ku">زانیاری پڕۆژەکە</span><span class="lang-en">Project Story</span></h3>
+            <div class="about-timeline">
+              <div class="about-timeline-item">
+                <span class="about-timeline-dot about-dot-blue"></span>
+                <div class="about-timeline-card">
+                  <div class="about-timeline-head">
+                    <h4 class="about-blue lang-ku">بیرۆکە</h4>
+                    <h4 class="about-blue lang-en">The Idea</h4>
+                    <span class="about-year about-blue"><span class="lang-ku">٢٠١١</span><span class="lang-en">2011</span></span>
+                  </div>
+                  <p class="lang-ku">بیرۆکەی دروستکردنی ئەم بەرنامەیە دەگەڕێتەوە بۆ ساڵی ٢٠١١ کاتێک دەستمکرد بە کاری وەرگێڕان لە بەرنامەکانی کۆمپیوتەر و مۆبایلدا.</p>
+                  <p class="lang-en">The idea for this app goes back to 2011, when I started translating computer and mobile applications.</p>
+                </div>
+              </div>
+              <div class="about-timeline-item">
+                <span class="about-timeline-dot about-dot-teal"></span>
+                <div class="about-timeline-card">
+                  <div class="about-timeline-head">
+                    <h4 class="about-teal lang-ku">پەرەپێدان</h4>
+                    <h4 class="about-teal lang-en">Development</h4>
+                    <span class="about-year about-teal"><span class="lang-ku">٢٠١٥</span><span class="lang-en">2015</span></span>
+                  </div>
+                  <p class="lang-ku">دەستمکرد بە دروستکردنی ئەم تەختەکلیلە و چەندین شێواز و تایبەتمەندی نوێم بۆ دانا لە ساڵی ٢٠١٥ سەرجەم کارەکانی تەواو بوو.</p>
+                  <p class="lang-en">I began building this keyboard and added many new styles and features; by 2015 all the work was complete.</p>
+                </div>
+              </div>
+              <div class="about-timeline-item">
+                <span class="about-timeline-dot about-dot-amber"></span>
+                <div class="about-timeline-card">
+                  <div class="about-timeline-head">
+                    <h4 class="about-amber lang-ku">بڵاوکردنەوە</h4>
+                    <h4 class="about-amber lang-en">Release</h4>
+                    <span class="about-year about-amber"><span class="lang-ku">٢٠٢١</span><span class="lang-en">2021</span></span>
+                  </div>
+                  <p class="lang-ku">هەستاین بە دانانی پەڕەیەکی تایبەت لە تۆڕی کۆمەڵایەتی فەیسبووک هەتا بەرنامەکانمان بە کوردی بڵاوی بکەینەوە. (هەروەها لە هەمان ساڵدا توانیمان لە کۆگای گۆگڵ پلەی تایبەت بە ئامێرەکانی سیستەمی ئەندرۆید بەرنامەکە بڵاو بکەینەوە)</p>
+                  <p class="lang-en">We started by setting up a dedicated Facebook page to publish our Kurdish applications. (In the same year, we were also able to publish the app on Google Play Store for Android devices.)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-section-title">
+            <h2 class="font-weight-bold mb-0 lang-ku">بۆچی KurdiKebord؟</h2>
+            <h2 class="font-weight-bold mb-0 lang-en">Why KurdiKebord?</h2>
+          </div>
+          <div class="about-values">
+            <div class="about-value-card">
+              <div class="feature-icon icon-blue"><i class="fas fa-shield-alt"></i></div>
+              <h4 class="lang-ku">تەواو پارێزراو</h4>
+              <h4 class="lang-en">Completely Secure</h4>
+              <p class="lang-ku">هیچ جۆرە ڕێگەپێدانێکی سیستەم پێویست نیە بۆ کارکردنی بەرنامەکە بەدڵنیایەوە تەواو پارێزراوە</p>
+              <p class="lang-en">No system permissions are required for the app to work — it is completely secure.</p>
+            </div>
+            <div class="about-value-card">
+              <div class="feature-icon icon-teal"><i class="fas fa-sync-alt"></i></div>
+              <h4 class="lang-ku">پەرەپێدانی بەردەوام</h4>
+              <h4 class="lang-en">Continuous Development</h4>
+              <p class="lang-ku">باشترین و نوێترین تایبەتمەندییەکان لەگەڵ هەر نوێکردنەوەیەک بەردەست دەبێت بۆ بەکارهێنەران</p>
+              <p class="lang-en">The best and newest features are available to users with every update.</p>
+            </div>
+            <div class="about-value-card">
+              <div class="feature-icon icon-orange"><i class="fas fa-hand-pointer"></i></div>
+              <h4 class="lang-ku">بەکارهێنانی ئاسان</h4>
+              <h4 class="lang-en">Easy to Use</h4>
+              <p class="lang-ku">بەسادەیی کۆدەکانی دارێژراوە کە زۆرترین ئاسانکاری تێدا فەراهەم کراوە بۆ بەکارهێنەران</p>
+              <p class="lang-en">Built with simplicity, with maximum ease of use in mind for users.</p>
+            </div>
+          </div>
+
+          <div class="privacy-block about-cta">
+            <h3><span class="lang-ku">ئامادەی ئەزمونکردنی باشترین تەختەکلیلی کوردیت؟</span><span class="lang-en">Ready to try the best Kurdish keyboard?</span></h3>
+            <p class="lang-ku">هەر ئێستا دایبگرە و شێوازی نووسینی خۆت بگۆڕە</p>
+            <p class="lang-en">Download it now and change the way you type</p>
+            <div class="about-cta-actions">
+              <a class="btn about-btn-features" href="index.html#features"><i class="fas fa-list"></i> <span class="lang-ku">تایبەتمەندییەکان</span><span class="lang-en">Features</span></a>
+              <a class="btn about-btn-download" href="https://play.google.com/store/apps/details?id=com.goran.kurdikeyboard" target="_blank" rel="noopener"><i class="fas fa-download"></i> <span class="lang-ku">داگرتنی بەرنامەکە</span><span class="lang-en">Download the App</span></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /about content -->
+
+  <!-- footer -->
+  <footer class="section pb-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center">
+          <ul class="list-inline social-links mb-3">
+            <li class="list-inline-item"><a class="brand-facebook" href="https://facebook.com/KurdiApp"
+                target="_blank" rel="noopener" aria-label="فەیسبووک"><i class="fab fa-facebook-f"></i></a></li>
+            <li class="list-inline-item"><a class="brand-telegram" href="https://t.me/kurdiapps"
+                target="_blank" rel="noopener" aria-label="تێلیگرام"><i class="fab fa-telegram-plane"></i></a></li>
+            <li class="list-inline-item"><a class="brand-youtube" href="https://youtube.com/@KurdiApp"
+                target="_blank" rel="noopener" aria-label="یوتیوب"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+          <p class="mb-0">Designed By <a href="https://facebook.com/GoRaN9O" target="_blank" rel="noopener" class="copyright-name">GoRaN</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- /footer -->
+
+  <!-- دوگمەی هەڵواسراوی گۆڕینی دۆخ (خوارەوە لای چەپ) -->
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+    <i class="fas fa-sun icon-sun"></i>
+    <i class="fas fa-moon icon-moon"></i>
+  </button>
+
+  <!-- دوگمەی گەڕانەوە بۆ سەرەوە -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="گەڕانەوە بۆ سەرەوە">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ** JS Plugins Needed for the Project ** -->
+  <!-- jQuery -->
+  <script src="plugins/jquery/jquery-1.12.4.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="plugins/bootstrap/bootstrap.min.js"></script>
+  <!-- match-height JS -->
+  <script src="plugins/match-height/jquery.matchHeight-min.js"></script>
+  <!-- Main Script -->
+  <script src="assets/script.js"></script>
+
+  <!-- سکریپتی گۆڕینی زمان -->
+  <script>
+    (function () {
+      var kuBtn = document.getElementById('privacyLangKu');
+      var enBtn = document.getElementById('privacyLangEn');
+
+      function setLang(lang) {
+        if (lang === 'en') {
+          document.documentElement.setAttribute('dir', 'ltr');
+          document.documentElement.setAttribute('lang', 'en');
+          if (kuBtn) kuBtn.classList.remove('active');
+          if (enBtn) enBtn.classList.add('active');
+          try { localStorage.setItem('site_lang', 'en'); } catch (e) { }
+        } else {
+          document.documentElement.setAttribute('dir', 'rtl');
+          document.documentElement.setAttribute('lang', 'ckb');
+          if (kuBtn) kuBtn.classList.add('active');
+          if (enBtn) enBtn.classList.remove('active');
+          try { localStorage.setItem('site_lang', 'ckb'); } catch (e) { }
+        }
+      }
+
+      if (kuBtn && enBtn) {
+        kuBtn.addEventListener('click', function () { setLang('ckb'); });
+        enBtn.addEventListener('click', function () { setLang('en'); });
+
+        var saved = null;
+        try { saved = localStorage.getItem('site_lang'); } catch (e) { }
+        if (saved === 'en' || saved === 'ckb') {
+          setLang(saved);
+        }
+      }
+    })();
+  </script>
+</body>
+
 </html>

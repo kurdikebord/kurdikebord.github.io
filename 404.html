@@ -1,251 +1,701 @@
 <!DOCTYPE html>
-<html lang="ckb" dir="rtl" data-theme="light">
+<html lang="ckb" dir="rtl">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>پەڕە نەدۆزرایەوە | KurdiKebord</title>
+  <meta charset="utf-8">
+  <title>404 | پەڕە نەدۆزرایەوە — KurdiKebord</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="هەڵەی ٤٠٤ — ئەم پەڕەیە نەدۆزرایەوە | 404 — Page Not Found">
+  <meta name="robots" content="noindex, follow">
 
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/fontawesome-all.min.css" rel="stylesheet">
-    <link href="assets/css/styles.css" rel="stylesheet">
-    <link rel="icon" href="wena/logo/favicon.png">
+  <!-- گۆڕینی دۆخ پێش بارکردنی CSS -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) { }
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 
-    <script>
-        (function() {
-            const saved = localStorage.getItem('ioniq-theme');
-            const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            document.documentElement.dataset.theme = saved || preferred;
-        })();
-    </script>
+  <!-- ** CSS Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="/plugins/bootstrap/bootstrap.min.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="/plugins/themify-icons/themify-icons.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Favicon -->
+  <link rel="icon" href="/images/favicon.png" type="image/x-icon">
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Zain:300,400,700&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link href="/assets/style.css" rel="stylesheet" media="screen" />
 
-    <style>
-        body {
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-            transition: background-color 0.3s ease, color 0.3s ease;
-        }
-        .error-logo {
-            text-align: center;
-            padding: 1rem 0 0.25rem;
-        }
-        .error-logo a {
-            font-weight: 900;
-            font-size: 2.4rem;
-            line-height: 1;
-            text-decoration: none;
-            letter-spacing: -0.04em;
-            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: logoColorCycle 15s ease-in-out infinite;
-        }
-        html[data-theme="dark"] .error-logo a {
-            background: linear-gradient(135deg, #60a5fa, #3b82f6);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: logoColorCycleDark 15s ease-in-out infinite;
-        }
-        @keyframes logoColorCycle {
-            0% { filter: hue-rotate(0deg) drop-shadow(0 0 8px rgba(59,130,246,0.5)) drop-shadow(0 0 24px rgba(59,130,246,0.2)); }
-            25% { filter: hue-rotate(90deg) drop-shadow(0 0 8px rgba(59,130,246,0.5)) drop-shadow(0 0 24px rgba(59,130,246,0.2)); }
-            50% { filter: hue-rotate(180deg) drop-shadow(0 0 8px rgba(59,130,246,0.4)) drop-shadow(0 0 24px rgba(59,130,246,0.15)); }
-            75% { filter: hue-rotate(270deg) drop-shadow(0 0 8px rgba(59,130,246,0.5)) drop-shadow(0 0 24px rgba(59,130,246,0.2)); }
-            100% { filter: hue-rotate(360deg) drop-shadow(0 0 8px rgba(59,130,246,0.5)) drop-shadow(0 0 24px rgba(59,130,246,0.2)); }
-        }
-        @keyframes logoColorCycleDark {
-            0% { filter: hue-rotate(0deg) drop-shadow(0 0 8px rgba(96,165,250,0.5)) drop-shadow(0 0 24px rgba(96,165,250,0.2)); }
-            25% { filter: hue-rotate(90deg) drop-shadow(0 0 8px rgba(96,165,250,0.5)) drop-shadow(0 0 24px rgba(96,165,250,0.2)); }
-            50% { filter: hue-rotate(180deg) drop-shadow(0 0 8px rgba(96,165,250,0.4)) drop-shadow(0 0 24px rgba(96,165,250,0.15)); }
-            75% { filter: hue-rotate(270deg) drop-shadow(0 0 8px rgba(96,165,250,0.5)) drop-shadow(0 0 24px rgba(96,165,250,0.2)); }
-            100% { filter: hue-rotate(360deg) drop-shadow(0 0 8px rgba(96,165,250,0.5)) drop-shadow(0 0 24px rgba(96,165,250,0.2)); }
-        }
-        .error-page {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 1rem 0 2rem;
-        }
-        .error-card {
-            max-width: 400px;
-            margin: 0 auto;
-            padding: 2rem 2rem;
-            border-radius: 20px;
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
-            transition: all 0.3s ease;
-            text-align: center;
-        }
-        html[data-theme="dark"] .error-card {
-            background: #1e1f38;
-            border-color: #2d2f4a;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.2);
-        }
-        .error-code {
-            font-size: 5rem;
-            font-weight: 900;
-            line-height: 1;
-            color: #272556;
-            font-family: 'KurdiFont', sans-serif;
-            margin-bottom: 0.25rem;
-        }
-        html[data-theme="dark"] .error-code {
-            color: #f5f3ff;
-        }
-        .error-code .zero-icon {
-            display: inline-block;
-            vertical-align: super;
-            font-size: 3rem;
-            line-height: 1;
-            animation: floatEmoji 3s ease-in-out infinite;
-        }
-        @keyframes floatEmoji {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-        .error-title {
-            font-family: 'KurdiFont', sans-serif;
-            font-weight: 900;
-            font-size: 1.25rem;
-            color: #272556;
-            margin-bottom: 0.5rem;
-        }
-        html[data-theme="dark"] .error-title {
-            color: #f5f3ff;
-        }
-        .error-desc {
-            color: #565578;
-            font-size: 0.875rem;
-            margin-bottom: 1.25rem;
-            line-height: 1.7;
-        }
-        html[data-theme="dark"] .error-desc {
-            color: #c4c6df;
-        }
-        .error-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-            align-items: center;
-        }
-        .btn-404 {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.75rem 2rem;
-            border-radius: 50rem;
-            font-weight: 700;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-            min-width: 220px;
-            justify-content: center;
-        }
-        .btn-404 i {
-            font-size: 1.1rem;
-        }
-        .btn-404-primary {
-            background-color: #272556;
-            border-color: #272556;
-            color: #ffffff;
-        }
-        .btn-404-primary:hover {
-            background-color: transparent;
-            color: #272556;
-            text-decoration: none;
-            transform: translateY(-2px);
-        }
-        html[data-theme="dark"] .btn-404-primary {
-            background-color: #3b82f6;
-            border-color: #3b82f6;
-            color: #ffffff;
-        }
-        html[data-theme="dark"] .btn-404-primary:hover {
-            background-color: transparent;
-            color: #60a5fa;
-        }
-        .btn-404-ghost {
-            background-color: transparent;
-            border-color: #2ecc71;
-            color: #2ecc71;
-        }
-        .btn-404-ghost:hover {
-            background-color: #2ecc71;
-            color: #ffffff;
-            text-decoration: none;
-            transform: translateY(-2px);
-        }
-        html[data-theme="dark"] .btn-404-ghost {
-            border-color: #2ecc71;
-            color: #2ecc71;
-        }
-        html[data-theme="dark"] .btn-404-ghost:hover {
-            background-color: #2ecc71;
-            color: #ffffff;
-        }
-        .error-footer {
-            padding: 1.5rem 0;
-            text-align: center;
-            font-size: 0.8125rem;
-            color: #565578;
-            opacity: 0.7;
-            background-color: #f8f9fc;
-            transition: all 0.3s ease;
-        }
-        html[data-theme="dark"] .error-footer {
-            background-color: #0f0f1f;
-            color: #6b6e8a;
-        }
-        .error-footer .footer-author {
-            color: #2246E6;
-            font-weight: 800;
-            text-decoration: none;
-        }
-        .error-footer .footer-author:hover {
-            color: #dc3545;
-        }
-        @media (max-width: 576px) {
-            .error-code { font-size: 4rem; }
-            .error-code .zero-icon { font-size: 2.5rem; }
-            .error-card { padding: 1.5rem 1.25rem; margin: 0 1rem; }
-            .btn-404 { min-width: 100%; }
-            .error-logo a { font-size: 2rem; }
-        }
-    </style>
+  <style>
+    /* ===================================
+       ٤٠٤ — پەڕەی نەدۆزراوە (Modern 404)
+       =================================== */
+    html[dir="rtl"] .lang-en,
+    html[lang="ckb"] .lang-en,
+    html[lang="ku"] .lang-en {
+      display: none !important;
+    }
+    html[dir="ltr"] .lang-ku,
+    html[lang="en"] .lang-ku {
+      display: none !important;
+    }
+
+    .nf-page {
+      position: relative;
+      padding: 46px 0 26px;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .nf-page .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* خاڵە تۆڕییەکانی پاشبنەما */
+    .nf-grid {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(2, 0, 126, .14) 1px, transparent 1.4px);
+      background-size: 24px 24px;
+      -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 42%, #000 22%, transparent 78%);
+      mask-image: radial-gradient(ellipse 62% 58% at 50% 42%, #000 22%, transparent 78%);
+      opacity: .75;
+    }
+    [data-theme="dark"] .nf-grid {
+      background-image: radial-gradient(rgba(147, 197, 253, .2) 1px, transparent 1.4px);
+      opacity: .5;
+    }
+
+    /* تاپە ڕەنگاوڕەنگەکانی پاشبنەما */
+    .nf-blob {
+      position: absolute;
+      z-index: 0;
+      border-radius: 50%;
+      filter: blur(70px);
+      pointer-events: none;
+      opacity: .75;
+      animation: nf-drift 14s ease-in-out infinite;
+    }
+    .nf-blob--1 {
+      width: 380px;
+      height: 380px;
+      top: -130px;
+      left: -120px;
+      background: radial-gradient(circle at 30% 30%, rgba(37, 99, 235, .5), transparent 68%);
+    }
+    .nf-blob--2 {
+      width: 420px;
+      height: 420px;
+      right: -130px;
+      bottom: -170px;
+      background: radial-gradient(circle at 60% 40%, rgba(6, 182, 212, .42), transparent 68%);
+      animation-duration: 17s;
+      animation-direction: reverse;
+    }
+    .nf-blob--3 {
+      width: 260px;
+      height: 260px;
+      top: 34%;
+      right: 14%;
+      background: radial-gradient(circle, rgba(167, 139, 250, .35), transparent 70%);
+      animation-duration: 19s;
+      animation-delay: -6s;
+    }
+    [data-theme="dark"] .nf-blob {
+      opacity: .5;
+    }
+
+    /* کارتی شوشەیی سەرەکی */
+    .nf-card {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 46px 36px 40px;
+      border-radius: 28px;
+      text-align: center;
+      background: linear-gradient(160deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .66) 55%, rgba(255, 255, 255, .8) 100%);
+      border: 1px solid rgba(255, 255, 255, .9);
+      box-shadow: 0 24px 60px rgba(23, 43, 99, .12), inset 0 1px 0 rgba(255, 255, 255, .95);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    [data-theme="dark"] .nf-card {
+      background: linear-gradient(160deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, .025) 55%, rgba(255, 255, 255, .05) 100%);
+      border-color: rgba(255, 255, 255, .12);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .08);
+    }
+
+    /* ژمارەی ٤٠٤ و کلیلەکانی ERROR */
+    .nf-visual {
+      position: relative;
+      display: inline-block;
+      margin: 4px auto 14px;
+    }
+    .nf-visual::before {
+      content: '';
+      position: absolute;
+      inset: 12% 8%;
+      z-index: 0;
+      background: radial-gradient(closest-side, rgba(37, 99, 235, .22), transparent 75%);
+      filter: blur(18px);
+      pointer-events: none;
+    }
+    [data-theme="dark"] .nf-visual::before {
+      background: radial-gradient(closest-side, rgba(59, 130, 246, .32), transparent 75%);
+    }
+    .nf-code {
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      direction: ltr;
+      font-family: var(--font-family);
+      font-size: clamp(92px, 20vw, 156px);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: 2px;
+      background-image: linear-gradient(100deg, #02007e 0%, #2563eb 32%, #06b6d4 55%, #2563eb 78%, #02007e 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      filter: drop-shadow(0 10px 26px rgba(37, 99, 235, .22));
+      animation: nf-shine 7s linear infinite;
+    }
+    [data-theme="dark"] .nf-code {
+      background-image: linear-gradient(100deg, #60a5fa 0%, #a5b4fc 32%, #22d3ee 55%, #a5b4fc 78%, #60a5fa 100%);
+      filter: drop-shadow(0 10px 30px rgba(37, 99, 235, .4));
+    }
+
+    /* کلیلە سوورەکانی ERROR لە ژێر ژمارەکە */
+    .nf-keys {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .nf-keys--ku {
+      direction: rtl;
+    }
+    .nf-keys--en {
+      direction: ltr;
+    }
+    .nf-key {
+      position: relative;
+      width: 50px;
+      height: 50px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      direction: ltr;
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #ffffff;
+      background: linear-gradient(145deg, #f87171 0%, #dc2626 55%, #b91c1c 100%);
+      border: 1px solid rgba(255, 255, 255, .4);
+      box-shadow: 0 5px 0 rgba(153, 27, 27, .6), 0 14px 24px rgba(220, 38, 38, .32), inset 0 1px 0 rgba(255, 255, 255, .45);
+      animation: nf-float 4.6s ease-in-out infinite;
+      user-select: none;
+    }
+    .nf-key::before {
+      content: '';
+      position: absolute;
+      inset: 4px 5px auto 5px;
+      height: 40%;
+      border-radius: 9px 9px 12px 12px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, .42), rgba(255, 255, 255, 0));
+      pointer-events: none;
+    }
+    .nf-key:nth-child(1) { animation-delay: 0s; }
+    .nf-key:nth-child(2) { animation-delay: -.35s; }
+    .nf-key:nth-child(3) { animation-delay: -.7s; }
+    .nf-key:nth-child(4) { animation-delay: -1.05s; }
+    .nf-key:nth-child(5) { animation-delay: -1.4s; }
+
+    /* دەقەکان */
+    .nf-title {
+      font-size: clamp(1.65rem, 4vw, 2.3rem);
+      font-weight: 800;
+      margin: 0 0 2px;
+      color: var(--text-color-dark);
+    }
+    .nf-text {
+      max-width: 520px;
+      margin: 0 auto 26px;
+      font-size: 1.02rem;
+      line-height: 1.9;
+      color: var(--text-color);
+    }
+
+    /* دوگمەکان */
+    .nf-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .nf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      font-family: var(--font-family);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-decoration: none !important;
+      cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+    }
+    .nf-btn i {
+      font-size: .95rem;
+    }
+    .nf-btn--primary {
+      color: #ffffff !important;
+      background: linear-gradient(135deg, #02007e 0%, #1d4ed8 58%, #0ea5e9 130%);
+      box-shadow: 0 12px 26px rgba(2, 0, 126, .28), inset 0 1px 0 rgba(255, 255, 255, .25);
+    }
+    .nf-btn--primary:hover {
+      color: #ffffff !important;
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(2, 0, 126, .36), inset 0 1px 0 rgba(255, 255, 255, .3);
+    }
+    [data-theme="dark"] .nf-btn--primary {
+      background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+      box-shadow: 0 12px 26px rgba(14, 165, 233, .28), inset 0 1px 0 rgba(255, 255, 255, .2);
+    }
+    [data-theme="dark"] .nf-btn--primary:hover {
+      box-shadow: 0 16px 32px rgba(14, 165, 233, .4), inset 0 1px 0 rgba(255, 255, 255, .25);
+    }
+    /* جیاکەرەوە و لینکە خێراکان */
+    .nf-divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      max-width: 440px;
+      margin: 28px auto 16px;
+      color: var(--text-color);
+      font-size: .85rem;
+      font-weight: 600;
+      opacity: .9;
+    }
+    .nf-divider::before,
+    .nf-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border-color);
+    }
+    .nf-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 0;
+    }
+    .nf-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: .92rem;
+      font-weight: 600;
+      color: var(--text-color-dark) !important;
+      background: rgba(0, 0, 0, .03);
+      border: 1px solid var(--border-color);
+      text-decoration: none !important;
+      transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .nf-link i {
+      color: #2563eb;
+      font-size: .9rem;
+      transition: color .2s ease;
+    }
+    [data-theme="dark"] .nf-link {
+      background: rgba(255, 255, 255, .04);
+    }
+    [data-theme="dark"] .nf-link i {
+      color: #60a5fa;
+    }
+    .nf-link:hover {
+      transform: translateY(-2px);
+      color: #02007e !important;
+      background: rgba(37, 99, 235, .08);
+      border-color: rgba(37, 99, 235, .4);
+    }
+    [data-theme="dark"] .nf-link:hover {
+      color: #93c5fd !important;
+      background: rgba(96, 165, 250, .14);
+      border-color: rgba(96, 165, 250, .45);
+    }
+
+    /* هەمبەرگەری زمان */
+    .privacy-language-switcher {
+      position: fixed;
+      left: 82px;
+      bottom: 24px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      height: 48px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .7);
+      background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+    [data-theme="dark"] .privacy-language-switcher {
+      background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+      border-color: rgba(255, 255, 255, .22);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+    }
+    .privacy-language-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--text-color-dark);
+      padding: 5px 14px;
+      height: 38px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+    }
+    .privacy-language-switcher button.active {
+      background: var(--primary-color);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    }
+    [data-theme="dark"] .privacy-language-switcher button.active {
+      background: #2563eb;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
+    }
+    .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    [data-theme="dark"] .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* ئەنیمەیشنەکان */
+    @keyframes nf-float {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-11px) rotate(3deg); }
+    }
+    @keyframes nf-drift {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(24px, -18px, 0) scale(1.08); }
+    }
+    @keyframes nf-shine {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    /* ڕێسپۆنسیڤ */
+    @media (max-width: 767px) {
+      .nf-page {
+        padding: 26px 0 18px;
+      }
+      .nf-card {
+        padding: 34px 20px 30px;
+        border-radius: 22px;
+      }
+      .nf-keys {
+        gap: 7px;
+        margin-top: 6px;
+      }
+      .nf-key {
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+        font-size: .95rem;
+        box-shadow: 0 4px 0 rgba(153, 27, 27, .6), 0 10px 18px rgba(220, 38, 38, .28), inset 0 1px 0 rgba(255, 255, 255, .45);
+      }
+      .nf-btn {
+        padding: 12px 20px;
+        font-size: .95rem;
+      }
+      .privacy-language-switcher {
+        left: 20px;
+        bottom: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .nf-code,
+      .nf-key,
+      .nf-blob {
+        animation: none !important;
+      }
+      .nf-btn,
+      .nf-link {
+        transition: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <div class="privacy-language-switcher" aria-label="Language selector">
+    <button type="button" id="privacyLangKu" class="active" aria-label="Switch to Kurdish" aria-pressed="true">کوردی</button>
+    <button type="button" id="privacyLangEn" aria-label="Switch to English" aria-pressed="false">English</button>
+  </div>
 
-    <div class="error-logo">
-        <a href="index.html">KurdiKebord</a>
-    </div>
+  <!-- header -->
+  <header class="shadow-bottom sticky-top bg-white">
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container">
+        <!-- دوگمەی گۆڕینی دۆخ لەناو ناوبار — تەنها مۆبایل -->
+        <button class="theme-toggle theme-toggle-nav" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+          <i class="fas fa-sun icon-sun"></i>
+          <i class="fas fa-moon icon-moon"></i>
+        </button>
+        <a class="navbar-brand px-2" href="/index.html">
+          <span class="lang-ku">تەختەکلیلی کوردی</span>
+          <span class="lang-en">Kurdish Keyboard</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><span></span><span></span><span></span></span>
+        </button>
 
-    <div class="error-page">
-        <div class="container">
-            <div class="error-card">
-                <div class="error-code">
-                <h1 class="error-title">پەڕە نەدۆزرایەوە</h1>
-                    <span>4</span>
-                    <span class="zero-icon">😢</span>
-                    <span>4</span>
+        <div class="collapse navbar-collapse text-center" id="navigation">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="/index.html">
+                <span class="lang-ku">سەرەتا</span>
+                <span class="lang-en">Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="/faq.html">
+                <span class="lang-ku">فێرکاری</span>
+                <span class="lang-en">Tutorial</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="/index.html#features">
+                <span class="lang-ku">تایبەتمەندییەکان</span>
+                <span class="lang-en">Features</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="/about.html">
+                <span class="lang-ku">دەربارە</span>
+                <span class="lang-en">About</span>
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link text-dark dropdown-toggle" href="#" id="moreDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span class="lang-ku">زیاتر..</span>
+                <span class="lang-en">More..</span>
+                <i class="fas fa-chevron-down mr-1 ml-1 dropdown-icon"></i>
+              </a>
+              <div class="dropdown-menu" aria-labelledby="moreDropdown">
+                <a class="dropdown-item" href="/account-delete.html">
+                  <span class="lang-ku">سڕینەوەی هەژمار</span>
+                  <span class="lang-en">Delete Account</span>
+                </a>
+                <a class="dropdown-item" href="/terms.html">
+                  <span class="lang-ku">مەرجەکانی بەکارهێنان</span>
+                  <span class="lang-en">Terms of Service</span>
+                </a>
+                <div class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-submenu-toggle" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                    <span class="lang-ku">سیاسەتی تایبەتمەندی</span>
+                    <span class="lang-en">Privacy Policy</span>
+                    <i class="fas fa-chevron-down submenu-caret"></i>
+                  </a>
+                  <div class="dropdown-submenu-menu">
+                    <a class="dropdown-item" href="/privacy-policy.html">
+                      <span class="lang-ku">تەختەکلیلی کوردی</span>
+                      <span class="lang-en">KurdiKebord</span>
+                    </a>
+                    <a class="dropdown-item" href="/katibang-quran-karim-privacy-policy.html">
+                      <span class="lang-ku">کاتی بانگ | قورئانی پیرۆز</span>
+                      <span class="lang-en">Katibang Quran Al Karim</span>
+                    </a>
+                  </div>
                 </div>
-                <p class="error-desc">لەوانەیە ناونیشانەکەی هەڵە بێت یان سڕابێتەوە<br>بگەڕێرەوە بۆ سەرەتای ماڵپەڕ</p>
-                <div class="error-actions">
-                    <a class="btn-404 btn-404-primary" href="index.html"><i class="fas fa-home ms-1"></i>لاپەڕەی سەرەکی</a>
-                    <a class="btn-404 btn-404-ghost" href="https://play.google.com/store/apps/dev?id=7880948438175101730" target="_blank"><i class="fab fa-google-play ms-1"></i>ئێمە لە گۆگڵ پلەی</a>
-                </div>
-            </div>
+              </div>
+            </li>
+          </ul>
         </div>
-    </div>
+      </div>
+    </nav>
+  </header>
+  <!-- /header -->
 
-    <div class="error-footer">
-        Designed By <a href="https://facebook.com/Goran9O" target="_blank" class="footer-author">GoRaN</a>
-    </div>
+  <!-- 404 content -->
+  <section class="nf-page">
+    <div class="nf-grid" aria-hidden="true"></div>
+    <div class="nf-blob nf-blob--1" aria-hidden="true"></div>
+    <div class="nf-blob nf-blob--2" aria-hidden="true"></div>
+    <div class="nf-blob nf-blob--3" aria-hidden="true"></div>
 
-    <script src="assets/js/bootstrap.min.js"></script>
+    <div class="container">
+      <div class="nf-card">
+        <h1 class="nf-title">
+          <span class="lang-ku">پەڕەیە نەدۆزرایەوە</span>
+          <span class="lang-en">Page Not Found</span>
+        </h1>
+
+        <div class="nf-visual">
+          <div class="nf-code lang-ku" aria-hidden="true">٤٠٤</div>
+          <div class="nf-code lang-en" aria-hidden="true">404</div>
+          <div class="nf-keys nf-keys--ku lang-ku" aria-hidden="true">
+            <span class="nf-key">ھـ</span>
+            <span class="nf-key">ـە</span>
+            <span class="nf-key">ڵـ</span>
+            <span class="nf-key">ـە</span>
+            <span class="nf-key">!</span>
+          </div>
+          <div class="nf-keys nf-keys--en lang-en" aria-hidden="true">
+            <span class="nf-key">E</span>
+            <span class="nf-key">R</span>
+            <span class="nf-key">R</span>
+            <span class="nf-key">O</span>
+            <span class="nf-key">R</span>
+          </div>
+        </div>
+
+        <p class="nf-text">
+          <span class="lang-ku">ئەو لاپەڕەیەی بەدوایدا دەگەڕێیت بوونی نییە، ڕەنگە لینکەکە گۆڕابێت یان بە هەڵە نووسرابێت، دەتوانیت بگەڕێیتەوە بۆ سەرەتا یان سەیرێکی بەشەکانی تر بکەیت.</span>
+          <span class="lang-en">The page you are looking for doesn't exist. It may have been moved, or the link may be incorrect. You can head back home or explore the sections below.</span>
+        </p>
+
+        <div class="nf-actions">
+          <a href="/index.html" class="nf-btn nf-btn--primary">
+            <i class="fas fa-house"></i>
+            <span class="lang-ku">گەڕانەوە بۆ سەرەتا</span>
+            <span class="lang-en">Back to Home</span>
+          </a>
+        </div>
+
+        <div class="nf-divider">
+          <span class="lang-ku">یان سەیرێکی ئەم بەشانە بکە</span>
+          <span class="lang-en">Or explore these pages</span>
+        </div>
+        <div class="nf-links">
+          <a class="nf-link" href="/faq.html">
+            <i class="fas fa-graduation-cap"></i>
+            <span class="lang-ku">فێرکاری</span>
+            <span class="lang-en">Tutorial</span>
+          </a>
+          <a class="nf-link" href="/index.html#features">
+            <i class="fas fa-wand-magic-sparkles"></i>
+            <span class="lang-ku">تایبەتمەندییەکان</span>
+            <span class="lang-en">Features</span>
+          </a>
+          <a class="nf-link" href="/about.html">
+            <i class="fas fa-circle-info"></i>
+            <span class="lang-ku">دەربارە</span>
+            <span class="lang-en">About</span>
+          </a>
+          <a class="nf-link" href="mailto:kurdikeybord@gmail.com">
+            <i class="fas fa-envelope"></i>
+            <span class="lang-ku">پەیوەندی</span>
+            <span class="lang-en">Contact</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /404 content -->
+
+  <!-- footer -->
+  <footer class="section pb-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center">
+          <ul class="list-inline social-links mb-3">
+            <li class="list-inline-item"><a class="brand-facebook" href="https://facebook.com/KurdiApp"
+                target="_blank" rel="noopener" aria-label="فەیسبووک"><i class="fab fa-facebook-f"></i></a></li>
+            <li class="list-inline-item"><a class="brand-telegram" href="https://t.me/kurdiapps"
+                target="_blank" rel="noopener" aria-label="تێلیگرام"><i class="fab fa-telegram-plane"></i></a></li>
+            <li class="list-inline-item"><a class="brand-youtube" href="https://youtube.com/@KurdiApp"
+                target="_blank" rel="noopener" aria-label="یوتیوب"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+          <p class="mb-0">Designed By <a href="https://facebook.com/GoRaN9O" target="_blank" rel="noopener" class="copyright-name">GoRaN</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- /footer -->
+
+  <!-- دوگمەی هەڵواسراوی گۆڕینی دۆخ (خوارەوە لای چەپ) -->
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+    <i class="fas fa-sun icon-sun"></i>
+    <i class="fas fa-moon icon-moon"></i>
+  </button>
+
+  <!-- دوگمەی گەڕانەوە بۆ سەرەوە -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="گەڕانەوە بۆ سەرەوە">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ** JS Plugins Needed for the Project ** -->
+  <!-- jQuery -->
+  <script src="/plugins/jquery/jquery-1.12.4.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="/plugins/bootstrap/bootstrap.min.js"></script>
+  <!-- match-height JS -->
+  <script src="/plugins/match-height/jquery.matchHeight-min.js"></script>
+  <!-- Main Script -->
+  <script src="/assets/script.js"></script>
+
+  <!-- سکریپتی زمان -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var kuBtn = document.getElementById('privacyLangKu');
+      var enBtn = document.getElementById('privacyLangEn');
+
+      function setLang(lang) {
+        var isKu = lang !== 'en';
+        root.setAttribute('lang', isKu ? 'ckb' : 'en');
+        root.setAttribute('dir', isKu ? 'rtl' : 'ltr');
+        if (kuBtn) {
+          kuBtn.classList.toggle('active', isKu);
+          kuBtn.setAttribute('aria-pressed', String(isKu));
+        }
+        if (enBtn) {
+          enBtn.classList.toggle('active', !isKu);
+          enBtn.setAttribute('aria-pressed', String(!isKu));
+        }
+        try { localStorage.setItem('site_lang', isKu ? 'ckb' : 'en'); } catch (e) { }
+      }
+
+      if (kuBtn) kuBtn.addEventListener('click', function () { setLang('ckb'); });
+      if (enBtn) enBtn.addEventListener('click', function () { setLang('en'); });
+
+      var saved = null;
+      try { saved = localStorage.getItem('site_lang'); } catch (e) { }
+      setLang(saved === 'en' ? 'en' : 'ckb');
+    })();
+  </script>
 </body>
+
 </html>

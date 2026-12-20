@@ -1,638 +1,486 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        
-        <!-- SEO Meta Tags -->
-        <meta name="description" content="Delete Account | KurdiKebord">
-        <meta name="author" content="Goran Gharib">
+<html lang="ckb" dir="rtl">
 
-        <!-- OG Meta Tags -->
-        <meta property="og:site_name" content="KurdiKebord" />
-        <meta property="og:site" content="https://kurdikebord.github.io" />
-        <meta property="og:title" content="Delete Account | KurdiKebord" />
-        <meta property="og:description" content="Request Account and Data Deletion for Kurdish Keyboard" />
-        <meta property="og:image" content="wena/header-illustration.svg" />
-        <meta property="og:url" content="https://kurdikebord.github.io/delete-account.html" />
-        <meta name="twitter:card" content="summary_large_image">
+<head>
+  <meta charset="utf-8">
+  <title>KurdiKebord | سڕینەوەی هەژمار - Delete Account</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="ڕێنماییەکانی سڕینەوەی هەژمار و داتا — KurdiKebord Account Deletion Guide">
 
-        <!-- Webpage Title -->
-        <title>Delete Account | Kurdish Keyboard</title>
-        
-        <!-- Styles -->
-        <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-        <link href="assets/css/fontawesome-all.min.css" rel="stylesheet">
-        <link href="assets/css/swiper.css" rel="stylesheet">
-        <link href="assets/css/styles.css" rel="stylesheet">
-        
-        <!-- Favicon -->
-        <link rel="icon" href="wena/favicon.png">
+  <!-- گۆڕینی دۆخ پێش بارکردنی CSS -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) { }
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 
-        <!-- Apply theme before paint to avoid flash -->
-        <script>
-            (function() {
-                const savedTheme = localStorage.getItem('ioniq-theme');
-                const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-                document.documentElement.dataset.theme = savedTheme || preferred;
-            })();
-        </script>
-        
-        <style>
-            :root {
-                --font-en: 'KurdiFont', sans-serif;
-                --font-ku: 'KurdiFont', sans-serif;
-                
-                --privacy-bg: #0f172a;
-                --privacy-card-bg: rgba(30, 41, 59, 0.7);
-                --privacy-card-border: rgba(255, 255, 255, 0.08);
-                --privacy-text: #94a3b8;
-                --privacy-heading: #f8fafc;
-                --privacy-accent: #ef4444; /* Red theme accent for deletion action */
-                --privacy-accent-gradient: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-                --privacy-notice-bg: rgba(239, 68, 68, 0.08);
-                --privacy-notice-border: #ef4444;
-                --privacy-header-gradient: linear-gradient(135deg, rgba(239, 68, 68, 0.8) 0%, rgba(15, 23, 42, 0.95) 100%);                --privacy-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
-                --privacy-hover-shadow: 0 20px 40px -15px rgba(239, 68, 68, 0.15);
-                --privacy-item-bg: rgba(15, 23, 42, 0.5);
-                --privacy-item-border: rgba(255, 255, 255, 0.05);
-                --privacy-footer-bg: #0b0f19;
-                --privacy-footer-text: #64748b;
-            }
+  <!-- ** CSS Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!--Favicon-->
+  <link rel="icon" href="images/favicon.png" type="image/x-icon">
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Zain:300,400,700&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link href="assets/style.css" rel="stylesheet" media="screen" />
 
-            html[data-theme="light"] {
-                --privacy-bg: #f8fafc;
-                --privacy-card-bg: #ffffff;
-                --privacy-card-border: #e2e8f0;
-                --privacy-text: #475569;
-                --privacy-heading: #0f172a;
-                --privacy-accent: #dc2626;
-                --privacy-notice-bg: #fef2f2;
-                --privacy-notice-border: #ef4444;
-                --privacy-header-gradient: linear-gradient(135deg, rgba(239, 68, 68, 0.8) 0%, rgba(15, 23, 42, 0.95) 100%);                --privacy-shadow: 0 10px 30px -10px rgba(0,0,0,0.05);
-                --privacy-hover-shadow: 0 20px 40px -15px rgba(220, 38, 38, 0.1);
-                --privacy-item-bg: #f1f5f9;
-                --privacy-item-border: #e2e8f0;
-                --privacy-footer-bg: #0f172a;
-                --privacy-footer-text: #94a3b8;
-            }
+  <style>
+    html[dir="rtl"] body,
+    html[dir="rtl"] .privacy-block,
+    html[dir="rtl"] .privacy-notice,
+    html[dir="rtl"] .permission-item {
+      direction: rtl;
+      text-align: center;
+    }
+    html[dir="ltr"] body,
+    html[dir="ltr"] .privacy-block,
+    html[dir="ltr"] .privacy-notice,
+    html[dir="ltr"] .permission-item {
+      direction: ltr;
+      text-align: center;
+    }
 
-            body {
-                font-family: var(--font-en);
-                background-color: var(--privacy-bg);
-                color: var(--privacy-text);
-            }
+    html[dir="rtl"] .lang-en,
+    html[lang="ckb"] .lang-en,
+    html[lang="ku"] .lang-en {
+      display: none !important;
+    }
+    html[dir="ltr"] .lang-ku,
+    html[lang="en"] .lang-ku {
+      display: none !important;
+    }
 
-            /* Kurdish typography rules */
-            html[lang="ku"] body,
-            html[dir="rtl"] body,
-            .lang-ku {
-                font-family: var(--font-ku) !important;
-            }
+    .privacy-page {
+      padding: 60px 0 80px;
+      min-height: 100vh;
+    }
+    .privacy-header-card {
+      background: linear-gradient(135deg, #dc3545 0%, #ef4444 50%, #b91c1c 100%);
+      padding: 50px 30px;
+      border-radius: 20px;
+      text-align: center !important;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 12px 32px rgba(239, 68, 68, 0.22);
+      color: #ffffff;
+    }
+    .privacy-header-card .text-muted {
+      color: rgba(255, 255, 255, 0.88) !important;
+    }
+    .privacy-block {
+      margin-bottom: 25px;
+      padding: 35px;
+      background: var(--surface-color);
+      border-radius: 16px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+      transition: all 0.3s ease;
+      text-align: center !important;
+    }
+    .privacy-block h3 {
+      font-weight: 800;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--primary-color);
+      justify-content: center;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    [data-theme="dark"] .privacy-block h3 {
+      color: #60a5fa;
+    }
+    .privacy-block p, .privacy-block li {
+      line-height: 1.85;
+      font-size: 1.05rem;
+      margin-bottom: 16px;
+      text-align: center !important;
+    }
+    .privacy-block ul, .privacy-block ol {
+      display: inline-block;
+      text-align: right !important;
+      margin: 0 auto;
+      padding-right: 20px;
+    }
+    html[dir="ltr"] .privacy-block ul, html[dir="ltr"] .privacy-block ol {
+      text-align: left !important;
+      padding-left: 20px;
+      padding-right: 0;
+    }
+    .privacy-notice {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      padding: 22px;
+      background: rgba(239, 68, 68, 0.08);
+      border-radius: 14px;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      border-top-width: 5px;
+      margin-bottom: 25px;
+    }
+    .privacy-notice i {
+      font-size: 2rem;
+      color: #ef4444;
+    }
 
-            .privacy-page {
-                padding: 120px 0 80px;
-                min-height: 100vh;
-                background: var(--privacy-bg);
-                transition: background 0.3s ease;
-            }
+    .privacy-language-switcher {
+      position: fixed;
+      left: 82px;
+      bottom: 24px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      height: 48px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .7);
+      background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+    [data-theme="dark"] .privacy-language-switcher {
+      background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+      border-color: rgba(255, 255, 255, .22);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+    }
+    .privacy-language-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--text-color-dark);
+      padding: 5px 14px;
+      height: 38px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+    }
+    .privacy-language-switcher button.active {
+      background: var(--primary-color);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    }
+    [data-theme="dark"] .privacy-language-switcher button.active {
+      background: #2563eb;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
+    }
+    .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    [data-theme="dark"] .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 767px) {
+      .privacy-language-switcher {
+        left: 20px;
+        bottom: 20px;
+      }
+    }
+  </style>
+</head>
 
-            .privacy-header-card {
-                background: var(--privacy-header-gradient);
-                padding: 60px 40px;
-                border-radius: 24px;
-                text-align: center;
-                color: #fff;
-                margin-bottom: 40px;
-                box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
-                position: relative;
-                overflow: hidden;
-                border: 1px solid var(--privacy-card-border);
-                backdrop-filter: blur(12px);
-            }
-            .privacy-header-card::before {
-                content: '';
-                position: absolute;
-                top: -50%;
-                right: -50%;
-                width: 200%;
-                height: 200%;
-                background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 60%);
-                pointer-events: none;
-            }
-            .privacy-header-card span {
-                font-size: 3rem;
-                font-weight: 800;
-                display: block;
-                margin-bottom: 14px;
-                position: relative;
-                letter-spacing: -0.02em;
-            }
-            .privacy-header-card p {
-                color: #94a3b8;
-                font-size: 1.1rem;
-                margin: 0;
-                position: relative;
-                font-weight: 500;
-            }
+<body>
+  <div class="privacy-language-switcher" aria-label="Language selector">
+    <button type="button" id="privacyLangKu" class="active" aria-label="Switch to Kurdish">کوردی</button>
+    <button type="button" id="privacyLangEn" aria-label="Switch to English">English</button>
+  </div>
 
-            .privacy-block {
-                margin-bottom: 30px;
-                padding: 40px;
-                background: var(--privacy-card-bg);
-                border-radius: 20px;
-                box-shadow: var(--privacy-shadow);
-                border: 1px solid var(--privacy-card-border);
-                border-left: 4px solid var(--privacy-accent);
-                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-                backdrop-filter: blur(12px);
-            }
-            .privacy-block:hover {
-                box-shadow: var(--privacy-hover-shadow);
-                transform: translateY(-3px);
-                border-color: rgba(239, 68, 68, 0.3);
-            }
-            .privacy-block h3 {
-                color: var(--privacy-heading);
-                font-weight: 800;
-                font-size: 1.65rem;
-                margin-bottom: 22px;
-                padding-bottom: 14px;
-                border-bottom: 1px solid var(--privacy-card-border);
-                transition: color 0.3s ease;
-                display: flex;
-                align-items: center;
-                gap: 12px;
-            }
-            .privacy-block p {
-                color: var(--privacy-text);
-                line-height: 1.85;
-                font-size: 1.05rem;
-                margin-bottom: 16px;
-                transition: color 0.3s ease;
-            }
-            .privacy-block p:last-child {
-                margin-bottom: 0;
-            }
-            .privacy-block strong {
-                color: var(--privacy-heading);
-                font-weight: 700;
-            }
-            .privacy-block a {
-                color: var(--privacy-accent);
-                font-weight: 600;
-                text-decoration: none;
-                transition: color 0.2s ease;
-            }
-            .privacy-block a:hover {
-                color: #f87171;
-                text-decoration: underline;
-            }
-
-            .privacy-notice {
-                display: flex;
-                align-items: flex-start;
-                gap: 18px;
-                padding: 24px;
-                background: var(--privacy-notice-bg);
-                border-radius: 16px;
-                border: 1px solid var(--privacy-notice-border);
-                border-left-width: 5px;
-                margin-bottom: 30px;
-                transition: background 0.3s ease;
-            }
-            .privacy-notice i {
-                font-size: 2.2rem;
-                color: var(--privacy-accent);
-                margin-top: 2px;
-                flex-shrink: 0;
-            }
-            .privacy-notice strong {
-                display: block;
-                margin-bottom: 8px;
-                font-size: 1.15rem;
-                color: var(--privacy-heading);
-            }
-
-            .permission-list {
-                display: flex;
-                flex-direction: column;
-                gap: 16px;
-            }
-            .permission-item {
-                padding: 24px;
-                border-radius: 14px;
-                background: var(--privacy-item-bg);
-                border: 1px solid var(--privacy-item-border);
-                transition: all 0.3s ease;
-            }
-            .permission-item:hover {
-                border-color: rgba(239, 68, 68, 0.4);
-                transform: translateX(4px);
-            }
-            html[dir="rtl"] .permission-item:hover {
-                transform: translateX(-4px);
-            }
-            .permission-item h4 {
-                display: flex;
-                align-items: center;
-                gap: 12px;
-                color: var(--privacy-heading);
-                font-weight: 700;
-                font-size: 1.2rem;
-                margin-bottom: 12px;
-            }
-            .permission-item h4 i {
-                color: var(--privacy-accent);
-                font-size: 1.2rem;
-                width: 28px;
-                height: 28px;
-                background: rgba(239, 68, 68, 0.1);
-                border-radius: 8px;
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-            }
-            .permission-item p {
-                margin: 0;
-                color: var(--privacy-text);
-                line-height: 1.7;
-            }
-
-            .contact-desc {
-                text-align: center;
-                max-width: 560px;
-                margin-left: auto;
-                margin-right: auto;
-                color: var(--privacy-text);
-            }
-            .privacy-contact {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 16px;
-                margin-top: 32px;
-            }
-            .social-btn {
-                border-radius: 99px;
-                padding: 14px 28px;
-                font-weight: 600;
-                font-size: 0.95rem;
-                text-decoration: none !important;
-                display: inline-flex;
-                align-items: center;
-                gap: 12px;
-                border: 1px solid rgba(255, 255, 255, 0.1);
-                cursor: pointer;
-                transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-                color: #fff !important;
-            }
-            .social-btn:hover {
-                transform: translateY(-2px);
-                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-            }
-            .social-btn--email { background: #dc2626; }
-            .social-btn--telegram { background: #229ed9; }
-            .social-btn--facebook { background: #1877f2; }
-
-            /* RTL & Kurdish specific overrides */
-            html[dir="rtl"] .privacy-page {
-                direction: rtl;
-            }
-            html[dir="rtl"] .privacy-header-card,
-            html[dir="rtl"] .privacy-block,
-            html[dir="rtl"] .privacy-notice,
-            html[dir="rtl"] .permission-list,
-            html[dir="rtl"] .permission-item {
-                text-align: right;
-            }
-            html[dir="rtl"] .privacy-block {
-                border-left: 0;
-                border-right: 4px solid var(--privacy-accent);
-            }
-            html[dir="rtl"] .privacy-notice {
-                border-left: 0;
-                border-right: 5px solid var(--privacy-notice-border);
-            }
-            html[dir="rtl"] .privacy-header-card,
-            html[dir="rtl"] .privacy-header-card .lang-ku {
-                text-align: center !important;
-            }
-
-            /* Floating Language Switcher */
-            .privacy-language-switcher {
-                position: fixed;
-                right: 24px;
-                bottom: 24px;
-                z-index: 1050;
-                display: inline-flex;
-                align-items: center;
-                padding: 5px;
-                background: rgba(15, 23, 42, 0.85);
-                border: 1px solid rgba(255, 255, 255, 0.15);
-                border-radius: 999px;
-                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
-            }
-            .privacy-language-switcher button {
-                border: 0;
-                background: transparent;
-                color: rgba(255, 255, 255, 0.7);
-                padding: 8px 18px;
-                border-radius: 999px;
-                font-weight: 600;
-                font-size: 0.9rem;
-                cursor: pointer;
-                transition: all 0.2s ease;
-                font-family: var(--font-en);
-            }
-            .privacy-language-switcher button#privacyLangKu {
-                font-family: var(--font-ku);
-            }
-            .privacy-language-switcher button.active {
-                background: var(--privacy-accent);
-                color: #fff;
-                box-shadow: 0 4px 14px rgba(239, 68, 68, 0.4);
-            }
-
-            .footer {
-                background: var(--privacy-footer-bg);
-                color: var(--privacy-footer-text);
-                padding: 35px 0;
-                border-top: 1px solid var(--privacy-card-border);
-            }
-            .footer-author {
-                color: var(--privacy-accent) !important;
-                font-weight: 700;
-                text-decoration: none;
-            }
-
-            @media (max-width: 768px) {
-                .privacy-page { padding: 90px 0 60px; }
-                .privacy-header-card { padding: 40px 20px; }
-                .privacy-header-card span { font-size: 2.2rem; }
-                .privacy-block { padding: 25px 20px; }
-                .social-btn { width: 100%; justify-content: center; }
-            }
-        </style>
-    </head>
-    <body data-bs-spy="scroll" data-bs-target="#navbarExample">
-    <div class="privacy-language-switcher" aria-label="Language selector">
-        <button type="button" id="privacyLangKu" aria-label="Switch to Kurdish">کوردی</button>
-        <button type="button" id="privacyLangEn" class="active" aria-label="Switch to English">English</button>
-    </div>
-
-        <!-- Navigation -->
-        <nav id="navbarExample" class="navbar navbar-expand-lg fixed-top navbar-light" aria-label="Main navigation">
-            <div class="container">
-                <a class="navbar-brand logo-text" href="index.html">KurdiKebord</a>
-
-                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle color theme">
-                    <span class="theme-toggle__sun" aria-hidden="true"><i class="fas fa-sun"></i></span>
-                    <span class="theme-toggle__thumb" aria-hidden="true"></span>
-                    <span class="theme-toggle__moon" aria-hidden="true"><i class="fas fa-moon"></i></span>
-                </button>
-
-                <button class="navbar-toggler" type="button" id="navbarSideCollapse" aria-label="Toggle navigation">
-                    <span class="hamburger-line line-top"></span>
-                    <span class="hamburger-line line-middle"></span>
-                    <span class="hamburger-line line-bottom"></span>
-                </button>
-
-                <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
-                    <ul class="navbar-nav ms-auto navbar-nav-scroll">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#features">Features</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#details">Details</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html#pricing">Pricing</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="dropdown01" data-bs-toggle="dropdown" aria-expanded="false">More</a>
-                            <ul class="dropdown-menu" aria-labelledby="dropdown01">
-                                <li><a class="dropdown-item" href="about.html">About</a></li>
-                                <li><a class="dropdown-item" href="privacy.html">Privacy Policy</a></li>
-                                <li><div class="dropdown-divider"></div></li>
-                                <li><a class="dropdown-item active" href="delete-account.html">Delete Account</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-
-        <main>
-            <section class="privacy-page">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-10 mx-auto col-12">
-
-                            <div class="privacy-header-card">
-                                <span class="lang-en">Delete Account<br><br></span>
-                                <span class="lang-ku">سڕینەوەی هەژمار<br><br></span>
-                                <p class="lang-en">Kurdish Keyboard (KurdiKebord)</p>
-                                <p class="lang-ku">تەختەکلیلی کوردی (KurdiKebord)</p>
-                            </div>
-
-                            <div class="privacy-notice">
-                                <i class="fas fa-exclamation-triangle"></i>
-                                <div>
-                                    <strong class="lang-en">Important Notice Regarding Account Deletion</strong>
-                                    <strong class="lang-ku">ئاگادارییەکی گرنگ سەبارەت بە سڕینەوەی هەژمار</strong>
-                                    <span class="lang-en">Deleting your account is permanent and irreversible. Once deleted, your account credentials, premium entitlement access, and stored Firestore profile data will be completely purged from our database.</span>
-                                    <span class="lang-ku">یەکجار کە هەژمارەکەت سڕایەوە ئیتر بەتەواوەتی زانیاری چوونەژوورەوە، دەستگەیشتن بە تایبەتمەندییە پێشکەوتووەکان و پرۆفایلی بەکارهێنەریت بۆ هەمیشە لەناو داتابەیسەکەماندا پاک دەکرێتەوە و گەڕانەوەی نیە.</span>
-                                </div>
-                            </div>
-
-                            <div class="privacy-block">
-                                <h3 class="lang-en">1. How to Delete Account In-App</h3>
-                                <h3 class="lang-ku">١. چۆنیەتی سڕینەوەی هەژمار لەناو بەرنامەکەدا</h3>
-                                <p class="lang-en">The easiest and fastest way to delete your account and associated data is directly inside the Kurdish Keyboard app:</p>
-                                <p class="lang-ku">ئاسانترین و خێراترین ڕێگا بۆ سڕینەوەی هەژمار و داتاکانت، ڕاستەوخۆ لەناو بەرنامەی تەختەکلیلی کوردی:</p>
-                                
-                                <div class="permission-list">
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-mobile-alt"></i> Step 1: Open App Settings</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-mobile-alt"></i> هەنگاوی ١: ڕێکخستنی بەرنامەکە بکەرەوە</h4>
-                                        <p class="lang-en">Open the <strong>Kurdish Keyboard</strong> app on your Android device and navigate to the <strong>Account / Profile Settings</strong> tab.</p>
-                                        <p class="lang-ku">بەرنامەی <strong>تەختەکلیلی کوردی</strong> لەسەر ئامێرەکەت بکەرەوە و بڕۆ ناو بەشی <strong>ڕێکخستنەکانی هەژمار / پرۆفایل</strong>.</p>
-                                    </div>
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-user-slash"></i> Step 2: Request Deletion</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-user-slash"></i> هەنگاوی ٢: داوای سڕینەوە بکە</h4>
-                                        <p class="lang-en">Tap on <strong>Delete Account</strong> at the bottom of the profile section. Confirm your decision when the security prompt appears.</p>
-                                        <p class="lang-ku">لە بەشی پرۆفایل لەخوار ناونیشانی ئیمەیڵەکەت پەنجە بنێ بە دوگمەی <strong>سڕینەوەی هەژمار</strong>، بڕیارەکەت پشتڕاست بکەرەوە کاتێک شاشەی دڵنیاکردنەوە دەردەکەوێت کرتە بکە لە دوگمەی <strong>سڕینەوە</strong> .</p>
-                                    </div>
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-check-circle"></i> Step 3: Automated Purge</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-check-circle"></i> هەنگاوی ٣: سڕینەوەی خۆکار</h4>
-                                        <p class="lang-en">Your Firebase Authentication user identity and Cloud Firestore profile will be permanently wiped out immediately.</p>
-                                        <p class="lang-ku">ناسنامەی بەکارهێنەری فایەربەیس (Firebase Auth) و پرۆفایلی بەکارهێنەریت دەستبەجێ بە شێوەیەکی هەمیشەیی دەسڕدرێنەوە.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="privacy-block">
-                                <h3 class="lang-en">2. Request Deletion via Email (If app is uninstalled)</h3>
-                                <h3 class="lang-ku">٢. داواکردنی سڕینەوە لەڕێی ئیمەیڵ (ئەگەر بەرنامەکەت سڕیوەتەوە)</h3>
-                                <p class="lang-en">If you no longer have access to the app or have already uninstalled it, you can request manual data deletion by contacting our support team:</p>
-                                <p class="lang-ku">ئەگەر ئیتر دەستت بە بەرنامەکە ناگات یان بەرنامەکەت سڕیوەتەوە، دەتوانیت بە دەستی داوای سڕینەوەی داتاکانت بکەیت لەڕێی پەیوەندیکردن بە تیمی پشتیوانی:</p>
-                                <p class="lang-en">Send an email to <strong><a href="mailto:kurdikeybord@gmail.com">kurdikeybord@gmail.com</a></strong> from the Google email address registered with your Kurdish Keyboard account.</p>
-                                <p class="lang-ku">ئیمەیڵێک بنێرە بۆ <strong><a href="mailto:kurdikeybord@gmail.com">kurdikeybord@gmail.com</a></strong> لەو ناونیشانی ئیمەیڵەی گۆگڵ کە پێشتر پێی چویتە ژوورەوە بۆ بەرنامەی تەختەکلیلی کوردی.</p>
-                                <p class="lang-en">Include the subject line: <strong>"Account Deletion Request - KurdiKebord"</strong>.</p>
-                                <p class="lang-ku">لە سەردێڕی ئیمەیڵەکە بنووسە: <strong>"داواکاری سڕینەوەی هەژمار - تەختەکلیلی کوردی"</strong>.</p>
-                                <p class="lang-en">Upon verification, your account record and stored data will be completely deleted within <strong>48 hours</strong>.</p>
-                                <p class="lang-ku">دوای پشتڕاستکردنەوە هەژمارەکەت و سەرجەم داتا هەڵگیراوەکان لە ماوەی <strong>٤٨ کاتژمێردا</strong> بە تەواوەتی دەسڕدرێنەوە.</p>
-                            </div>
-
-                            <div class="privacy-block">
-                                <h3 class="lang-en">3. What Data Is Deleted?</h3>
-                                <h3 class="lang-ku">٣. چ داتایەک دەسڕێتەوە؟</h3>
-                                <p class="lang-en">When account deletion is processed, the following data is permanently erased from our production servers:</p>
-                                <p class="lang-ku">کاتێک سڕینەوەی هەژمار ئەنجام دەدرێت، ئەم داتایانەی خوارەوە بۆ هەمیشە لە سێرڤەرە چالاکەکانمان دەسڕدرێنەوە:</p>
-                                
-                                <div class="permission-list">
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-user-shield"></i> Account Identifiers</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-user-shield"></i> ناسنامەکانی هەژمار</h4>
-                                        <p class="lang-en">Your registered email address and unique Firebase Authentication UID.</p>
-                                        <p class="lang-ku">ناونیشانی ئیمەیڵی تۆمارکراو و ئایدی تایبەتی فایەربەیس (Firebase Authentication UID).</p>
-                                    </div>
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-database"></i> Cloud Firestore Profile Data</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-database"></i> داتای پرۆفایلی بەکارهێنەر</h4>
-                                        <p class="lang-en">All your sync configurations, preference records, and entitlement permissions stored in Google Cloud Firestore.</p>
-                                        <p class="lang-ku">سەرجەم زانیارییەکانی هاوبەشکردن، ڕێکخستنەکان، و مافی دەستگەیشتن کە لە Google Cloud Firestore هەڵگیراون.</p>
-                                    </div>
-                                    <div class="permission-item">
-                                        <h4 class="lang-en"><i class="fas fa-bell-slash"></i> Push Notification Tokens</h4>
-                                        <h4 class="lang-ku"><i class="fas fa-bell-slash"></i> کۆدەکانی ئاگادارکردنەوە</h4>
-                                        <p class="lang-en">Your device's FCM messaging token associated with your profile.</p>
-                                        <p class="lang-ku">کۆدی ئاگادارکردنەوەی FCM کە بە ئامێر و پرۆفایلەکەتەوە بەستراوەتەوە.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="privacy-block">
-                                <h3 class="lang-en">4. Data Retention Policy</h3>
-                                <h3 class="lang-ku">٤. یاسای هەڵگرتن و سڕینەوەی داتا</h3>
-                                <p class="lang-en">We do not retain backup copies of deleted user accounts. Once your account is deleted in-app or via an email request, the data cannot be restored or retrieved by anyone.</p>
-                                <p class="lang-ku">ئێمە هیچ کۆپییەکی یەدەگ (Backup) لە هەژمارە سڕاوەکان ناهێڵینەوە، هەرکاتێک هەژمارەکەت لەناو بەرنامەکە یان لەڕێی ئیمەیڵەوە سڕدرایەوە، داتاکانت بە هیچ شێوەیەک توانای گەڕانەوەیان نییەو ناکرێنەوە.</p>
-                            </div>
-
-                            <div class="privacy-block" id="contact">
-                                <h3 class="lang-en">5. Contact Support</h3>
-                                <h3 class="lang-ku">٥. پەیوەندی بە پشتیوانی</h3>
-                                <p class="contact-desc lang-en">If you encounter any issues during the account deletion process, please contact us:</p>
-                                <p class="contact-desc lang-ku">ئەگەر ڕووبەڕووی هەر کێشەیەک بوویتەوە لە کاتی سڕینەوەی هەژمارەکەتدا، دەتوانیت پەیوەندیمان پێوە بکەیت:</p>
-                                <div class="privacy-contact">
-                                    <a href="mailto:kurdikeybord@gmail.com" class="social-btn social-btn--email" aria-label="Email">
-                                        <i class="fas fa-envelope"></i>
-                                        <span>kurdikeybord@gmail.com</span>
-                                    </a>
-                                    <a href="https://t.me/kurdiapps" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--telegram" aria-label="Telegram">
-                                        <i class="fab fa-telegram-plane"></i>
-                                        <span>Telegram</span>
-                                    </a>
-                                    <a href="https://facebook.com/KurdiApp" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--facebook" aria-label="Facebook">
-                                        <i class="fab fa-facebook-f"></i>
-                                        <span>Facebook</span>
-                                    </a>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <footer class="footer pt-4 pb-4">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-12 text-center">
-                            <p class="mb-0">Designed By <a class="footer-author" href="https://facebook.com/Goran9O" target="_blank" rel="noopener noreferrer">GoRaN</a></p>
-                            <p class="mb-0 small text-muted">&copy; 2026 KurdiKebord</p>
-                        </div>
-                    </div>
-                </div>
-            </footer>
-        </main>
-
-        <!-- Back To Top Button -->
-        <button onclick="topFunction()" id="myBtn" aria-label="Back to top">
-            <i class="fas fa-arrow-up"></i>
+  <!-- header -->
+  <header class="shadow-bottom sticky-top bg-white">
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container">
+        <!-- دوگمەی گۆڕینی دۆخ لەناو ناوبار — تەنها مۆبایل (پێش ناوەکە) -->
+        <button class="theme-toggle theme-toggle-nav" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+          <i class="fas fa-sun icon-sun"></i>
+          <i class="fas fa-moon icon-moon"></i>
+        </button>
+        <a class="navbar-brand px-2" href="index.html">
+          <span class="lang-ku">تەختەکلیلی کوردی</span>
+          <span class="lang-en">Kurdish Keyboard</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><span></span><span></span><span></span></span>
         </button>
 
-        <!-- Scripts -->
-        <script src="assets/js/bootstrap.min.js"></script>
-        <script src="assets/js/swiper.min.js"></script>
-        <script src="assets/js/purecounter.min.js"></script>
-        <script src="assets/js/replaceme.min.js"></script>
-        <script src="assets/js/scripts.js"></script>
+        <div class="collapse navbar-collapse text-center" id="navigation">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html">
+                <span class="lang-ku">سەرەتا</span>
+                <span class="lang-en">Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="faq.html">
+                <span class="lang-ku">فێرکاری</span>
+                <span class="lang-en">Tutorial</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html#features">
+                <span class="lang-ku">تایبەتمەندییەکان</span>
+                <span class="lang-en">Features</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="about.html">
+                <span class="lang-ku">دەربارە</span>
+                <span class="lang-en">About</span>
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link text-dark dropdown-toggle" href="#" id="moreDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span class="lang-ku">زیاتر..</span>
+                <span class="lang-en">More..</span>
+                <i class="fas fa-chevron-down mr-1 ml-1 dropdown-icon"></i>
+              </a>
+              <div class="dropdown-menu" aria-labelledby="moreDropdown">
+                <a class="dropdown-item active" href="account-delete.html">
+                  <span class="lang-ku">سڕینەوەی هەژمار</span>
+                  <span class="lang-en">Delete Account</span>
+                </a>
+                <a class="dropdown-item" href="terms.html">
+                  <span class="lang-ku">مەرجەکانی بەکارهێنان</span>
+                  <span class="lang-en">Terms of Service</span>
+                </a>
+                <div class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-submenu-toggle" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                    <span class="lang-ku">سیاسەتی تایبەتمەندی</span>
+                    <span class="lang-en">Privacy Policy</span>
+                    <i class="fas fa-chevron-down submenu-caret"></i>
+                  </a>
+                  <div class="dropdown-submenu-menu">
+                    <a class="dropdown-item" href="privacy-policy.html">
+                      <span class="lang-ku">تەختەکلیلی کوردی</span>
+                      <span class="lang-en">KurdiKebord</span>
+                    </a>
+                    <a class="dropdown-item" href="katibang-quran-karim-privacy-policy.html">
+                      <span class="lang-ku">کاتی بانگ | قورئانی پیرۆز</span>
+                      <span class="lang-en">Katibang Quran Al Karim</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- /header -->
 
-        <script>
-            (function () {
-                const root = document.documentElement;
-                const kuButton = document.getElementById('privacyLangKu');
-                const enButton = document.getElementById('privacyLangEn');
-                const kuItems = document.querySelectorAll('.lang-ku');
-                const enItems = document.querySelectorAll('.lang-en');
+  <!-- account deletion content -->
+  <section class="privacy-page">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto col-12">
 
-                function setPrivacyLanguage(lang) {
-                    const isKurdish = lang === 'ku';
+          <div class="privacy-header-card">
+            <h2 class="font-weight-bold h2 mb-2 text-white lang-en">Delete Account</h2>
+            <h2 class="font-weight-bold h2 mb-2 text-white lang-ku">سڕینەوەی هەژمار</h2>
+            <p class="text-white-50 mb-0 lang-en">Kurdish Keyboard (KurdiKebord) — Account and Data Deletion Guide</p>
+            <p class="text-white-50 mb-0 lang-ku">تەختەکلیلی کوردی (KurdiKebord) — ڕێنماییەکان بۆ سڕینەوەی هەژمار و داتاکان</p>
+          </div>
 
-                    root.lang = isKurdish ? 'ku' : 'en';
-                    root.dir = isKurdish ? 'rtl' : 'ltr';
+          <div class="privacy-notice">
+            <i class="fas fa-exclamation-triangle"></i>
+            <div>
+              <h5 class="font-weight-bold mb-2 lang-en">Important Notice</h5>
+              <h5 class="font-weight-bold mb-2 lang-ku">ئاگادارییەکی گرنگ</h5>
+              <p class="mb-0 lang-en">After deleting your account, all your data, profile, and settings will be permanently erased and reset to zero, and they cannot be recovered.</p>
+              <p class="mb-0 lang-ku">پاش سڕینەوەی هەژمارەکەت، سەرجەم داتا، پرۆفایل و ڕێکخستنەکانت بە یەکجارەکی دەسڕێنەوە و دەگەڕێنەوە خاڵی سفر، و ناتوانیت بیانگەڕێنیتەوە.</p>
+            </div>
+          </div>
 
-                    kuItems.forEach(function (el) {
-                        el.style.setProperty(
-                            'display',
-                            isKurdish ? 'revert' : 'none',
-                            'important'
-                        );
-                    });
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-mobile-screen-button"></i> 1. How to Delete Account In-App</h3>
+            <h3 class="lang-ku"><i class="fas fa-mobile-screen-button"></i> ١. چۆنیەتی سڕینەوەی هەژمار لەناو بەرنامەکەدا</h3>
+            <p class="lang-en">This is the easiest and fastest way to delete your account:</p>
+            <p class="lang-ku">ئەمە ئاسانترین و خێراترین ڕێگایە بۆ سڕینەوەی هەژمارەکەت:</p>
+            <ul>
+              <li>
+                <span class="lang-en"><strong>Step 1:</strong> Open the Kurdish Keyboard app on your Android device and go to <strong>Account / Profile Settings</strong>.</span>
+                <span class="lang-ku"><strong>هەنگاوی ١:</strong> بەرنامەی تەختەکلیلی کوردی لەسەر ئامێرەکەی ئەندرۆید بکەرەوە و بڕۆ بەشی <strong>ڕێکخستنەکانی هەژمار / پرۆفایل</strong>.</span>
+              </li>
+              <li>
+                <span class="lang-en"><strong>Step 2:</strong> Tap on the <strong>Delete Account</strong> button located at the bottom of the profile section.</span>
+                <span class="lang-ku"><strong>هەنگاوی ٢:</strong> لێدان لە دوگمەی <strong>سڕینەوەی هەژمار (Delete Account)</strong> کە لە خوارەوەی بەشی پرۆفایلدا هەیە.</span>
+              </li>
+              <li>
+                <span class="lang-en"><strong>Step 3:</strong> Confirm your decision in the prompt window to instantly purge your account.</span>
+                <span class="lang-ku"><strong>هەنگاوی ٣:</strong> پشتڕاستکردنەوەی بڕیارەکەت لە پەنجەرەی ئاگادارکردنەوەدا تاوەکو هەژمارەکەت بە شێوەیەکی خۆکار بسڕێتەوە.</span>
+              </li>
+            </ul>
+          </div>
 
-                    enItems.forEach(function (el) {
-                        el.style.setProperty(
-                            'display',
-                            isKurdish ? 'none' : 'revert',
-                            'important'
-                        );
-                    });
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-envelope"></i> 2. Request Deletion via Email (If App is Uninstalled)</h3>
+            <h3 class="lang-ku"><i class="fas fa-envelope"></i> ٢. داواکردنی سڕینەوە لەڕێی ئیمەیڵ (ئەگەر بەرنامەکەت سڕیوەتەوە)</h3>
+            <p class="lang-en">If you cannot access the app or have uninstalled it, you can request account deletion via email:</p>
+            <p class="lang-ku">ئەگەر ناتوانیت بچیتە ناو بەرنامەکەوە یان بەرنامەکەت سڕیوەتەوە، دەتوانیت داوای سڕینەوە لەڕێی ئیمەیڵەوە بکەیت:</p>
+            <ul>
+              <li>
+                <span class="lang-en">Send an email to: <a href="mailto:kurdikeybord@gmail.com" class="font-weight-bold text-primary">kurdikeybord@gmail.com</a></span>
+                <span class="lang-ku">ناردنی ئیمەیڵ بۆ ناونیشانی: <a href="mailto:kurdikeybord@gmail.com" class="font-weight-bold text-primary">kurdikeybord@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="lang-en">The email must be sent from the Google email address registered with your Kurdish Keyboard account.</span>
+                <span class="lang-ku">دەبێت ئیمەیڵەکە لەو ناونیشانە پۆستییەوە بنێردرێت کە تۆمار کراوە لەگەڵ هەژمارەکەتدا لە بەرنامەکەدا.</span>
+              </li>
+              <li>
+                <span class="lang-en">Use the subject line: <code>Account Deletion Request - KurdiKebord</code></span>
+                <span class="lang-ku">لە سەردێڕی (Subject) ئیمەیڵەکەدا بنووسە: <code>Account Deletion Request - KurdiKebord</code></span>
+              </li>
+              <li>
+                <span class="lang-en">Your account and data will be completely deleted from our servers within <strong>48 hours</strong>.</span>
+                <span class="lang-ku">داتا و هەژمارەکەت لە ماوەی <strong>٤٨ کاتژمێردا</strong> لە سێرڤەرەکانمان بە تەواوی دەسڕێتەوە.</span>
+              </li>
+            </ul>
+          </div>
 
-                    kuButton.classList.toggle('active', isKurdish);
-                    enButton.classList.toggle('active', !isKurdish);
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-database"></i> 3. What Data Is Deleted?</h3>
+            <h3 class="lang-ku"><i class="fas fa-database"></i> ٣. چ داتایەک دەسڕێتەوە؟</h3>
+            <p class="lang-en">When a deletion request is processed, the following data is permanently purged:</p>
+            <p class="lang-ku">کاتێک داوای سڕینەوە جێبەجێ دەکرێت، ئەم داتایانەی خوارەوە بە یەکجارەکی دەسڕێنەوە:</p>
+            <ul>
+              <li>
+                <span class="lang-en"><strong>Account Identifiers:</strong> Registered email address and Firebase Authentication UID.</span>
+                <span class="lang-ku"><strong>ناسنامەکانی هەژمار:</strong> ناونیشانی ئیمەیڵ و ناسنامەی تایبەتی Firebase Authentication UID.</span>
+              </li>
+              <li>
+                <span class="lang-en"><strong>Cloud Firestore Profile Data:</strong> User profiles, subscription status, and sync configuration settings.</span>
+                <span class="lang-ku"><strong>داتای پرۆفایل لە Cloud Firestore:</strong> ڕێکخستنەکان، پلانی کڕین و زانیارییەکانی پرۆفایلی بەکارهێنەر.</span>
+              </li>
+              <li>
+                <span class="lang-en"><strong>Push Notification Tokens:</strong> Device-specific FCM (Firebase Cloud Messaging) tokens.</span>
+                <span class="lang-ku"><strong>کۆدەکانی ئاگادارکردنەوە (FCM Tokens):</strong> کۆدی تایبەتی ئاگادارکردنەوەی پەیوەندیدار بە ئامێرەکەتەوە.</span>
+              </li>
+            </ul>
+          </div>
 
-                    kuButton.setAttribute('aria-pressed', String(isKurdish));
-                    enButton.setAttribute('aria-pressed', String(!isKurdish));
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-shield-halved"></i> 4. Data Retention Policy</h3>
+            <h3 class="lang-ku"><i class="fas fa-shield-halved"></i> ٤. یاسای هەڵگرتن و سڕینەوەی داتا</h3>
+            <p class="lang-en">We are committed to protecting your privacy. Once the deletion process is complete, no backup copies of your data remain on our servers and everything is permanently purged.</p>
+            <p class="lang-ku">ئێمە پابەندین بە پاراستنی تایبەتمەندییەتەوە. پاش تەواوبوونی پرۆسەی سڕینەوە، هیچ کۆپییەکی پاشەکەوت (Backup) لە داتاکانت لەسەر سێرڤەرەکانمان نامێنێت و هەموویان بە یەکجارەکی پاک دەکرێنەوە.</p>
+          </div>
 
-                    try {
-                        localStorage.setItem('privacy-policy-language', lang);
-                    } catch (e) {}
-                }
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-headset"></i> 5. Contact Support</h3>
+            <h3 class="lang-ku"><i class="fas fa-headset"></i> ٥. پەیوەندی بە پشتیوانی</h3>
+            <p class="lang-en">For any questions, issues, or further assistance regarding your account, you can contact us via the <a href="contact.html" class="font-weight-bold text-primary">Contact Page</a> or by email.</p>
+            <p class="lang-ku">بۆ هەر پرسیارێک، ڕەخنەیەک یان پێویستت بە یارمەتییەکی زیاتر هەبوو سەبارەت بە هەژمارەکەت، دەتوانیت لەڕێی <a href="contact.html" class="font-weight-bold text-primary">پەیجی پەیوەندی</a> یان ئیمەیڵەوە پەیوەندیمان پێوە بکەیت.</p>
+          </div>
 
-                kuButton.addEventListener('click', function () {
-                    setPrivacyLanguage('ku');
-                });
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /account deletion content -->
 
-                enButton.addEventListener('click', function () {
-                    setPrivacyLanguage('en');
-                });
+  <!-- footer -->
+  <footer class="section pb-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center">
+          <p class="mb-3">Designed By <a href="https://facebook.com/GoRaN9O" target="_blank" rel="noopener" class="copyright-name">GoRaN</a></p>
+          <ul class="list-inline social-links">
+            <li class="list-inline-item"><a class="brand-facebook" href="https://facebook.com/KurdiApp"
+                target="_blank" rel="noopener" aria-label="فەیسبووک"><i class="fab fa-facebook-f"></i></a></li>
+            <li class="list-inline-item"><a class="brand-telegram" href="https://t.me/kurdiapps"
+                target="_blank" rel="noopener" aria-label="تێلیگرام"><i class="fab fa-telegram-plane"></i></a></li>
+            <li class="list-inline-item"><a class="brand-youtube" href="https://youtube.com/@KurdiApp"
+                target="_blank" rel="noopener" aria-label="یوتیوب"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- /footer -->
 
-                let savedLanguage = 'en';
-                try {
-                    savedLanguage = localStorage.getItem('privacy-policy-language') || 'en';
-                } catch (e) {}
+  <!-- دوگمەی هەڵواسراوی گۆڕینی دۆخ (خوارەوە لای چەپ) -->
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+    <i class="fas fa-sun icon-sun"></i>
+    <i class="fas fa-moon icon-moon"></i>
+  </button>
 
-                setPrivacyLanguage(savedLanguage === 'ku' ? 'ku' : 'en');
-            })();
-        </script>
-    </body>
+  <!-- ** JS Plugins Needed for the Project ** -->
+  <!-- jquiry -->
+  <script src="plugins/jquery/jquery-1.12.4.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="plugins/bootstrap/bootstrap.min.js"></script>
+  <!-- match-height JS -->
+  <script src="plugins/match-height/jquery.matchHeight-min.js"></script>
+  <!-- Main Script -->
+  <script src="assets/script.js"></script>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const kuButton = document.getElementById('privacyLangKu');
+      const enButton = document.getElementById('privacyLangEn');
+
+      function setPrivacyLanguage(lang) {
+        const isKurdish = lang === 'ku';
+
+        root.lang = isKurdish ? 'ku' : 'en';
+        root.dir = isKurdish ? 'rtl' : 'ltr';
+
+        if (kuButton) {
+          kuButton.classList.toggle('active', isKurdish);
+          kuButton.setAttribute('aria-pressed', String(isKurdish));
+        }
+        if (enButton) {
+          enButton.classList.toggle('active', !isKurdish);
+          enButton.setAttribute('aria-pressed', String(!isKurdish));
+        }
+
+        try {
+          localStorage.setItem('account-deletion-language', lang);
+        } catch (e) {}
+      }
+
+      if (kuButton) {
+        kuButton.addEventListener('click', function () {
+          setPrivacyLanguage('ku');
+        });
+      }
+
+      if (enButton) {
+        enButton.addEventListener('click', function () {
+          setPrivacyLanguage('en');
+        });
+      }
+
+      let savedLanguage = 'ku';
+      try {
+        savedLanguage = localStorage.getItem('account-deletion-language') || 'ku';
+      } catch (e) {}
+
+      setPrivacyLanguage(savedLanguage === 'en' ? 'en' : 'ku');
+    })();
+  </script>
+</body>
+
 </html>

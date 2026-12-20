@@ -1,549 +1,515 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ckb" dir="rtl">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Kati Bnag Quran Al Karim | Privacy Policy</title>
+  <meta charset="utf-8">
+  <title>KurdiKebord | کاتی بانگ - Katibang Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="سیاسەتی تایبەتمەندی بەرنامەی کاتی بانگ | قورئانی پیرۆز — Katibang Quran Al Karim">
 
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/fontawesome-all.min.css" rel="stylesheet">
-    <link href="assets/css/swiper.css" rel="stylesheet">
-    <link href="assets/css/styles.css" rel="stylesheet">
+  <!-- گۆڕینی دۆخ پێش بارکردنی CSS -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) { }
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 
-    <link rel="icon" href="wena/favicon.png">
+  <!-- ** CSS Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!--Favicon-->
+  <link rel="icon" href="images/favicon.png" type="image/x-icon">
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Zain:300,400,700&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link href="assets/style.css" rel="stylesheet" media="screen" />
 
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('ioniq-theme');
-            const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            document.documentElement.dataset.theme = savedTheme || preferred;
-        })();
-    </script>
+  <style>
+    html[dir="rtl"] body,
+    html[dir="rtl"] .privacy-block,
+    html[dir="rtl"] .privacy-notice,
+    html[dir="rtl"] .permission-item {
+      direction: rtl;
+      text-align: center;
+    }
+    html[dir="ltr"] body,
+    html[dir="ltr"] .privacy-block,
+    html[dir="ltr"] .privacy-notice,
+    html[dir="ltr"] .permission-item {
+      direction: ltr;
+      text-align: left;
+    }
 
-    <style>
-        :root {
-            --privacy-bg: #f8fafc;
-            --privacy-card-bg: #ffffff;
-            --privacy-card-border: #e2e8f0;
-            --privacy-text: #475569;
-            --privacy-heading: #1e293b;
-            --privacy-border: #64748b;
-            --privacy-notice-bg: #f1f5f9;
-            --privacy-header-gradient: linear-gradient(135deg, #1a252f 0%, #0f172a 100%);
-            --privacy-shadow: rgba(0,0,0,0.06);
-            --privacy-hover-shadow: rgba(0,0,0,0.1);
-            --privacy-item-bg: #f8fafc;
-            --privacy-item-border: #e2e8f0;
-            --privacy-footer-bg: #1a252f;
-            --privacy-footer-text: #a0aec0;
-        }
+    html[dir="rtl"] .lang-en,
+    html[lang="ckb"] .lang-en,
+    html[lang="ku"] .lang-en {
+      display: none !important;
+    }
+    html[dir="ltr"] .lang-ku,
+    html[lang="en"] .lang-ku {
+      display: none !important;
+    }
 
-        html[data-theme="dark"] {
-            --privacy-bg: #121321;
-            --privacy-card-bg: #1e1f38;
-            --privacy-card-border: #2d2f4a;
-            --privacy-text: #c4c6df;
-            --privacy-heading: #f5f3ff;
-            --privacy-border: #64748b;
-            --privacy-notice-bg: rgba(255, 255, 255, 0.05);
-            --privacy-header-gradient: linear-gradient(135deg, #0f172a 0%, #080a1a 100%);
-            --privacy-shadow: rgba(0,0,0,0.2);
-            --privacy-hover-shadow: rgba(0,0,0,0.3);
-            --privacy-item-bg: rgba(255,255,255,0.03);
-            --privacy-item-border: rgba(255,255,255,0.08);
-            --privacy-footer-bg: #080a1a;
-            --privacy-footer-text: #6b6e8a;
-        }
-
-        html[data-theme="dark"] .social-btn--email {
-            background: #2d3a4d;
-            border-color: rgba(255, 255, 255, 0.08);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-        }
-        html[data-theme="dark"] .social-btn--email:hover {
-            background: #2d3a4d;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-        }
-
-        body {
-            background: var(--privacy-bg);
-            transition: background 0.3s ease;
-        }
-        .privacy-page {
-            padding: 100px 0 80px;
-            min-height: 100vh;
-        }
-        .privacy-header-card {
-            background: var(--privacy-header-gradient);
-            padding: 50px 40px;
-            border-radius: 20px;
-            text-align: center;
-            color: #fff;
-            margin-bottom: 40px;
-            box-shadow: 0 20px 60px rgba(15, 23, 42, 0.2);
-            position: relative;
-            overflow: hidden;
-        }
-        .privacy-header-card::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -50%;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.06) 0%, transparent 70%);
-            pointer-events: none;
-        }
-        .privacy-header-card span {
-            font-size: 2.8rem;
-            font-weight: 900;
-            font-family: 'KurdiFont', sans-serif;
-            display: block;
-            margin-bottom: 12px;
-            position: relative;
-        }
-        .privacy-header-card p {
-            color: rgba(255, 255, 255, 0.65);
-            font-style: italic;
-            margin: 0;
-            font-size: 1.1rem;
-            opacity: 0.9;
-            position: relative;
-        }
-        .privacy-block {
-            margin-bottom: 35px;
-            padding: 35px;
-            background: var(--privacy-card-bg);
-            border-radius: 16px;
-            box-shadow: 0 4px 24px var(--privacy-shadow);
-            border-left: 4px solid var(--privacy-border);
-            transition: all 0.3s ease;
-        }
-        .privacy-block:hover {
-            box-shadow: 0 8px 40px var(--privacy-hover-shadow);
-            transform: translateY(-2px);
-        }
-        .privacy-block h3 {
-            color: var(--privacy-heading);
-            font-family: 'KurdiFont', sans-serif;
-            font-weight: 900;
-            font-size: 1.6rem;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--privacy-card-border);
-            transition: color 0.3s ease;
-        }
-        .privacy-block p {
-            color: var(--privacy-text);
-            line-height: 1.8;
-            font-size: 1.05rem;
-            margin-bottom: 15px;
-            transition: color 0.3s ease;
-        }
-        .privacy-block strong {
-            color: var(--privacy-heading);
-        }
-        .privacy-block a {
-            color: #3b82f6;
-            font-weight: 600;
-        }
-        .privacy-block a:hover {
-            color: #2563eb;
-        }
-        .privacy-notice {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            padding: 24px;
-            background: var(--privacy-notice-bg);
-            border-radius: 12px;
-            border-left: 4px solid #64748b;
-            margin-bottom: 30px;
-            transition: background 0.3s ease;
-        }
-        .privacy-notice i {
-            font-size: 2rem;
-            color: #64748b;
-            margin-top: 3px;
-            flex-shrink: 0;
-        }
-        .privacy-notice div {
-            flex: 1;
-        }
-        .privacy-notice strong {
-            display: block;
-            margin-bottom: 8px;
-            font-size: 1.1rem;
-        }
-        .permission-list {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-        .permission-item {
-            padding: 24px;
-            border-radius: 12px;
-            background: var(--privacy-item-bg);
-            border: 1px solid var(--privacy-item-border);
-            transition: all 0.3s ease;
-        }
-        .permission-item:hover {
-            border-color: rgba(100, 116, 139, 0.2);
-            box-shadow: 0 2px 12px rgba(100, 116, 139, 0.08);
-        }
-        .permission-item h4 {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--privacy-heading);
-            font-family: 'KurdiFont', sans-serif;
-            font-weight: 900;
-            font-size: 1.25rem;
-            margin-bottom: 10px;
-            transition: color 0.3s ease;
-        }
-        .permission-item h4 i {
-            color: var(--privacy-heading);
-            font-size: 1.3rem;
-            width: 24px;
-            text-align: center;
-        }
-        .permission-item p {
-            margin: 0;
-            color: var(--privacy-text);
-            line-height: 1.7;
-        }
-        .privacy-gallery img {
-            border: 2px solid var(--privacy-item-border);
-            border-radius: 10px;
-            transition: transform 0.2s ease, border-color 0.3s ease;
-        }
-        .privacy-gallery img:hover {
-            transform: scale(1.05);
-            border-color: #64748b;
-        }
-        .contact-desc {
-            text-align: center;
-            max-width: 520px;
-            margin-left: auto;
-            margin-right: auto;
-            color: var(--privacy-text);
-        }
-        .privacy-contact {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 32px;
-        }
-        .social-btn {
-            position: relative;
-            border-radius: 100px;
-            padding: 16px 34px;
-            font-weight: 700;
-            font-size: 0.95rem;
-            letter-spacing: 0.3px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 14px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            cursor: pointer;
-            transition: none;
-        }
-        .social-btn,
-        .social-btn:link,
-        .social-btn:visited,
-        .privacy-block .social-btn:hover,
-        .privacy-block .social-btn:active {
-            color: #fff;
-        }
-        .social-btn i {
-            font-size: 1.3rem;
-        }
-        .social-btn:hover {
-            transform: none;
-        }
-        .social-btn:hover i {
-            transform: none;
-        }
-        .social-btn:active {
-            transform: none;
-        }
-        .social-btn--facebook {
-            background: #1a77f2;
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 6px 20px rgba(24, 119, 242, 0.35);
-        }
-        .social-btn--facebook:hover {
-            background: #1a77f2;
-            box-shadow: 0 6px 20px rgba(24, 119, 242, 0.35);
-        }
-        .social-btn--tiktok {
-            background: #0d0d0d;
-            border-color: rgba(255, 255, 255, 0.1);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-        }
-        .social-btn--tiktok:hover {
-            background: #0d0d0d;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-        }
-        .social-btn--telegram {
-            background: #0088cc;
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.35);
-        }
-        .social-btn--telegram:hover {
-            background: #0088cc;
-            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.35);
-        }
-        .social-btn--email {
-            background: #1e293b;
-            border-color: rgba(255, 255, 255, 0.1);
-            box-shadow: 0 6px 20px rgba(30, 41, 59, 0.3);
-        }
-        .social-btn--email:hover {
-            background: #1e293b;
-            box-shadow: 0 6px 20px rgba(30, 41, 59, 0.3);
-        }
-        .footer {
-            background: var(--privacy-footer-bg);
-            color: var(--privacy-footer-text);
-            padding: 30px 0;
-            transition: all 0.3s ease;
-        }
-        .footer-author {
-            color: #94a3b8 !important;
-            font-weight: 700;
-            text-decoration: none;
-        }
-        .footer-author:hover {
-            color: #ffffff !important;
-        }
-        @media (max-width: 768px) {
-            .privacy-page {
-                padding: 80px 0 60px;
-            }
-            .privacy-header-card {
-                padding: 35px 24px;
-            }
-            .privacy-header-card span {
-                font-size: 2rem;
-            }
-            .privacy-block {
-                padding: 24px;
-            }
-            .permission-item {
-                padding: 18px;
-            }
-            .social-btn {
-                padding: 14px 24px;
-                font-size: 0.9rem;
-            }
-        }
-        @media (max-width: 480px) {
-            .privacy-page {
-                padding: 70px 0 40px;
-            }
-            .privacy-header-card {
-                padding: 28px 16px;
-            }
-            .privacy-header-card span {
-                font-size: 1.5rem;
-            }
-            .privacy-header-card p {
-                font-size: 0.9rem;
-            }
-            .privacy-block {
-                padding: 18px;
-                border-left-width: 3px;
-            }
-            .privacy-block h3 {
-                font-size: 1.3rem;
-            }
-            .privacy-block p {
-                font-size: 0.95rem;
-            }
-            .permission-item {
-                padding: 14px;
-            }
-            .permission-item h4 {
-                font-size: 1.1rem;
-            }
-            .permission-item p {
-                font-size: 0.9rem;
-            }
-            .privacy-notice {
-                padding: 16px;
-                gap: 10px;
-            }
-            .privacy-notice i {
-                font-size: 1.5rem;
-            }
-            .privacy-notice strong {
-                font-size: 1rem;
-            }
-            .privacy-contact {
-                gap: 10px;
-            }
-            .social-btn {
-                padding: 14px 22px;
-                font-size: 0.85rem;
-                width: 100%;
-                justify-content: center;
-            }
-        }
-    </style>
+    .privacy-page {
+      padding: 60px 0 80px;
+      min-height: 100vh;
+    }
+    .privacy-header-card {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #115e59 100%);
+      padding: 50px 30px;
+      border-radius: 20px;
+      text-align: center !important;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 12px 32px rgba(13, 148, 136, 0.22);
+      color: #ffffff;
+    }
+    .privacy-header-card .text-muted {
+      color: rgba(255, 255, 255, 0.88) !important;
+    }
+    .privacy-block {
+      margin-bottom: 25px;
+      padding: 35px;
+      background: var(--surface-color);
+      border-radius: 16px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+      transition: all 0.3s ease;
+    }
+    .privacy-block h3 {
+      font-weight: 800;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--primary-color);
+    }
+    [data-theme="dark"] .privacy-block h3 {
+      color: #60a5fa;
+    }
+    .privacy-block p {
+      line-height: 1.85;
+      font-size: 1.05rem;
+      margin-bottom: 16px;
+    }
+    .privacy-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 22px;
+      background: rgba(13, 148, 136, 0.08);
+      border-radius: 14px;
+      border: 1px solid rgba(13, 148, 136, 0.3);
+      border-left-width: 5px;
+      margin-bottom: 0;
+    }
+    .privacy-notice i {
+      font-size: 2rem;
+      color: #0d9488;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    [data-theme="dark"] .privacy-notice i {
+      color: #2dd4bf;
+    }
+    .permission-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .permission-item {
+      padding: 20px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.02);
+      border: 1px solid var(--border-color);
+    }
+    [data-theme="dark"] .permission-item {
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .permission-item h4 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+    .permission-item h4 i {
+      font-size: 1.1rem;
+      width: 26px;
+      height: 26px;
+      background: rgba(13, 148, 136, 0.12);
+      color: #0d9488;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    [data-theme="dark"] .permission-item h4 i {
+      background: rgba(45, 212, 191, 0.12);
+      color: #2dd4bf;
+    }
+    .permission-item p {
+      margin: 0;
+      line-height: 1.8;
+    }
+    .contact-desc {
+      max-width: 560px;
+      margin: 0 auto 20px;
+    }
+    .privacy-language-switcher {
+      position: fixed;
+      left: 82px;
+      bottom: 24px;
+      z-index: 1040;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      height: 48px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .7);
+      background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+    [data-theme="dark"] .privacy-language-switcher {
+      background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
+      border-color: rgba(255, 255, 255, .22);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+    }
+    .privacy-language-switcher button {
+      border: 0;
+      background: transparent;
+      color: var(--text-color-dark);
+      padding: 5px 14px;
+      height: 38px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+    }
+    .privacy-language-switcher button.active {
+      background: var(--primary-color);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    }
+    [data-theme="dark"] .privacy-language-switcher button.active {
+      background: #2563eb;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
+    }
+    .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    [data-theme="dark"] .privacy-language-switcher button:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 767px) {
+      .privacy-language-switcher {
+        left: 20px;
+        bottom: 20px;
+      }
+      .privacy-block {
+        padding: 24px 20px;
+      }
+      .privacy-block h3 {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <div class="privacy-language-switcher" aria-label="Language selector">
+    <button type="button" id="privacyLangKu" class="active" aria-label="Switch to Kurdish">کوردی</button>
+    <button type="button" id="privacyLangEn" aria-label="Switch to English">English</button>
+  </div>
 
-    <!-- Navigation -->
-    <nav id="navbarExample" class="navbar navbar-expand-lg fixed-top navbar-light" aria-label="Main navigation">
-        <div class="container">
-            <a class="navbar-brand logo-text" href="index.html">KurdiKebord</a>
-            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle color theme">
-                <span class="theme-toggle__sun" aria-hidden="true"><i class="fas fa-sun"></i></span>
-                <span class="theme-toggle__thumb" aria-hidden="true"></span>
-                <span class="theme-toggle__moon" aria-hidden="true"><i class="fas fa-moon"></i></span>
-            </button>
-            <button class="navbar-toggler" type="button" id="navbarSideCollapse" aria-label="Toggle navigation">
-                <span class="hamburger-line line-top"></span>
-                <span class="hamburger-line line-middle"></span>
-                <span class="hamburger-line line-bottom"></span>
-            </button>
-            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
-                <ul class="navbar-nav ms-auto navbar-nav-scroll">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#features">Features</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#details">Details</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#pricing">Pricing</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" href="#" id="dropdown01" data-bs-toggle="dropdown" aria-expanded="false">More</a>
-                        <ul class="dropdown-menu" aria-labelledby="dropdown01">
-                            <li><a class="dropdown-item" href="about.html">About</a></li>
-                            <li><div class="dropdown-divider"></div></li>
-                            <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
-                            <li><a class="dropdown-item active" href="katibang-quran-karim-privacy-policy.html">Quran Privacy Policy</a></li>
-                        </ul>
-                    </li>
-                </ul>
-            </div>
+  <!-- header -->
+  <header class="shadow-bottom sticky-top bg-white">
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container">
+        <!-- دوگمەی گۆڕینی دۆخ لەناو ناوبار — تەنها مۆبایل -->
+        <button class="theme-toggle theme-toggle-nav" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+          <i class="fas fa-sun icon-sun"></i>
+          <i class="fas fa-moon icon-moon"></i>
+        </button>
+        <a class="navbar-brand px-2" href="index.html">
+          <span class="lang-ku">تەختەکلیلی کوردی</span>
+          <span class="lang-en">Kurdish Keyboard</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation"
+          aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><span></span><span></span><span></span></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-center" id="navigation">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html">
+                <span class="lang-ku">سەرەتا</span>
+                <span class="lang-en">Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="faq.html">
+                <span class="lang-ku">فێرکاری</span>
+                <span class="lang-en">Tutorial</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html#features">
+                <span class="lang-ku">تایبەتمەندییەکان</span>
+                <span class="lang-en">Features</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="about.html">
+                <span class="lang-ku">دەربارە</span>
+                <span class="lang-en">About</span>
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link text-dark dropdown-toggle" href="#" id="moreDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span class="lang-ku">زیاتر..</span>
+                <span class="lang-en">More..</span>
+                <i class="fas fa-chevron-down mr-1 ml-1 dropdown-icon"></i>
+              </a>
+              <div class="dropdown-menu" aria-labelledby="moreDropdown">
+                <a class="dropdown-item" href="account-delete.html">
+                  <span class="lang-ku">سڕینەوەی هەژمار</span>
+                  <span class="lang-en">Delete Account</span>
+                </a>
+                <a class="dropdown-item" href="terms.html">
+                  <span class="lang-ku">مەرجەکانی بەکارهێنان</span>
+                  <span class="lang-en">Terms of Service</span>
+                </a>
+                <div class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-submenu-toggle active" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                    <span class="lang-ku">سیاسەتی تایبەتمەندی</span>
+                    <span class="lang-en">Privacy Policy</span>
+                    <i class="fas fa-chevron-down submenu-caret"></i>
+                  </a>
+                  <div class="dropdown-submenu-menu">
+                    <a class="dropdown-item" href="privacy-policy.html">
+                      <span class="lang-ku">تەختەکلیلی کوردی</span>
+                      <span class="lang-en">KurdiKebord</span>
+                    </a>
+                    <a class="dropdown-item active" href="katibang-quran-karim-privacy-policy.html">
+                      <span class="lang-ku">کاتی بانگ | قورئانی پیرۆز</span>
+                      <span class="lang-en">Katibang Quran Al Karim</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
+  </header>
+  <!-- /header -->
 
-    <main>
-        <section class="privacy-page">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-10 mx-auto col-12">
-                        <div class="privacy-header-card">
-                            <span>Katibang Quran Al Karim</span>
-                            <p>Last Update: June 2026</p>
-                        </div>
+  <!-- privacy content -->
+  <section class="privacy-page">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto col-12">
 
-                        <div class="privacy-block">
-                            <p class="fs-5">Goran Gharib, the copyright holder of Katibang Quran Al Karim (کاتی بانگ | قورئانی پیرۆز), provides this "Privacy Policy" to help you understand how our application works and which permissions are used. We may update this policy from time to time, so please check back periodically.</p>
-                        </div>
+          <div class="privacy-header-card">
+            <span class="lang-en font-weight-bold h2 d-block mb-2">Katibang Quran Al Karim</span>
+            <span class="lang-ku font-weight-bold h2 d-block mb-2">کاتی بانگ | قورئانی پیرۆز</span>
+            <p class="lang-en text-muted">Privacy Policy — Last Update: June 2026</p>
+            <p class="lang-ku text-muted">سیاسەتی تایبەتمەندی — دوایین نوێکردنەوە: حوزەیرانی ٢٠٢٦</p>
+          </div>
 
-                        <div class="privacy-block">
-                            <h3>Used Permissions</h3>
-                            <div class="permission-list">
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-globe"></i> INTERNET</h4>
-                                    <p>Required to work the app to play audio files online. The app also uses Wifi &amp; network permission as required for the functionality of the app.</p>
-                                </div>
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-wifi"></i> ACCESS_WIFI_STATE</h4>
-                                    <p>Used to check network connectivity for streaming audio content and downloading updates.</p>
-                                </div>
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-signal"></i> ACCESS_NETWORK_STATE</h4>
-                                    <p>Used to determine network availability and connection type for optimal audio streaming.</p>
-                                </div>
-                            </div>
-                        </div>
+          <div class="privacy-block">
+            <p class="fs-5 lang-en">Goran Gharib, the copyright holder of Katibang Quran Al Karim (کاتی بانگ | قورئانی پیرۆز), provides this "Privacy Policy" to help you understand how our application works and which permissions are used. We may update this policy from time to time, so please check back periodically.</p>
+            <p class="fs-5 lang-ku">گۆران غەریب، خاوەنی مافی چاپی بەرنامەی کاتی بانگ | قورئانی پیرۆز، ئەم "سیاسەتی تایبەتمەندییە" پێشکەش دەکات بۆ ئەوەی یارمەتیت بدات تێبگەیت بەرنامەکەمان چۆن کار دەکات و کام مۆڵەتەکان بەکاردەهێنرێن. لەوانەیە ئەم سیاسەتە لە کات بە کات نوێ بکرێتەوە، بۆیە تکایە بەردەوام چاودێری بکە.</p>
+          </div>
 
-                        <div class="privacy-block">
-                            <h3>Other App Capabilities</h3>
-                            <div class="permission-list">
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-cogs"></i> FOREGROUND_SERVICE</h4>
-                                    <p>Used to continue playing audio in the background while using other apps.</p>
-                                </div>
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-mobile-alt"></i> RECEIVE_BOOT_COMPLETED</h4>
-                                    <p>Used to reschedule background services after device restart.</p>
-                                </div>
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-moon"></i> WAKE_LOCK</h4>
-                                    <p>Used to keep the device awake during audio playback to prevent interruptions.</p>
-                                </div>
-                                <div class="permission-item">
-                                    <h4><i class="fas fa-check-circle"></i> CHECK_LICENSE</h4>
-                                    <p>Used to verify the app's purchase status via the Google Play Store.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="privacy-block">
-                            <h3>Personal Data</h3>
-                            <div class="privacy-notice">
-                                <i class="fas fa-shield-alt"></i>
-                                <div>
-                                    <strong>We DO NOT share personal information</strong> (e.g. name, address, telephone number, email address, location, device ID, contacts and personal device's user-dictionary).<br>
-                                    <strong>We DO NOT transfer</strong> this Personal Information from your device or Quran Al Karim's storage to any third party or external device.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="privacy-block" id="contact">
-                            <h3>Contact Us</h3>
-                            <p class="contact-desc">If you have any questions, comments, or concerns about this Privacy Policy, send us a message at:</p>
-                            <div class="privacy-contact">
-                                <a href="https://facebook.com/KurdiApp" target="_blank" class="social-btn social-btn--facebook" aria-label="Facebook">
-                                    <i class="fab fa-facebook-f"></i>
-                                    <span>Facebook</span>
-                                </a>
-                                <a href="https://tiktok.com/@KurdiApp" target="_blank" class="social-btn social-btn--tiktok" aria-label="TikTok">
-                                    <i class="fab fa-tiktok"></i>
-                                    <span>TikTok</span>
-                                </a>
-                                <a href="https://t.me/kurdiapps" target="_blank" class="social-btn social-btn--telegram" aria-label="Telegram">
-                                    <i class="fab fa-telegram-plane"></i>
-                                    <span>Telegram</span>
-                                </a>
-                                <a href="mailto:kurdikeybord@gmail.com" class="social-btn social-btn--email" aria-label="Email">
-                                    <i class="fas fa-envelope"></i>
-                                    <span>kurdikeybord@gmail.com</span>
-                                </a>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-key"></i> Used Permissions</h3>
+            <h3 class="lang-ku"><i class="fas fa-key"></i> مۆڵەتەکانی بەکارهێنراو</h3>
+            <div class="permission-list">
+              <div class="permission-item">
+                <h4><i class="fas fa-globe"></i> INTERNET</h4>
+                <p class="lang-en">Required to work the app to play audio files online. The app also uses Wifi &amp; network permission as required for the functionality of the app.</p>
+                <p class="lang-ku">پێویستە بۆ کارکردنی بەرنامەکە بۆ لێدانی فایلی دەنگی ئۆنلاین. هەروەها بەرنامەکە مۆڵەتی وایفای و تۆڕ بەکاردەهێنێت وەک ئەوەی بۆ کارکردنی بەرنامەکە پێویستە.</p>
+              </div>
+              <div class="permission-item">
+                <h4><i class="fas fa-wifi"></i> ACCESS_WIFI_STATE</h4>
+                <p class="lang-en">Used to check network connectivity for streaming audio content and downloading updates.</p>
+                <p class="lang-ku">بەکاردێت بۆ پشکنینی پەیوەندی تۆڕ بۆ پەخشکردنی ناوەڕۆکی دەنگی و داگرتنی نوێکردنەوەکان.</p>
+              </div>
+              <div class="permission-item">
+                <h4><i class="fas fa-signal"></i> ACCESS_NETWORK_STATE</h4>
+                <p class="lang-en">Used to determine network availability and connection type for optimal audio streaming.</p>
+                <p class="lang-ku">بەکاردێت بۆ دیاریکردنی بەردەستبوونی تۆڕ و جۆری پەیوەندی بۆ پەخشکردنی دەنگی گونجاو.</p>
+              </div>
             </div>
-        </section>
-    </main>
+          </div>
 
-    <footer class="footer pt-4 pb-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 text-center">
-                    <p class="mb-0">Designed By <a class="footer-author" href="https://facebook.com/Goran9O" target="_blank">GoRaN</a></p>
-                    <p class="mb-0 small text-muted">&copy; 2026 KurdiKebord</p>
-                </div>
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-cogs"></i> Other App Capabilities</h3>
+            <h3 class="lang-ku"><i class="fas fa-cogs"></i> تواناکانی دیکەی بەرنامەکە</h3>
+            <div class="permission-list">
+              <div class="permission-item">
+                <h4><i class="fas fa-cogs"></i> FOREGROUND_SERVICE</h4>
+                <p class="lang-en">Used to continue playing audio in the background while using other apps.</p>
+                <p class="lang-ku">بەکاردێت بۆ بەردەوامبوون لە لێدانی دەنگ لە پاشبنەما لە کاتی بەکارهێنانی بەرنامەکانی تر.</p>
+              </div>
+              <div class="permission-item">
+                <h4><i class="fas fa-mobile-alt"></i> RECEIVE_BOOT_COMPLETED</h4>
+                <p class="lang-en">Used to reschedule background services after device restart.</p>
+                <p class="lang-ku">بەکاردێت بۆ دووبارە ڕێکخستنی خزمەتگوزارییەکانی پاشبنەما دوای ڕیستارتکردنەوەی ئامێرەکە.</p>
+              </div>
+              <div class="permission-item">
+                <h4><i class="fas fa-moon"></i> WAKE_LOCK</h4>
+                <p class="lang-en">Used to keep the device awake during audio playback to prevent interruptions.</p>
+                <p class="lang-ku">بەکاردێت بۆ ئەوەی ئامێرەکە لە کاتی لێدانی دەنگ بە خەبەر بمێنێتەوە بۆ ڕێگرتن لە پچڕانی دەنگ.</p>
+              </div>
+              <div class="permission-item">
+                <h4><i class="fas fa-check-circle"></i> CHECK_LICENSE</h4>
+                <p class="lang-en">Used to verify the app's purchase status via the Google Play Store.</p>
+                <p class="lang-ku">بەکاردێت بۆ پشکنینی دۆخی کڕینی بەرنامەکە لە ڕێگەی گۆگڵ پلەی ستۆر.</p>
+              </div>
             </div>
+          </div>
+
+          <div class="privacy-block">
+            <h3 class="lang-en"><i class="fas fa-user-shield"></i> Personal Data</h3>
+            <h3 class="lang-ku"><i class="fas fa-user-shield"></i> زانیارییە کەسییەکان</h3>
+            <div class="privacy-notice">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <p class="lang-en mb-2"><strong>We DO NOT share personal information</strong> (e.g. name, address, telephone number, email address, location, device ID, contacts and personal device's user-dictionary).<br>
+                  <strong>We DO NOT transfer</strong> this Personal Information from your device or Quran Al Karim's storage to any third party or external device.</p>
+                <p class="lang-ku mb-2"><strong>ئێمە زانیارییە کەسییەکان هاوبەش ناکەین</strong> (وەک ناو، ناونیشان، ژمارەی تەلەفۆن، ناونیشانی ئیمەیڵ، شوێن، ناسنامەی ئامێر، پەیوەندییەکان و فەرهەنگی بەکارهێنەری ئامێرە کەسییەکە).<br>
+                  <strong>ئێمە ئەم زانیارییە کەسییانە ناگوازینەوە</strong> لە ئامێرەکەت یان پاشەکەوتی قورئانی پیرۆزەوە بۆ هیچ لایەنێکی سێیەم یان ئامێرێکی دەرەکی.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="privacy-block" id="contact">
+            <h3 class="lang-en"><i class="fas fa-envelope"></i> Contact Us</h3>
+            <h3 class="lang-ku"><i class="fas fa-envelope"></i> پەیوەندیمان پێوە بکە</h3>
+            <p class="contact-desc lang-en">If you have any questions, comments, or concerns about this Privacy Policy, send us a message at:</p>
+            <p class="contact-desc lang-ku">ئەگەر پرسیار، تێبینی یان نیگەرانییەکت هەیە سەبارەت بەم سیاسەتی تایبەتمەندییە، پەیامێکمان بۆ بنێرە لە:</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+              <a href="https://facebook.com/KurdiApp" target="_blank" rel="noopener noreferrer" class="btn btn-primary px-4 py-2 rounded-pill mb-2" style="background: #1877f2; border: none;">
+                <i class="fab fa-facebook-f ml-2"></i> Facebook
+              </a>
+              <a href="https://t.me/kurdiapps" target="_blank" rel="noopener noreferrer" class="btn btn-info px-4 py-2 rounded-pill mb-2 text-white" style="background: #229ed9; border: none;">
+                <i class="fab fa-telegram-plane ml-2"></i> Telegram
+              </a>
+              <a href="mailto:kurdikeybord@gmail.com" class="btn btn-secondary px-4 py-2 rounded-pill mb-2" style="background: #334155; border: none;">
+                <i class="fas fa-envelope ml-2"></i> kurdikeybord@gmail.com
+              </a>
+            </div>
+          </div>
+
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
+  <!-- /privacy content -->
 
-    <button onclick="topFunction()" id="myBtn" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+  <!-- footer -->
+  <footer class="section pb-4">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center">
+          <ul class="list-inline social-links mb-3">
+            <li class="list-inline-item"><a class="brand-facebook" href="https://facebook.com/KurdiApp"
+                target="_blank" rel="noopener" aria-label="فەیسبووک"><i class="fab fa-facebook-f"></i></a></li>
+            <li class="list-inline-item"><a class="brand-telegram" href="https://t.me/kurdiapps"
+                target="_blank" rel="noopener" aria-label="تێلیگرام"><i class="fab fa-telegram-plane"></i></a></li>
+            <li class="list-inline-item"><a class="brand-youtube" href="https://youtube.com/@KurdiApp"
+                target="_blank" rel="noopener" aria-label="یوتیوب"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+          <p class="mb-0">Designed By <a href="https://facebook.com/GoRaN9O" target="_blank" rel="noopener" class="copyright-name">GoRaN</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- /footer -->
 
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/swiper.min.js"></script>
-    <script src="assets/js/purecounter.min.js"></script>
-    <script src="assets/js/replaceme.min.js"></script>
-    <script src="assets/js/scripts.js"></script>
+  <!-- دوگمەی هەڵواسراوی گۆڕینی دۆخ (خوارەوە لای چەپ) -->
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="گۆڕینی دۆخی ڕووناکی">
+    <i class="fas fa-sun icon-sun"></i>
+    <i class="fas fa-moon icon-moon"></i>
+  </button>
+
+  <!-- دوگمەی گەڕانەوە بۆ سەرەوە -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="گەڕانەوە بۆ سەرەوە">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ** JS Plugins Needed for the Project ** -->
+  <!-- jQuery -->
+  <script src="plugins/jquery/jquery-1.12.4.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="plugins/bootstrap/bootstrap.min.js"></script>
+  <!-- match-height JS -->
+  <script src="plugins/match-height/jquery.matchHeight-min.js"></script>
+  <!-- Main Script -->
+  <script src="assets/script.js"></script>
+
+  <!-- سکریپتی گۆڕینی زمان -->
+  <script>
+    (function () {
+      var kuBtn = document.getElementById('privacyLangKu');
+      var enBtn = document.getElementById('privacyLangEn');
+
+      function setLang(lang) {
+        if (lang === 'en') {
+          document.documentElement.setAttribute('dir', 'ltr');
+          document.documentElement.setAttribute('lang', 'en');
+          if (kuBtn) kuBtn.classList.remove('active');
+          if (enBtn) enBtn.classList.add('active');
+          try { localStorage.setItem('site_lang', 'en'); } catch (e) { }
+        } else {
+          document.documentElement.setAttribute('dir', 'rtl');
+          document.documentElement.setAttribute('lang', 'ckb');
+          if (kuBtn) kuBtn.classList.add('active');
+          if (enBtn) enBtn.classList.remove('active');
+          try { localStorage.setItem('site_lang', 'ckb'); } catch (e) { }
+        }
+      }
+
+      if (kuBtn && enBtn) {
+        kuBtn.addEventListener('click', function () { setLang('ckb'); });
+        enBtn.addEventListener('click', function () { setLang('en'); });
+
+        var saved = null;
+        try { saved = localStorage.getItem('site_lang'); } catch (e) { }
+        if (saved === 'en' || saved === 'ckb') {
+          setLang(saved);
+        }
+      }
+    })();
+  </script>
 </body>
+
 </html>
