@@ -31,7 +31,7 @@
   <!-- fonts -->
   <link href="https://fonts.googleapis.com/css?family=Zain:300,400,700&display=swap" rel="stylesheet">
   <!-- Main Stylesheet -->
-  <link href="assets/style.css" rel="stylesheet" media="screen" />
+  <link href="assets/style.css?v=20261223g" rel="stylesheet" media="screen" />
 
   <style>
     html[dir="rtl"] body,
@@ -271,39 +271,104 @@
       margin-bottom: 10px;
     }
     .about-cta p { margin-bottom: 22px; }
+    /* ===== دوگمەکانی CTAی لاپەڕەی دەربارە — ڕووی ڕوون و وازح ===== */
     .about-cta-actions {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 12px;
+      gap: 14px;
     }
     .about-cta-actions .btn {
-      border-radius: 14px;
-      padding: 14px 26px;
+      height: 50px;
+      padding: 0 30px;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 10px;
-      text-transform: none;
+      border-radius: var(--btn-radius);
       font-size: 15px;
+      font-weight: 700;
+      line-height: 1;
+      text-transform: none;
+      text-decoration: none !important;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
     }
+    .about-cta-actions .btn i {
+      font-size: 1rem;
+      line-height: 1;
+    }
+    .about-cta-actions .btn:hover,
+    .about-cta-actions .btn:focus-visible {
+      transform: translateY(-2px);
+    }
+    .about-cta-actions .btn:active {
+      transform: translateY(0) scale(.97);
+    }
+    .about-cta-actions .btn:focus-visible {
+      outline: 2px solid var(--btn-focus);
+      outline-offset: 3px;
+    }
+
+    /* دوگمەی لایەنی (تایبەتمەندییەکان) — شینی نەرم و ڕوون لەسەر کارتی سپی */
     .about-btn-features {
-      background: var(--surface-color);
-      color: var(--text-color-dark) !important;
-      border: 1px solid var(--border-color);
+      color: #1e1b8f !important;
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+      box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(2, 0, 126, .08), 0 8px 18px -8px rgba(2, 0, 126, .28);
     }
-    .about-btn-features:hover {
-      color: var(--primary-color) !important;
-      border-color: var(--primary-color);
+    .about-btn-features:hover,
+    .about-btn-features:focus-visible {
+      color: #02007e !important;
+      background: #e0e7ff;
+      border-color: #a5b4fc;
+      box-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(2, 0, 126, .1), 0 14px 24px -10px rgba(2, 0, 126, .35);
     }
-    [data-theme="dark"] .about-btn-features:hover {
-      color: #60a5fa !important;
-      border-color: #60a5fa;
+    .about-btn-features:active {
+      color: #02007e !important;
+      background: #dbe3ff;
+      border-color: #a5b4fc;
+      box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(2, 0, 126, .1);
     }
+    [data-theme="dark"] .about-btn-features {
+      color: #ffffff !important;
+      background: var(--hero-surface);
+      border-color: rgba(165, 180, 252, .45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 1px 2px rgba(0, 0, 0, .4), 0 10px 24px -8px rgba(0, 0, 0, .7);
+    }
+    [data-theme="dark"] .about-btn-features:hover,
+    [data-theme="dark"] .about-btn-features:focus-visible {
+      color: #ffffff !important;
+      background: var(--hero-surface-hover);
+      border-color: rgba(165, 180, 252, .7);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 14px 28px -8px rgba(0, 0, 0, .85);
+    }
+    [data-theme="dark"] .about-btn-features:active {
+      color: #ffffff !important;
+      background: var(--hero-surface);
+      border-color: rgba(165, 180, 252, .45);
+    }
+
+    /* دوگمەی سەرەکی (داگرتن) — شینی ڕوون و مۆدێرن، وەک لاپەڕەی سەرەکی */
     .about-btn-download {
-      background: linear-gradient(135deg, #059669 0%, #047857 100%);
-      color: #fff !important;
+      color: var(--dl-text) !important;
+      background: var(--dl-bg);
+      border: 1px solid var(--dl-border);
+      box-shadow: var(--dl-shadow);
     }
-    .about-btn-download:hover { filter: brightness(1.08); }
+    .about-btn-download:hover,
+    .about-btn-download:focus-visible {
+      color: var(--dl-text) !important;
+      background: var(--dl-bg-hover);
+      border-color: var(--dl-border-hover);
+      box-shadow: var(--dl-shadow-hover);
+    }
+    .about-btn-download:active {
+      color: var(--dl-text) !important;
+      background: var(--dl-bg);
+      box-shadow: var(--dl-shadow);
+    }
     @media (max-width: 767px) {
       .about-values { grid-template-columns: 1fr; }
     }

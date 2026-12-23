@@ -20,6 +20,65 @@
   --border-color: #e8e8e8;
   --shadow-color: rgba(0, 0, 0, .07);
   --font-family: KurdishFont, Zain, sans-serif;
+
+  /* ===== سیستەمی دوگمەکان — ڕووناک (Button Tokens: Light) ===== */
+  --btn-radius: 14px;
+  --btn-focus: #2563eb;
+
+  /* دوگمەی سەرەکی — نیلی پڕ و ڕوون */
+  --btn-primary-bg: linear-gradient(180deg, #2a25e8 0%, #0d08a8 55%, #02007e 100%);
+  --btn-primary-bg-hover: linear-gradient(180deg, #3a35ff 0%, #1611c4 55%, #0603a0 100%);
+  --btn-primary-text: #ffffff;
+  --btn-primary-border: rgba(255, 255, 255, .22);
+  --btn-primary-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 1px 2px rgba(2, 0, 60, .25), 0 10px 22px -8px rgba(2, 0, 126, .55);
+  --btn-primary-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .36), 0 2px 4px rgba(2, 0, 60, .25), 0 16px 30px -10px rgba(2, 0, 126, .68);
+
+  /* دوگمەی زێڕین — PRO */
+  --btn-gold-bg: linear-gradient(180deg, #fde68a 0%, #fbbf24 45%, #f59e0b 100%);
+  --btn-gold-bg-hover: linear-gradient(180deg, #fef08a 0%, #fcd34d 45%, #fbbf24 100%);
+  --btn-gold-text: #3b2500;
+  --btn-gold-border: rgba(146, 64, 14, .25);
+  --btn-gold-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), 0 1px 2px rgba(120, 53, 15, .25), 0 10px 22px -8px rgba(245, 158, 11, .55);
+  --btn-gold-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .7), 0 16px 30px -10px rgba(245, 158, 11, .7);
+
+  /* دوگمەی سەوز — داگرتن */
+  --btn-green-bg: linear-gradient(180deg, #0ea472 0%, #047857 55%, #065f46 100%);
+  --btn-green-bg-hover: linear-gradient(180deg, #12b981 0%, #059669 55%, #047857 100%);
+  --btn-green-text: #ffffff;
+  --btn-green-border: rgba(255, 255, 255, .22);
+  --btn-green-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 1px 2px rgba(0, 0, 0, .2), 0 10px 22px -8px rgba(5, 150, 105, .65);
+  --btn-green-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .36), 0 16px 30px -10px rgba(5, 150, 105, .8);
+
+  /* دوگمەی داگرتن — سەوزی زمڕوودی ڕووناک، تەندروست و مۆدێرن */
+  --dl-bg: linear-gradient(180deg, #34d399 0%, #10b981 50%, #059669 100%);
+  --dl-bg-hover: linear-gradient(180deg, #4ade80 0%, #22c55e 55%, #16a34a 100%);
+  --dl-text: #ffffff;
+  --dl-border: rgba(255, 255, 255, .38);
+  --dl-border-hover: rgba(255, 255, 255, .7);
+  --dl-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 -2px 6px rgba(0, 60, 30, .22), 0 1px 2px rgba(0, 60, 30, .25), 0 12px 26px -10px rgba(16, 185, 129, .78);
+  --dl-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 -2px 6px rgba(0, 60, 30, .18), 0 16px 30px -10px rgba(16, 185, 129, .95);
+  --dl-focus: #6ee7b7;
+  --dl-badge-bg: linear-gradient(180deg, #fef08a 0%, #fbbf24 55%, #f59e0b 100%);
+  --dl-badge-text: #422006;
+  --dl-badge-ring: #ffffff;
+
+  /* ڕووی دوگمەکانی لاوەکی — سپیی ڕوون (بێ شوشە) */
+  --btn-surface: #ffffff;
+  --btn-surface-hover: #f4f6fb;
+  --btn-text: #0f172a;
+  --btn-text-muted: #475569;
+  --btn-border: #dce3ef;
+  --btn-border-hover: #b8c3d6;
+  --btn-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(15, 23, 42, .06), 0 6px 16px -6px rgba(15, 23, 42, .16);
+  --btn-shadow-hover: inset 0 1px 0 #ffffff, 0 2px 4px rgba(15, 23, 42, .08), 0 12px 24px -8px rgba(15, 23, 42, .24);
+
+  /* دوگمەکانی سەر بانەری تاریک — لە هەردوو دۆخدا ڕوون و بەرچاون */
+  --hero-surface: #ffffff;
+  --hero-surface-hover: #eef2ff;
+  --hero-text: #02007e;
+  --hero-border: rgba(255, 255, 255, .9);
+  --hero-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(0, 0, 0, .18), 0 10px 24px -8px rgba(0, 0, 0, .5);
+  --hero-shadow-hover: inset 0 1px 0 #ffffff, 0 14px 28px -8px rgba(0, 0, 0, .6);
 }
 
 /* ===================================
@@ -35,6 +94,30 @@
   --surface-color: #14171c;
   --border-color: #2a2f38;
   --shadow-color: rgba(0, 0, 0, .5);
+
+  /* ===== سیستەمی دوگمەکان — تاریک (Button Tokens: Dark) ===== */
+  --btn-focus: #93c5fd;
+  --btn-primary-bg: linear-gradient(180deg, #6d6ff8 0%, #4f46e5 55%, #4338ca 100%);
+  --btn-primary-bg-hover: linear-gradient(180deg, #818cf8 0%, #6366f1 55%, #4f46e5 100%);
+  --btn-primary-border: rgba(255, 255, 255, .2);
+  --btn-primary-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 1px 2px rgba(0, 0, 0, .4), 0 10px 24px -8px rgba(79, 70, 229, .65);
+  --btn-primary-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .36), 0 16px 32px -10px rgba(99, 102, 241, .8);
+
+  --btn-surface: #1b2232;
+  --btn-surface-hover: #242d42;
+  --btn-text: #f1f5f9;
+  --btn-text-muted: #cbd5e1;
+  --btn-border: rgba(255, 255, 255, .14);
+  --btn-border-hover: rgba(255, 255, 255, .3);
+  --btn-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 1px 2px rgba(0, 0, 0, .4), 0 8px 20px -8px rgba(0, 0, 0, .65);
+  --btn-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .1), 0 12px 26px -8px rgba(0, 0, 0, .8);
+
+  --hero-surface: #1e2740;
+  --hero-surface-hover: #2a3558;
+  --hero-text: #ffffff;
+  --hero-border: rgba(165, 180, 252, .45);
+  --hero-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 1px 2px rgba(0, 0, 0, .4), 0 10px 24px -8px rgba(0, 0, 0, .7);
+  --hero-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .18), 0 14px 28px -8px rgba(0, 0, 0, .85);
 }
 
 /* بانەرەکە لە هەردوو دۆخدا کریستاڵی تاریکە (سەرەوە جێبەجێکراوە) */
@@ -105,46 +188,81 @@ h6,
 }
 
 .btn {
-  font-size: 14px;
-  font-family: var(--font-family);
-  text-transform: uppercase;
-  padding: 16px 44px;
-  border-radius: 0;
-  font-weight: 600;
-  border: 0;
   position: relative;
   z-index: 1;
-  transition: .2s ease
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-radius: var(--btn-radius);
+  border: 1px solid transparent;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease, filter .2s ease;
+}
+
+/* پڕشنگەی کۆنی شوشەیی لابرا — ڕووی دوگمەکان ڕوون و سادەن */
+.btn::before {
+  content: none !important;
+  display: none !important;
+}
+
+.btn i {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  transition: transform .2s ease;
 }
 
 .btn:focus {
   outline: 0;
-  box-shadow: none !important
+  box-shadow: none !important;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--btn-focus);
+  outline-offset: 3px;
 }
 
 .btn:active {
-  box-shadow: none
+  transform: translateY(0) scale(.97);
 }
 
 .btn-primary {
-  background: var(--primary-color);
-  color: var(--white-color)
+  color: var(--btn-primary-text) !important;
+  background: var(--btn-primary-bg);
+  border-color: var(--btn-primary-border);
+  box-shadow: var(--btn-primary-shadow);
 }
 
 .btn-primary:active {
-  background: var(--primary-color)
+  background: var(--btn-primary-bg);
+  transform: translateY(0) scale(.97);
 }
 
-.btn-primary:hover {
-  background: var(--primary-color)
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  color: var(--btn-primary-text) !important;
+  background: var(--btn-primary-bg-hover);
+  border-color: var(--btn-primary-border);
+  box-shadow: var(--btn-primary-shadow-hover);
+  transform: translateY(-2px);
 }
 
 .btn-primary:not(:disabled):not(.disabled).active,
 .btn-primary:not(:disabled):not(.disabled):active,
 .show>.btn-primary.dropdown-toggle {
-  color: var(--white-color);
-  background-color: var(--primary-color);
-  border-color: var(--primary-color)
+  color: var(--btn-primary-text) !important;
+  background: var(--btn-primary-bg);
+  border-color: var(--btn-primary-border);
+  box-shadow: var(--btn-primary-shadow);
+  transform: translateY(0) scale(.97);
 }
 
 .inline-button {
@@ -1157,26 +1275,28 @@ pre code::-webkit-scrollbar-thumb {
   width: 48px;
   height: 48px;
   /* چوارگۆشەیی بە سووچی چەماوە — هاوشێوەی هەمبەرگەرەکە */
-  border-radius: 16px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
-  /* شوشەیی کانزایی — هاوشێوەی هەمبەرگەرەکە */
-  border: 1px solid rgba(255, 255, 255, .7);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  /* ڕووی ڕوون و سەخت — بێ شوشە */
+  border: 1px solid var(--btn-border);
+  background: var(--btn-surface);
+  box-shadow: var(--btn-shadow);
+  color: var(--btn-text);
   font-size: 19px;
   cursor: pointer;
-  transition: transform .25s ease, box-shadow .25s ease, background .25s ease
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease;
 }
 
-[data-theme="dark"] .theme-toggle {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
+.theme-toggle:active {
+  transform: translateY(0) scale(.95);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--btn-focus);
+  outline-offset: 3px;
 }
 
 /* تەنها یەک ئایکۆن پیشان دەدرێت بەپێی دۆخەکە */
@@ -1192,12 +1312,12 @@ pre code::-webkit-scrollbar-thumb {
 }
 
 .theme-toggle .icon-moon {
-  color: #3b5bdb;
+  color: #4f46e5;
   display: inline-block
 }
 
 [data-theme="dark"] .theme-toggle .icon-sun {
-  color: #f59e0b;
+  color: #fbbf24;
   display: inline-block
 }
 
@@ -1207,18 +1327,14 @@ pre code::-webkit-scrollbar-thumb {
 }
 
 .theme-toggle:hover {
-  transform: translateY(-3px);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
-  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75)
-}
-
-[data-theme="dark"] .theme-toggle:hover {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2)
+  transform: translateY(-2px);
+  background: var(--btn-surface-hover);
+  border-color: var(--btn-border-hover);
+  box-shadow: var(--btn-shadow-hover)
 }
 
 /* ===================================
-   دوگمەی داگرتن — کریستاڵی شوشەیی سەوزی تۆخ (جێگیر)
+   دوگمەی داگرتن — ڕەشی گرافیت، مۆدێرن و سەردەمیانە (جێگیر)
    =================================== */
 .download-float {
   position: fixed;
@@ -1227,79 +1343,91 @@ pre code::-webkit-scrollbar-thumb {
   z-index: 1040;
   display: flex;
   align-items: center;
-  gap: 22px;
-  padding: 12px 28px;
-  border-radius: 16px;
-  color: #fff;
-  background: linear-gradient(135deg, rgba(6, 95, 70, 0.95) 0%, rgba(4, 120, 87, 0.92) 100%);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 8px 24px rgba(4, 120, 87, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.4);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  gap: 12px;
+  padding: 12px 26px;
+  border-radius: var(--btn-radius);
+  color: var(--dl-text) !important;
+  background: var(--dl-bg);
+  border: 1px solid var(--dl-border);
+  box-shadow: var(--dl-shadow);
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease;
 }
 
-[data-theme="dark"] .download-float {
-  color: #fff;
-  background: linear-gradient(135deg, rgba(5, 150, 105, 0.9) 0%, rgba(4, 120, 87, 0.9) 100%);
-  border-color: rgba(255, 255, 255, 0.25);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+.download-float:active {
+  transform: translateY(0) scale(.98);
+  background: var(--dl-bg);
+  box-shadow: var(--dl-shadow);
+}
+
+.download-float:focus-visible {
+  outline: 2px solid var(--dl-focus);
+  outline-offset: 3px;
 }
 
 .download-float .dl-icon {
   flex: 0 0 auto;
-  width: auto;
-  height: auto;
-  background: transparent;
-  color: #fff;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .14);
+  color: #ffffff;
   box-shadow: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 26px;
-  transition: none;
+  font-size: 19px;
+  transition: background .2s ease, border-color .2s ease;
 }
 
-[data-theme="dark"] .download-float .dl-icon {
-  background: transparent;
-  color: #fff;
-  box-shadow: none;
+.download-float .dl-icon i {
+  color: inherit;
 }
 
 .download-float .dl-text {
-  font-weight: 700;
+  font-weight: 800;
   font-size: 15px;
   line-height: 1.45;
   white-space: nowrap;
-  color: #fff;
+  color: inherit;
 }
 
 .download-float .dl-badge {
   position: absolute;
-  top: -11px;
+  top: -13px;
   left: 16px;
-  background: linear-gradient(135deg, #ff5f6d, #e11d48);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  padding: 3px 16px;
-  border-radius: 50px;
-  box-shadow: 0 4px 12px rgba(225, 29, 72, .45)
+  background: var(--dl-badge-bg);
+  color: var(--dl-badge-text);
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.15;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--dl-badge-ring);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7), 0 4px 12px rgba(0, 0, 0, .35);
+  pointer-events: none;
 }
 
 .download-float:hover,
-[data-theme="dark"] .download-float:hover {
-  filter: none;
+.download-float:focus-visible {
+  color: var(--dl-text) !important;
+  background: var(--dl-bg-hover);
+  border-color: var(--dl-border-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0, 168, 89, 0.3);
-  color: #fff;
+  box-shadow: var(--dl-shadow-hover);
 }
 
 .download-float:hover .dl-icon,
+.download-float:focus-visible .dl-icon {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, .16) !important;
+  border-color: rgba(255, 255, 255, .24);
+  transform: none !important;
+}
+
 .download-float:hover i,
-[data-theme="dark"] .download-float:hover .dl-icon,
-[data-theme="dark"] .download-float:hover i {
-  color: #fff !important;
+.download-float:focus-visible i {
+  color: #ffffff !important;
   background: transparent !important;
   transform: none !important;
 }
@@ -1336,10 +1464,12 @@ pre code::-webkit-scrollbar-thumb {
   }
 
   .download-float .dl-badge {
-    top: -10px;
-    left: 12px;
+    top: -11px;
+    left: 11px;
     font-size: 11px;
-    padding: 2px 12px
+    padding: 4px 10px;
+    border-width: 1.5px;
+    border-radius: 999px;
   }
 }
 
@@ -1351,7 +1481,7 @@ pre code::-webkit-scrollbar-thumb {
    شینی کاڵ + گۆڕین بۆ ✕ لە کاتی کردنەوەدا
    =================================== */
 .navbar-toggler {
-  border: 1px solid rgba(255, 255, 255, .7);
+  border: 1px solid var(--btn-border) !important;
   /* هەمان قەبارەی دوگمەی گۆڕینی دۆخ */
   width: 46px;
   height: 46px;
@@ -1362,40 +1492,40 @@ pre code::-webkit-scrollbar-thumb {
   border-radius: 14px;
   /* مەودا لە تەنیشتی شاشەکەوە */
   margin-inline-end: 14px;
-  /* شوشەیی کانزایی — درەوشانەوەی کانزا */
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
+  /* ڕووی ڕوون و سەخت — بێ شوشە */
+  background: var(--btn-surface);
+  box-shadow: var(--btn-shadow);
   outline: 0;
-  transition: .25s ease
-}
-
-[data-theme="dark"] .navbar-toggler {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease;
 }
 
 /* لە دۆخی تاریکدا ئایکۆنی هەمبەرگر کاڵ بێت — نەک شینی تۆخ */
 [data-theme="dark"] .toggler-icon span {
-  background: #dfe5f5
+  background: #f1f5f9
 }
 
 .navbar-toggler:focus {
   outline: 0;
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), 0 0 0 3px rgba(110, 168, 255, .3)
+}
+
+.navbar-toggler:focus-visible {
+  outline: 2px solid var(--btn-focus);
+  outline-offset: 3px;
+}
+
+.navbar-toggler:active {
+  transform: translateY(0) scale(.95);
 }
 
 .navbar-toggler:hover {
   transform: translateY(-2px);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
-  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75)
+  background: var(--btn-surface-hover);
+  border-color: var(--btn-border-hover) !important;
+  box-shadow: var(--btn-shadow-hover);
 }
 
-[data-theme="dark"] .navbar-toggler:hover {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2)
+.navbar-toggler:hover .toggler-icon span {
+  background: var(--btn-text);
 }
 
 .toggler-icon {
@@ -1483,20 +1613,12 @@ pre code::-webkit-scrollbar-thumb {
   justify-content: center;
   width: 46px;
   height: 46px;
-  border-radius: 16px;
+  border-radius: 14px;
   font-size: 18px;
-  border: 1px solid rgba(255, 255, 255, .7);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .08), inset 0 1px 0 rgba(255, 255, 255, .65);
-  transition: all 0.25s ease;
-}
-
-[data-theme="dark"] .social-links .list-inline-item a {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+  border: 1px solid var(--btn-border);
+  background: var(--btn-surface);
+  box-shadow: var(--btn-shadow);
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
 }
 
 /* ڕەنگی براند بۆ هەر ئایکۆنێک */
@@ -1520,6 +1642,22 @@ pre code::-webkit-scrollbar-thumb {
   color: #14171c
 }
 
+[data-theme="dark"] .social-links a.brand-facebook {
+  color: #4d9bff
+}
+
+[data-theme="dark"] .social-links a.brand-instagram {
+  color: #f472b6
+}
+
+[data-theme="dark"] .social-links a.brand-telegram {
+  color: #38bdf8
+}
+
+[data-theme="dark"] .social-links a.brand-whatsapp {
+  color: #34d399
+}
+
 [data-theme="dark"] .social-links a.brand-x {
   color: #f4f6fa
 }
@@ -1528,10 +1666,15 @@ pre code::-webkit-scrollbar-thumb {
   color: #ff0000
 }
 
+[data-theme="dark"] .social-links a.brand-youtube {
+  color: #ff4d4d
+}
+
 /* لە کاتی هۆڤەردا — پڕبوون بە ڕەنگی براندەکە */
 .social-links .list-inline-item a:hover {
-  transform: translateY(-4px) scale(1.08);
-  border-color: transparent
+  transform: translateY(-3px);
+  border-color: transparent;
+  box-shadow: var(--btn-shadow-hover)
 }
 
 .social-links a.brand-facebook:hover {
@@ -1654,7 +1797,13 @@ button {
 
 /* پیلەکە کاتێ لەناو بانەرەکەدایە — جێگیر نەبێت لە خوارەوەی شاشە */
 .banner .download-float {
-  position: static;
+  /* relative (نەک static) بۆ ئەوەی باجەکە "خۆڕایی" بە دوگمەکەوە ببەسترێت */
+  position: relative;
+  /* ڕێگری لە کاریگەری bottom/right ـی دۆخی fixed — نەک دوگمەکە بجوڵێت */
+  top: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
   margin-top: 0;
   height: 50px;
   display: inline-flex;
@@ -1704,32 +1853,38 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border-radius: 14px;
+  border-radius: var(--btn-radius);
   font-size: 15px;
+  font-weight: 700;
   text-transform: none;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, .25)
-}
-
-.hero-actions .btn i {
-  margin-left: 0 !important;
-  margin-right: 0 !important
 }
 
 .hero-actions .btn:hover {
   transform: translateY(-2px)
 }
 
-/* دوگمەی دووەمی بانەر (تایبەتمەندییەکان) */
-.btn-outline-hero {
-  background: rgba(255, 255, 255, .08);
-  color: var(--white-color);
-  border: 1.5px solid rgba(255, 255, 255, .55)
+.hero-actions .btn:active {
+  transform: translateY(0) scale(.97)
 }
 
-.btn-outline-hero:hover {
-  background: var(--white-color);
-  color: var(--primary-color);
-  border-color: var(--white-color)
+/* دوگمەی دووەمی بانەر (تایبەتمەندییەکان) */
+.btn-outline-hero {
+  color: var(--hero-text) !important;
+  background: var(--hero-surface);
+  border: 1px solid var(--hero-border);
+  box-shadow: var(--hero-shadow)
+}
+
+.btn-outline-hero:hover,
+.btn-outline-hero:focus-visible {
+  color: var(--hero-text) !important;
+  background: var(--hero-surface-hover);
+  border-color: var(--hero-border);
+  box-shadow: var(--hero-shadow-hover)
+}
+
+.btn-outline-hero:active {
+  box-shadow: var(--hero-shadow)
 }
 
 /* مۆبایل — دوگمەکانی سەرەوەی بانەر (داگرتن + تایبەتمەندییەکان) هەمیشە
@@ -1931,7 +2086,7 @@ a.px-4.py-5.bg-white.shadow:hover {
 }
 
 .cta-card .btn {
-  border-radius: 10px
+  border-radius: var(--btn-radius)
 }
 
 /* فۆرمی پەیوەندی */
@@ -2041,124 +2196,33 @@ iframe {
 }
 
 /* ===================================
-   دوگمەکان — Liquid Glass کانزایی
-   درەوشانەوەی شلەمەنی + بلوڕکردنی شوشە
+   دوگمەکانی بانەر — ڕووی ڕوون و مۆدێرن
+   ڕووی سەخت لە جێی شوشەیی (بێ Liquid Glass)
+   ڕەنگەکان بە Variables بۆ هەردوو دۆخ دەگۆڕێن
    =================================== */
-.btn {
-  border-radius: 12px;
-  overflow: hidden
-}
-
-/* پڕشنگەکەی سەرەوە — درەوشانەوەی شلە لەسەر هەموو دوگمەکان */
-.btn::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 55%;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .32), rgba(255, 255, 255, .02));
-  border-radius: inherit;
-  z-index: -1;
-  pointer-events: none;
-  transition: opacity .25s ease
-}
-
-/* دوگمە نیلییەکان (پەیوەندی/ناردن) — نیلی پڕشنگی شل */
-.btn-primary {
-  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
-  border: 1px solid rgba(255, 255, 255, .32);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38), inset 0 -2px 6px rgba(0, 0, 0, .28), 0 10px 24px rgba(2, 0, 126, .35);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px)
-}
-
-.btn-primary:hover,
-.btn-primary:focus {
-  background: linear-gradient(135deg, #1611c4 0%, #0604a0 55%, #02006e 100%);
-  border-color: rgba(255, 255, 255, .45);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 -2px 6px rgba(0, 0, 0, .28), 0 14px 30px rgba(2, 0, 126, .45);
-  transform: translateY(-2px)
-}
-
-/* دوگمەکانی بانەر — هاوشێوەی هەمبەرگر: شوشەیی کانزایی */
 .hero-actions .btn-primary,
-.btn-outline-hero {
-  border-radius: 14px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  border: 1px solid rgba(255, 255, 255, .7);
-  color: var(--primary-color);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px)
+.hero-actions .btn-play {
+  color: var(--hero-text) !important;
+  background: var(--hero-surface);
+  border: 1px solid var(--hero-border);
+  box-shadow: var(--hero-shadow);
 }
 
 .hero-actions .btn-primary:hover,
-.hero-actions .btn-primary:focus,
-.btn-outline-hero:hover,
-.btn-outline-hero:focus {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
-  border-color: rgba(255, 255, 255, .85);
-  color: var(--primary-color);
-  transform: translateY(-2px)
-}
-
-[data-theme="dark"] .hero-actions .btn-primary,
-[data-theme="dark"] .btn-outline-hero {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  color: #dfe5f5;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14)
-}
-
-[data-theme="dark"] .hero-actions .btn-primary:hover,
-[data-theme="dark"] .btn-outline-hero:hover {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
-  border-color: rgba(255, 255, 255, .3);
-  color: #fff
-}
-
-/* پڕشنگەکە لابەرە — وەک هەمبەرگر، تەنها لێواری ڕووناکی سەرەوە */
-.hero-actions .btn::before {
-  display: none
-}
-
-[data-theme="dark"] .btn-primary {
-  border-color: rgba(255, 255, 255, .28)
-}
-
-/* ===================================
-   دوگمەی داگرتن — شوشەیی کانزایی (هاوشێوەی دوگمەی تایبەتمەندییەکان)
-   =================================== */
-.hero-actions .btn-play {
-  border-radius: 14px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  border: 1px solid rgba(255, 255, 255, .7);
-  color: var(--primary-color);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
+.hero-actions .btn-primary:focus-visible,
 .hero-actions .btn-play:hover,
-.hero-actions .btn-play:focus {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
-  border-color: rgba(255, 255, 255, .85);
-  color: var(--primary-color);
-  transform: translateY(-2px);
+.hero-actions .btn-play:focus-visible {
+  color: var(--hero-text) !important;
+  background: var(--hero-surface-hover);
+  border-color: var(--hero-border);
+  box-shadow: var(--hero-shadow-hover);
 }
 
-[data-theme="dark"] .hero-actions .btn-play {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  color: #dfe5f5;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
-}
-
-[data-theme="dark"] .hero-actions .btn-play:hover {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
-  border-color: rgba(255, 255, 255, .3);
-  color: #fff;
+.hero-actions .btn-primary:active,
+.hero-actions .btn-play:active {
+  color: var(--hero-text) !important;
+  background: var(--hero-surface);
+  box-shadow: var(--hero-shadow);
 }
 
 /* ===================================
@@ -2293,30 +2357,21 @@ iframe {
   z-index: 1039;
   width: 48px;
   height: 48px;
-  border-radius: 16px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, .7);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
-  color: #0f172a;
-  font-size: 18px;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-surface);
+  box-shadow: var(--btn-shadow);
+  color: var(--btn-text);
+  font-size: 17px;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
   transform: translateY(15px);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-[data-theme="dark"] .back-to-top {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
-  color: #ffffff;
+  transition: opacity .25s ease, visibility .25s ease, transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease;
 }
 
 .back-to-top.show {
@@ -2325,15 +2380,20 @@ iframe {
   transform: translateY(0);
 }
 
-.back-to-top:hover {
-  transform: translateY(-3px);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .5) 50%, rgba(255, 255, 255, .7) 100%);
-  box-shadow: 0 8px 18px rgba(23, 43, 99, .16), inset 0 1px 0 rgba(255, 255, 255, .75);
+.back-to-top.show:hover {
+  transform: translateY(-2px);
+  background: var(--btn-surface-hover);
+  border-color: var(--btn-border-hover);
+  box-shadow: var(--btn-shadow-hover);
 }
 
-[data-theme="dark"] .back-to-top:hover {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .24) 0%, rgba(255, 255, 255, .09) 50%, rgba(255, 255, 255, .17) 100%);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .2);
+.back-to-top.show:active {
+  transform: translateY(0) scale(.95);
+}
+
+.back-to-top:focus-visible {
+  outline: 2px solid var(--btn-focus);
+  outline-offset: 3px;
 }
 
 /* ===================================
@@ -2383,19 +2443,24 @@ iframe {
   justify-content: center;
   gap: 8px;
   font-weight: 700;
-  color: #ffffff !important;
-  background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  transition: all 0.25s ease;
+  color: var(--btn-green-text) !important;
+  background: var(--btn-green-bg);
+  border: 1px solid var(--btn-green-border);
+  box-shadow: var(--btn-green-shadow);
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease;
 }
 
 .pro-whatsapp-btn:hover,
-.pro-whatsapp-btn:focus {
-  color: #ffffff !important;
+.pro-whatsapp-btn:focus-visible {
+  color: var(--btn-green-text) !important;
+  background: var(--btn-green-bg-hover);
   transform: translateY(-2px);
-  filter: brightness(1.06);
-  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  box-shadow: var(--btn-green-shadow-hover);
+}
+
+.pro-whatsapp-btn:active {
+  transform: translateY(0) scale(.97);
+  box-shadow: var(--btn-green-shadow);
 }
 
 .pro-messenger-btn {
@@ -2403,35 +2468,44 @@ iframe {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-weight: 600;
-  color: #2563eb !important;
-  background: rgba(37, 99, 235, 0.1);
-  border: 1px solid rgba(37, 99, 235, 0.25);
-  transition: all 0.25s ease;
+  font-weight: 700;
+  color: #1d4ed8 !important;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  box-shadow: none;
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
 }
 
 .pro-messenger-btn:hover,
-.pro-messenger-btn:focus {
+.pro-messenger-btn:focus-visible {
   color: #ffffff !important;
   background: #2563eb;
   border-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -8px rgba(37, 99, 235, .6);
+}
+
+.pro-messenger-btn:active {
+  transform: translateY(0) scale(.97);
 }
 
 [data-theme="dark"] .pro-messenger-btn {
   color: #93c5fd !important;
-  background: rgba(96, 165, 250, 0.12);
-  border-color: rgba(96, 165, 250, 0.28);
+  background: rgba(59, 130, 246, .14);
+  border-color: rgba(96, 165, 250, .35);
+  box-shadow: none;
 }
 
 [data-theme="dark"] .pro-messenger-btn:hover,
-[data-theme="dark"] .pro-messenger-btn:focus {
+[data-theme="dark"] .pro-messenger-btn:focus-visible {
   color: #ffffff !important;
   background: #2563eb;
   border-color: #2563eb;
+  box-shadow: 0 10px 20px -8px rgba(37, 99, 235, .6);
 }
 
 /* ===================================
-   دوگمەی گۆڵدنی کریستاڵی شوشەیی (کڕینی وەشانی پێشکەوتوو)
+   دوگمەی زێڕین (کڕینی وەشانی پێشکەوتوو) — ڕووی پڕ و ڕوون
    =================================== */
 .btn-gold-hero {
   height: 50px;
@@ -2439,37 +2513,36 @@ iframe {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 14px;
+  gap: 8px;
+  border-radius: var(--btn-radius);
   font-size: 15px;
   font-weight: 700;
   text-transform: none;
-  color: #ffffff;
-  background: linear-gradient(135deg, rgba(251, 191, 36, 0.95) 0%, rgba(245, 158, 11, 0.9) 50%, rgba(217, 119, 6, 0.95) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  transition: all 0.25s ease;
+  color: var(--btn-gold-text) !important;
+  background: var(--btn-gold-bg);
+  border: 1px solid var(--btn-gold-border);
+  box-shadow: var(--btn-gold-shadow);
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease;
 }
 
 .btn-gold-hero:hover,
-.btn-gold-hero:focus {
-  color: #ffffff;
-  filter: brightness(1.08);
+.btn-gold-hero:focus-visible {
+  color: var(--btn-gold-text) !important;
+  background: var(--btn-gold-bg-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(245, 158, 11, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  box-shadow: var(--btn-gold-shadow-hover);
 }
 
-[data-theme="dark"] .btn-gold-hero {
-  background: linear-gradient(135deg, rgba(245, 158, 11, 0.88) 0%, rgba(217, 119, 6, 0.82) 50%, rgba(180, 83, 9, 0.88) 100%);
-  border-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  color: #ffffff;
+.btn-gold-hero:active {
+  color: var(--btn-gold-text) !important;
+  background: var(--btn-gold-bg);
+  transform: translateY(0) scale(.97);
+  box-shadow: var(--btn-gold-shadow);
 }
 
-[data-theme="dark"] .btn-gold-hero:hover {
-  filter: brightness(1.12);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+.btn-gold-hero:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 3px;
 }
 
 /* ===================================
@@ -2571,33 +2644,29 @@ iframe {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 14px;
+  gap: 8px;
+  border-radius: var(--btn-radius);
   font-weight: 700;
   font-size: 15px;
-  color: #ffffff !important;
-  background: linear-gradient(135deg, #02007e 0%, #0b07a8 50%, #01005c 100%);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 8px 20px rgba(2, 0, 126, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-  transition: all 0.25s ease;
+  color: var(--btn-primary-text) !important;
+  background: var(--btn-primary-bg);
+  border: 1px solid var(--btn-primary-border);
+  box-shadow: var(--btn-primary-shadow);
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease;
 }
 
 .pricing-btn:hover,
-.pricing-btn:focus {
-  color: #ffffff !important;
-  filter: brightness(1.12);
+.pricing-btn:focus-visible {
+  color: var(--btn-primary-text) !important;
+  background: var(--btn-primary-bg-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(2, 0, 126, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  box-shadow: var(--btn-primary-shadow-hover);
 }
 
-[data-theme="dark"] .pricing-btn {
-  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 50%, #1d4ed8 100%);
-  border-color: rgba(255, 255, 255, 0.25);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-}
-
-[data-theme="dark"] .pricing-btn:hover {
-  filter: brightness(1.15);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+.pricing-btn:active {
+  transform: translateY(0) scale(.97);
+  background: var(--btn-primary-bg);
+  box-shadow: var(--btn-primary-shadow);
 }
 
 [data-theme="dark"] .pricing-icon-wrap-gold {
@@ -2717,9 +2786,18 @@ html[dir="rtl"] .faq-header-card .section-title,
   text-align: center !important;
 }
 
+/* لە تابلێت و مۆبایلدا دوگمەی گەڕانەوە بۆ سەرەوە لە هەمان ڕیزی
+   دوگمەکانی گۆڕینی زمان بێت (هەردووکیان بە یەک ئاستدا) */
+@media (max-width: 767px) {
+  .back-to-top {
+    bottom: 20px;
+  }
+}
+
 @media (max-width: 576px) {
   .back-to-top {
-    bottom: 78px;
+    /* هاوتا لەگەڵ ڕیزی دوگمەکانی گۆڕینی زمان (bottom: 20px، height: 48px) */
+    bottom: 22px;
     right: 16px;
     width: 44px;
     height: 44px;
@@ -2743,96 +2821,107 @@ html[dir="rtl"] .faq-header-card .section-title,
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 12px 24px;
-  border-radius: 16px;
+  padding: 10px 20px;
+  border-radius: var(--btn-radius);
   font-weight: 700;
   font-size: 1rem;
-  border: 1px solid rgba(255, 255, 255, .7);
-  background: linear-gradient(135deg, rgba(255, 255, 255, .78) 0%, rgba(255, 255, 255, .38) 50%, rgba(255, 255, 255, .58) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(23, 43, 99, .1), inset 0 1px 0 rgba(255, 255, 255, .65);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  color: #1e293b;
+  line-height: 1.4;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-surface);
+  box-shadow: var(--btn-shadow);
+  color: var(--btn-text) !important;
   text-decoration: none !important;
-}
-
-[data-theme="dark"] .social-cta-btn {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .05) 50%, rgba(255, 255, 255, .11) 100%);
-  border-color: rgba(255, 255, 255, .22);
-  color: #fff !important;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .14);
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
 }
 
 .social-cta-btn span {
   color: inherit !important;
 }
 
-[data-theme="dark"] .social-cta-btn span {
-  color: #fff !important;
-}
-
+/* ئایکۆن لەناو بازنەیەکی تەنکی ڕەنگی براند */
 .social-cta-btn i {
-  font-size: 1.2rem;
-  transition: transform 0.3s ease;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  background: rgba(15, 23, 42, .06);
+  transition: transform .2s ease, background .2s ease, color .2s ease;
 }
 
-.social-cta-btn:hover {
-  transform: translateY(-4px) scale(1.03);
+.social-cta-btn.btn-facebook i { color: #1877f2; background: rgba(24, 119, 242, .12); }
+.social-cta-btn.btn-email i { color: #ea4335; background: rgba(234, 67, 53, .12); }
+.social-cta-btn.btn-telegram i { color: #229ed9; background: rgba(34, 158, 217, .12); }
+.social-cta-btn.btn-youtube i { color: #ff0000; background: rgba(255, 0, 0, .1); }
+
+[data-theme="dark"] .social-cta-btn.btn-facebook i { color: #4d9bff; background: rgba(77, 155, 255, .18); }
+[data-theme="dark"] .social-cta-btn.btn-email i { color: #ff6b5e; background: rgba(255, 107, 94, .16); }
+[data-theme="dark"] .social-cta-btn.btn-telegram i { color: #38bdf8; background: rgba(56, 189, 248, .16); }
+[data-theme="dark"] .social-cta-btn.btn-youtube i { color: #ff4d4d; background: rgba(255, 77, 77, .16); }
+
+.social-cta-btn:hover,
+.social-cta-btn:focus-visible {
+  transform: translateY(-2px);
   color: #fff !important;
   border-color: transparent;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, .3);
 }
 
-.social-cta-btn:hover span {
+.social-cta-btn:hover span,
+.social-cta-btn:focus-visible span {
   color: #fff !important;
 }
 
-.social-cta-btn.btn-facebook:hover {
+.social-cta-btn:hover i,
+.social-cta-btn:focus-visible i {
+  color: #fff !important;
+  background: rgba(255, 255, 255, .2) !important;
+  transform: scale(1.05);
+}
+
+.social-cta-btn.btn-facebook:hover,
+.social-cta-btn.btn-facebook:focus-visible {
   background: #1877f2;
-  box-shadow: 0 8px 24px rgba(24, 119, 242, 0.4);
+  box-shadow: 0 12px 24px -8px rgba(24, 119, 242, .55);
 }
 
-.social-cta-btn.btn-email:hover {
+.social-cta-btn.btn-email:hover,
+.social-cta-btn.btn-email:focus-visible {
   background: #ea4335;
-  box-shadow: 0 8px 24px rgba(234, 67, 53, 0.4);
+  box-shadow: 0 12px 24px -8px rgba(234, 67, 53, .55);
 }
 
-.social-cta-btn.btn-telegram:hover {
+.social-cta-btn.btn-telegram:hover,
+.social-cta-btn.btn-telegram:focus-visible {
   background: #229ed9;
-  box-shadow: 0 8px 24px rgba(34, 158, 217, 0.4);
+  box-shadow: 0 12px 24px -8px rgba(34, 158, 217, .55);
 }
 
-.social-cta-btn.btn-youtube:hover {
+.social-cta-btn.btn-youtube:hover,
+.social-cta-btn.btn-youtube:focus-visible {
   background: #ff0000;
-  box-shadow: 0 8px 24px rgba(255, 0, 0, 0.4);
+  box-shadow: 0 12px 24px -8px rgba(255, 0, 0, .45);
 }
 
-.social-cta-btn.btn-facebook i { color: #1877f2; }
-.social-cta-btn.btn-email i { color: #ea4335; }
-.social-cta-btn.btn-telegram i { color: #229ed9; }
-.social-cta-btn.btn-youtube i { color: #ff0000; }
-
-.social-cta-btn:hover i {
-  color: #fff !important;
-  transform: scale(1.15);
+.social-cta-btn:active {
+  transform: translateY(0) scale(.97);
 }
 
 /* ===================================
    کارتی ئاگاداری لکوید گڵاسی (جێگیر و بێ جووڵە)
    =================================== */
 .pricing-notice-glass {
-  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
   border-radius: 12px;
   padding: 10px 14px;
   margin-bottom: 20px;
   font-size: 0.82rem;
-  font-weight: 700;
-  color: #fff;
-  box-shadow: 0 4px 16px rgba(2, 0, 126, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  font-weight: 600;
+  color: #312e81;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2840,18 +2929,19 @@ html[dir="rtl"] .faq-header-card .section-title,
   text-align: center;
 }
 
-[data-theme="light"] .pricing-notice-glass {
-  background: linear-gradient(135deg, #0b07a8 0%, #02007e 55%, #01005c 100%);
-  border-color: rgba(255, 255, 255, 0.35);
-  color: #fff;
-  box-shadow: 0 4px 16px rgba(2, 0, 126, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+.pricing-notice-glass i {
+  color: #4f46e5;
+  flex-shrink: 0;
 }
 
 [data-theme="dark"] .pricing-notice-glass {
-  background: linear-gradient(135deg, #1611c4 0%, #0604a0 55%, #02006e 100%);
-  border-color: rgba(255, 255, 255, 0.25);
-  color: #fff;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  background: rgba(99, 102, 241, .14);
+  border-color: rgba(129, 140, 248, .32);
+  color: #c7d2fe;
+}
+
+[data-theme="dark"] .pricing-notice-glass i {
+  color: #a5b4fc;
 }
 
 /* دەقی تایپ‌کراوی ئاگاداری: توخمی ghost قەبارەی تەواو دەپارێزێت */
@@ -2911,6 +3001,47 @@ footer.section .social-links {
 footer.section p {
   direction: ltr !important;
   text-align: center !important;
+}
+
+/* ===================================
+   گۆڕینی زمان (Language Switcher) — ڕووی ڕوون و مۆدێرن
+   ئەم ستایلییە لە هەموو لاپەڕەکاندا بە شێوەی inline نووسراوە،
+   بۆیە بە !important و specificity بەرزتر دەگۆڕدرێت
+   =================================== */
+html[data-theme] body .privacy-language-switcher {
+  border: 1px solid var(--btn-border) !important;
+  background: var(--btn-surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: var(--btn-shadow) !important;
+  border-radius: 14px !important;
+}
+
+html[data-theme] body .privacy-language-switcher button {
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--btn-text-muted) !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  transition: background .2s ease, color .2s ease, box-shadow .2s ease !important;
+}
+
+html[data-theme] body .privacy-language-switcher button:hover:not(.active) {
+  background: var(--btn-surface-hover) !important;
+  color: var(--btn-text) !important;
+}
+
+/* دوگمەی چالاک (هەڵبژێردراو) — لە هەردوو دۆخدا شینی تۆخی جوان
+   (وەک دۆخی ڕووناک، نەک مۆری ڕووناکی دۆخی تاریک) */
+html[data-theme] body .privacy-language-switcher button.active {
+  background: linear-gradient(180deg, #2a25e8 0%, #0d08a8 55%, #02007e 100%) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24), 0 2px 6px rgba(2, 0, 126, .45), 0 6px 14px -4px rgba(2, 0, 126, .55) !important;
+}
+
+html[data-theme] body .privacy-language-switcher button:focus-visible {
+  outline: 2px solid var(--btn-focus) !important;
+  outline-offset: 2px !important;
 }
 
 
